@@ -30,7 +30,7 @@ docker run --rm -p 8000:8000 -e FORCE_HTTPS=0 map-of-knowledge
 ## Layout
 
 - `frontend/` is the whole site. `index.html`, `css/app.css`, `js/app.js` for rendering, the sidebar tree and the SVG cross-link arcs. Served under `/static/`.
-- `frontend/data/knowledge.json` is the entire dataset (~5150 fields). The frontend fetches it at load; no content lives in JS or HTML.
+- `frontend/data/knowledge.json` is the entire dataset (~8700 fields). The frontend fetches it at load; no content lives in JS or HTML.
 - `frontend/data/wiki.json` is a generated sidecar mapping each field to its Wikipedia article (title, extract, canonical URL), fetched from the Wikipedia API by `scripts/wikifetch.py`. Fields without a confident article match get a Wikipedia search link in the UI instead, so links never break. Regenerate after adding fields: `venv/bin/python scripts/wikifetch.py`.
 - `backend/main.py` is the whole backend: static file serving plus `/healthz`. No auth, no DB.
 
@@ -57,10 +57,13 @@ Everything editable lives in `frontend/data/knowledge.json`:
 branches[]           code, name, description, mode
   divisions[]        name (null = branch has no division level, e.g. 00)
     groups[]         name
-      fields[]       plain strings, globally unique
+      fields[]       plain strings, globally unique; an entry may instead be
+                     {n, sub[]} to nest one further level of subfields
 fields{}             per-field annotations, keyed by field name:
                      status (absent = settled | contested | emerging),
                      note, links[{to, dimension}]
+urls{}               optional field -> external source page (used for
+                     catalogue-imported fields; panel links there)
 ```
 
 Every string exists in exactly one place. `links[].to` must name an existing field. Adding content means editing this one file; the renderer picks it up on refresh.

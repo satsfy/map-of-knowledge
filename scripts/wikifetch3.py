@@ -7,7 +7,13 @@ APP = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = {'User-Agent': 'map-of-knowledge/1.0 (personal knowledge map; renatobritto.professional@gmail.com)'}
 
 data = json.load(open(f'{APP}/frontend/data/knowledge.json'))
-names = [f for b in data['branches'] for dv in b['divisions'] for g in dv['groups'] for f in g['fields']]
+names = []
+for b in data['branches']:
+    for dv in b['divisions']:
+        for g in dv['groups']:
+            for e in g['fields']:
+                if isinstance(e, str): names.append(e)
+                else: names.append(e['n']); names.extend(e.get('sub', []))
 wiki = json.load(open(f'{APP}/frontend/data/wiki.json'))
 todo = [n for n in names if n not in wiki]
 print(f'pass3 targets: {len(todo)}', flush=True)

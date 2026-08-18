@@ -26,11 +26,12 @@ function loadDataset(entry, DATA) {
   $("status").textContent = "";
 
   const DESC = {};
+  const entryOf = (e) => typeof e === "string" ? { n: e, sub: [] } : { n: e.n, sub: e.sub || [] };
   const BRANCHES = DATA.branches.slice().sort((a, b) => a.code.localeCompare(b.code))
     .map((b) => {
       DESC[b.code] = b.description;
       return { code: b.code, n: b.name, mode: b.mode,
-               d: b.divisions.map((dv) => ({ n: dv.name, g: dv.groups.map((g) => [g.name, g.fields]) })) };
+               d: b.divisions.map((dv) => ({ n: dv.name, g: dv.groups.map((g) => [g.name, g.fields.map(entryOf)]) })) };
     });
   const META = {};
   Object.keys(DATA.fields || {}).forEach((k) => {
@@ -44,9 +45,15 @@ function loadDataset(entry, DATA) {
 
   const IDX = {};
   const divsOf = (b) => b.d;
-  BRANCHES.forEach((b) => divsOf(b).forEach((dv) => dv.g.forEach((g) => g[1].forEach((f) => {
-    IDX[f] = { n: f, branch: b.n, code: b.code, mode: b.mode, div: dv.n, group: g[0], siblings: g[1], meta: META[f] || null };
-  }))));
+  BRANCHES.forEach((b) => divsOf(b).forEach((dv) => dv.g.forEach((g) => {
+    const parents = g[1].map((e) => e.n);
+    g[1].forEach((e) => {
+      IDX[e.n] = { n: e.n, branch: b.n, code: b.code, mode: b.mode, div: dv.n, group: g[0], siblings: parents, sub: e.sub, meta: META[e.n] || null };
+      e.sub.forEach((sname) => {
+        IDX[sname] = { n: sname, branch: b.n, code: b.code, mode: b.mode, div: dv.n, group: g[0], parent: e.n, siblings: e.sub, sub: [], meta: META[sname] || null };
+      });
+    });
+  })));
 
   const chips = {};    // field name -> chip element
   const sections = {}; // branch name -> section element
@@ -55,8 +62,9 @@ function loadDataset(entry, DATA) {
   const treeBtns = {}; // field name -> sidebar button
 
   // external link for a field: dataset's own site first, else Wikipedia
+  const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return "source"; } };
   const extLink = (name) => URLS[name]
-    ? { href: URLS[name], label: "View on " + (SOURCE ? SOURCE.label : "source"), title: (SOURCE ? SOURCE.label : "source") }
+    ? { href: URLS[name], label: "View on " + (SOURCE ? SOURCE.label : host(URLS[name])), title: (SOURCE ? SOURCE.label : host(URLS[name])) }
     : { href: wikiUrl(name), label: (WIKI[name] && WIKI[name].u) ? "Read on Wikipedia" : "Search Wikipedia",
         title: (WIKI[name] && WIKI[name].u) ? "Wikipedia: " + WIKI[name].t : "Search Wikipedia" };
 
@@ -107,10 +115,10 @@ function loadDataset(entry, DATA) {
           groupEls[b.code + "/" + (dv.n || "") + "/" + g[0]] = gd;
           gd.appendChild(el("div", "group-name", g[0]));
           const cs = el("div", "chips");
-          g[1].forEach((name) => {
+          const mkChip = (name, cls) => {
             nFields++; n++;
             const meta = META[name] || null;
-            const c = el("button", "chip");
+            const c = el("button", "chip" + (cls ? " " + cls : ""));
             c.type = "button";
             c.appendChild(el("span", null, name));
             const m = meta ? (meta.s === "emerging" ? "△" : meta.s === "contested" ? "◇" : "") : "";
@@ -119,7 +127,15 @@ function loadDataset(entry, DATA) {
             if (meta && meta.x) c.classList.add("x");
             c.addEventListener("click", () => pick(name));
             chips[name] = c;
-            cs.appendChild(c);
+            return c;
+          };
+          g[1].forEach((e) => {
+            cs.appendChild(mkChip(e.n, e.sub.length ? "has-sub" : null));
+            if (e.sub.length) {
+              const sw = el("span", "subwrap");
+              e.sub.forEach((sname) => sw.appendChild(mkChip(sname, "subchip")));
+              cs.appendChild(sw);
+            }
           });
           gd.appendChild(cs);
           groups.appendChild(gd);
@@ -146,12 +162,23 @@ function loadDataset(entry, DATA) {
     gs.addEventListener("click", () => jump(groupEls[code + "/" + (divName || "") + "/" + g[0]]));
     gd.appendChild(gs);
     const fs = el("div", "t-fields");
-    g[1].forEach((name) => {
-      const btn = el("button", "t-field", name);
+    const mkBtn = (name, cls) => {
+      const btn = el("button", "t-field" + (cls ? " " + cls : ""), name);
       btn.type = "button";
       btn.addEventListener("click", () => pick(name));
       treeBtns[name] = btn;
-      fs.appendChild(btn);
+      return btn;
+    };
+    g[1].forEach((e) => {
+      if (!e.sub.length) { fs.appendChild(mkBtn(e.n, null)); return; }
+      const fd = el("details", "t-fdetails");
+      const fsum = el("summary", "t-fsum");
+      fsum.appendChild(mkBtn(e.n, null));
+      fd.appendChild(fsum);
+      const sc = el("div", "t-subfields");
+      e.sub.forEach((sname) => sc.appendChild(mkBtn(sname, "t-subfield")));
+      fd.appendChild(sc);
+      fs.appendChild(fd);
     });
     gd.appendChild(fs);
     return gd;
@@ -195,14 +222,17 @@ function loadDataset(entry, DATA) {
   }
 
   // ---- arcs ----
-  function pos() {
+  // only measure the nodes an arc can touch; measuring every chip forces a full
+  // layout pass and gets expensive past a few thousand fields
+  function pos(names) {
     const cr = $("canvas").getBoundingClientRect();
     const p = {};
     const put = (k, e) => {
+      if (!e || p[k]) return;
       const r = e.getBoundingClientRect();
       p[k] = { x: r.left - cr.left + r.width / 2, y: r.top - cr.top + r.height / 2 };
     };
-    Object.keys(chips).forEach((k) => put(k, chips[k]));
+    names.forEach((k) => put(k, chips[k]));
     Object.keys(sections).forEach((k) => put("@" + k, sections[k]));
     return { p: p, w: cr.width, h: cr.height };
   }
@@ -239,7 +269,12 @@ function loadDataset(entry, DATA) {
   function drawLinks() {
     const layer = $("linkLayer");
     layer.innerHTML = "";
-    const P = pos();
+    const sel0 = state.sel;
+    const need = new Set();
+    if (state.links) Object.keys(META).forEach((k) => { if (META[k].x) { need.add(k); META[k].x.forEach((l) => need.add(l[0])); } });
+    if (sel0 && IDX[sel0] && IDX[sel0].meta && IDX[sel0].meta.x) { need.add(sel0); IDX[sel0].meta.x.forEach((l) => need.add(l[0])); }
+    if (!need.size) return;
+    const P = pos(need);
     if (!P.w) return;
     const root = svg("svg", { width: P.w, height: P.h, viewBox: "0 0 " + P.w + " " + P.h });
     let any = false;
@@ -272,7 +307,7 @@ function loadDataset(entry, DATA) {
 
     const head = el("div", "panel-head");
     head.appendChild(el("span", "panel-code", sel.code));
-    head.appendChild(el("span", "panel-path", sel.branch + (sel.div ? " › " + sel.div : "") + " › " + sel.group));
+    head.appendChild(el("span", "panel-path", sel.branch + (sel.div ? " › " + sel.div : "") + " › " + sel.group + (sel.parent ? " › " + sel.parent : "")));
     const close = el("button", "btn btn-ghost panel-close", "close");
     close.type = "button";
     close.addEventListener("click", () => pick(sel.n));
@@ -324,8 +359,22 @@ function loadDataset(entry, DATA) {
       card.appendChild(s);
     }
 
+    if (sel.sub && sel.sub.length) {
+      s = el("div", "sect");
+      s.appendChild(el("div", "note-h", "Subfields"));
+      const subs = el("div", "sibs");
+      sel.sub.forEach((x) => {
+        const b = el("button", "sib", x);
+        b.type = "button";
+        b.addEventListener("click", () => pick(x));
+        subs.appendChild(b);
+      });
+      s.appendChild(subs);
+      card.appendChild(s);
+    }
+
     s = el("div", "sect");
-    s.appendChild(el("div", "note-h", "Neighbours in " + sel.group));
+    s.appendChild(el("div", "note-h", sel.parent ? "Neighbours under " + sel.parent : "Neighbours in " + sel.group));
     const sibs = el("div", "sibs");
     sel.siblings.filter((x) => x !== sel.n).slice(0, 12).forEach((x) => {
       const b = el("button", "sib", x);
@@ -382,19 +431,47 @@ async function boot() {
   const tabEls = {};
   async function activate(entry) {
     Object.keys(tabEls).forEach((id) => tabEls[id].classList.toggle("active", id === entry.id));
+    // clear the old dataset right away so the click has instant feedback
+    ["grid", "tree", "linkLayer"].forEach((id) => { $(id).innerHTML = ""; });
+    $("float").hidden = true;
+    window.scrollTo(0, 0);
+    const loading = $("loading");
+    const fill = $("loadingFill");
+    loading.hidden = false;
+    fill.style.width = "0%";
     let data;
     try {
       const r = await fetch("/static/data/" + entry.file);
       if (!r.ok) throw new Error(r.status);
-      data = await r.json();
+      const total = +r.headers.get("content-length") || 0;
+      if (r.body && total) {
+        const reader = r.body.getReader();
+        const parts = [];
+        let got = 0;
+        for (;;) {
+          const { done, value } = await reader.read();
+          if (done) break;
+          parts.push(value); got += value.length;
+          fill.style.width = Math.min(97, Math.round(got / total * 100)) + "%";
+        }
+        const buf = new Uint8Array(got);
+        let o = 0;
+        parts.forEach((c) => { buf.set(c, o); o += c.length; });
+        data = JSON.parse(new TextDecoder().decode(buf));
+      } else {
+        data = await r.json();
+      }
     } catch (e) {
+      loading.hidden = true;
       $("grid").innerHTML = "";
       $("tree").innerHTML = "";
       $("grid").appendChild(el("p", "branch-desc", "Dataset unavailable: " + entry.file));
       return;
     }
+    fill.style.width = "100%";
     history.replaceState(null, "", location.pathname + location.search + (VIEW ? "" : location.hash));
     loadDataset(entry, data);
+    loading.hidden = true;
   }
   registry.forEach((entry) => {
     const b = el("button", "tab", entry.label);
