@@ -1,0 +1,1052 @@
+{
+ "version": 2,
+ "source": {
+  "label": "arXiv",
+  "home": "https://arxiv.org"
+ },
+ "branches": [
+  {
+   "code": "01",
+   "name": "Computer Science",
+   "description": "arXiv group: Computer Science.",
+   "mode": "arXiv e-print archive classification.",
+   "divisions": [
+    {
+     "name": null,
+     "groups": [
+      {
+       "name": "Computer Science (cs)",
+       "fields": [
+        "Artificial Intelligence (cs.AI)",
+        "Hardware Architecture (cs.AR)",
+        "Computational Complexity (cs.CC)",
+        "Computational Engineering, Finance, and Science (cs.CE)",
+        "Computational Geometry (cs.CG)",
+        "Computation and Language (cs.CL)",
+        "Cryptography and Security (cs.CR)",
+        "Computer Vision and Pattern Recognition (cs.CV)",
+        "Computers and Society (cs.CY)",
+        "Databases (cs.DB)",
+        "Distributed, Parallel, and Cluster Computing (cs.DC)",
+        "Digital Libraries (cs.DL)",
+        "Discrete Mathematics (cs.DM)",
+        "Data Structures and Algorithms (cs.DS)",
+        "Emerging Technologies (cs.ET)",
+        "Formal Languages and Automata Theory (cs.FL)",
+        "General Literature (cs.GL)",
+        "Graphics (cs.GR)",
+        "Computer Science and Game Theory (cs.GT)",
+        "Human-Computer Interaction (cs.HC)",
+        "Information Retrieval (cs.IR)",
+        "Information Theory (cs.IT)",
+        "Machine Learning (cs.LG)",
+        "Logic in Computer Science (cs.LO)",
+        "Multiagent Systems (cs.MA)",
+        "Multimedia (cs.MM)",
+        "Mathematical Software (cs.MS)",
+        "Numerical Analysis (cs.NA)",
+        "Neural and Evolutionary Computing (cs.NE)",
+        "Networking and Internet Architecture (cs.NI)",
+        "Other Computer Science (cs.OH)",
+        "Operating Systems (cs.OS)",
+        "Performance (cs.PF)",
+        "Programming Languages (cs.PL)",
+        "Robotics (cs.RO)",
+        "Symbolic Computation (cs.SC)",
+        "Sound (cs.SD)",
+        "Software Engineering (cs.SE)",
+        "Social and Information Networks (cs.SI)",
+        "Systems and Control (cs.SY)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "02",
+   "name": "Economics",
+   "description": "arXiv group: Economics.",
+   "mode": "arXiv e-print archive classification.",
+   "divisions": [
+    {
+     "name": null,
+     "groups": [
+      {
+       "name": "Economics (econ)",
+       "fields": [
+        "Econometrics (econ.EM)",
+        "General Economics (econ.GN)",
+        "Theoretical Economics (econ.TH)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "03",
+   "name": "Electrical Engineering and Systems Science",
+   "description": "arXiv group: Electrical Engineering and Systems Science.",
+   "mode": "arXiv e-print archive classification.",
+   "divisions": [
+    {
+     "name": null,
+     "groups": [
+      {
+       "name": "Electrical Engineering and Systems Science (eess)",
+       "fields": [
+        "Audio and Speech Processing (eess.AS)",
+        "Image and Video Processing (eess.IV)",
+        "Signal Processing (eess.SP)",
+        "Systems and Control (eess.SY)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "04",
+   "name": "Mathematics",
+   "description": "arXiv group: Mathematics.",
+   "mode": "arXiv e-print archive classification.",
+   "divisions": [
+    {
+     "name": null,
+     "groups": [
+      {
+       "name": "Mathematics (math)",
+       "fields": [
+        "Commutative Algebra (math.AC)",
+        "Algebraic Geometry (math.AG)",
+        "Analysis of PDEs (math.AP)",
+        "Algebraic Topology (math.AT)",
+        "Classical Analysis and ODEs (math.CA)",
+        "Combinatorics (math.CO)",
+        "Category Theory (math.CT)",
+        "Complex Variables (math.CV)",
+        "Differential Geometry (math.DG)",
+        "Dynamical Systems (math.DS)",
+        "Functional Analysis (math.FA)",
+        "General Mathematics (math.GM)",
+        "General Topology (math.GN)",
+        "Group Theory (math.GR)",
+        "Geometric Topology (math.GT)",
+        "History and Overview (math.HO)",
+        "Information Theory (math.IT)",
+        "K-Theory and Homology (math.KT)",
+        "Logic (math.LO)",
+        "Metric Geometry (math.MG)",
+        "Mathematical Physics (math.MP)",
+        "Numerical Analysis (math.NA)",
+        "Number Theory (math.NT)",
+        "Operator Algebras (math.OA)",
+        "Optimization and Control (math.OC)",
+        "Probability (math.PR)",
+        "Quantum Algebra (math.QA)",
+        "Rings and Algebras (math.RA)",
+        "Representation Theory (math.RT)",
+        "Symplectic Geometry (math.SG)",
+        "Spectral Theory (math.SP)",
+        "Statistics Theory (math.ST)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "05",
+   "name": "Physics",
+   "description": "arXiv group: Physics.",
+   "mode": "arXiv e-print archive classification.",
+   "divisions": [
+    {
+     "name": "Astrophysics",
+     "groups": [
+      {
+       "name": "Astrophysics (astro-ph)",
+       "fields": [
+        "Cosmology and Nongalactic Astrophysics (astro-ph.CO)",
+        "Earth and Planetary Astrophysics (astro-ph.EP)",
+        "Astrophysics of Galaxies (astro-ph.GA)",
+        "High Energy Astrophysical Phenomena (astro-ph.HE)",
+        "Instrumentation and Methods for Astrophysics (astro-ph.IM)",
+        "Solar and Stellar Astrophysics (astro-ph.SR)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Condensed Matter",
+     "groups": [
+      {
+       "name": "Condensed Matter (cond-mat)",
+       "fields": [
+        "Disordered Systems and Neural Networks (cond-mat.dis-nn)",
+        "Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+        "Materials Science (cond-mat.mtrl-sci)",
+        "Other Condensed Matter (cond-mat.other)",
+        "Quantum Gases (cond-mat.quant-gas)",
+        "Soft Condensed Matter (cond-mat.soft)",
+        "Statistical Mechanics (cond-mat.stat-mech)",
+        "Strongly Correlated Electrons (cond-mat.str-el)",
+        "Superconductivity (cond-mat.supr-con)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "General Relativity and Quantum Cosmology",
+     "groups": [
+      {
+       "name": "General Relativity and Quantum Cosmology (gr-qc)",
+       "fields": [
+        "General Relativity and Quantum Cosmology (gr-qc)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "High Energy Physics - Experiment",
+     "groups": [
+      {
+       "name": "High Energy Physics - Experiment (hep-ex)",
+       "fields": [
+        "High Energy Physics - Experiment (hep-ex)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "High Energy Physics - Lattice",
+     "groups": [
+      {
+       "name": "High Energy Physics - Lattice (hep-lat)",
+       "fields": [
+        "High Energy Physics - Lattice (hep-lat)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "High Energy Physics - Phenomenology",
+     "groups": [
+      {
+       "name": "High Energy Physics - Phenomenology (hep-ph)",
+       "fields": [
+        "High Energy Physics - Phenomenology (hep-ph)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "High Energy Physics - Theory",
+     "groups": [
+      {
+       "name": "High Energy Physics - Theory (hep-th)",
+       "fields": [
+        "High Energy Physics - Theory (hep-th)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Mathematical Physics",
+     "groups": [
+      {
+       "name": "Mathematical Physics (math-ph)",
+       "fields": [
+        "Mathematical Physics (math-ph)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nonlinear Sciences",
+     "groups": [
+      {
+       "name": "Nonlinear Sciences (nlin)",
+       "fields": [
+        "Adaptation and Self-Organizing Systems (nlin.AO)",
+        "Chaotic Dynamics (nlin.CD)",
+        "Cellular Automata and Lattice Gases (nlin.CG)",
+        "Pattern Formation and Solitons (nlin.PS)",
+        "Exactly Solvable and Integrable Systems (nlin.SI)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nuclear Experiment",
+     "groups": [
+      {
+       "name": "Nuclear Experiment (nucl-ex)",
+       "fields": [
+        "Nuclear Experiment (nucl-ex)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nuclear Theory",
+     "groups": [
+      {
+       "name": "Nuclear Theory (nucl-th)",
+       "fields": [
+        "Nuclear Theory (nucl-th)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Physics",
+     "groups": [
+      {
+       "name": "Physics (physics)",
+       "fields": [
+        "Accelerator Physics (physics.acc-ph)",
+        "Atmospheric and Oceanic Physics (physics.ao-ph)",
+        "Applied Physics (physics.app-ph)",
+        "Atomic and Molecular Clusters (physics.atm-clus)",
+        "Atomic Physics (physics.atom-ph)",
+        "Biological Physics (physics.bio-ph)",
+        "Chemical Physics (physics.chem-ph)",
+        "Classical Physics (physics.class-ph)",
+        "Computational Physics (physics.comp-ph)",
+        "Data Analysis, Statistics and Probability (physics.data-an)",
+        "Physics Education (physics.ed-ph)",
+        "Fluid Dynamics (physics.flu-dyn)",
+        "General Physics (physics.gen-ph)",
+        "Geophysics (physics.geo-ph)",
+        "History and Philosophy of Physics (physics.hist-ph)",
+        "Instrumentation and Detectors (physics.ins-det)",
+        "Medical Physics (physics.med-ph)",
+        "Optics (physics.optics)",
+        "Plasma Physics (physics.plasm-ph)",
+        "Popular Physics (physics.pop-ph)",
+        "Physics and Society (physics.soc-ph)",
+        "Space Physics (physics.space-ph)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Quantum Physics",
+     "groups": [
+      {
+       "name": "Quantum Physics (quant-ph)",
+       "fields": [
+        "Quantum Physics (quant-ph)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "06",
+   "name": "Quantitative Biology",
+   "description": "arXiv group: Quantitative Biology.",
+   "mode": "arXiv e-print archive classification.",
+   "divisions": [
+    {
+     "name": null,
+     "groups": [
+      {
+       "name": "Quantitative Biology (q-bio)",
+       "fields": [
+        "Biomolecules (q-bio.BM)",
+        "Cell Behavior (q-bio.CB)",
+        "Genomics (q-bio.GN)",
+        "Molecular Networks (q-bio.MN)",
+        "Neurons and Cognition (q-bio.NC)",
+        "Other Quantitative Biology (q-bio.OT)",
+        "Populations and Evolution (q-bio.PE)",
+        "Quantitative Methods (q-bio.QM)",
+        "Subcellular Processes (q-bio.SC)",
+        "Tissues and Organs (q-bio.TO)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "07",
+   "name": "Quantitative Finance",
+   "description": "arXiv group: Quantitative Finance.",
+   "mode": "arXiv e-print archive classification.",
+   "divisions": [
+    {
+     "name": null,
+     "groups": [
+      {
+       "name": "Quantitative Finance (q-fin)",
+       "fields": [
+        "Computational Finance (q-fin.CP)",
+        "Economics (q-fin.EC)",
+        "General Finance (q-fin.GN)",
+        "Mathematical Finance (q-fin.MF)",
+        "Portfolio Management (q-fin.PM)",
+        "Pricing of Securities (q-fin.PR)",
+        "Risk Management (q-fin.RM)",
+        "Statistical Finance (q-fin.ST)",
+        "Trading and Market Microstructure (q-fin.TR)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "08",
+   "name": "Statistics",
+   "description": "arXiv group: Statistics.",
+   "mode": "arXiv e-print archive classification.",
+   "divisions": [
+    {
+     "name": null,
+     "groups": [
+      {
+       "name": "Statistics (stat)",
+       "fields": [
+        "Applications (stat.AP)",
+        "Computation (stat.CO)",
+        "Methodology (stat.ME)",
+        "Machine Learning (stat.ML)",
+        "Other Statistics (stat.OT)",
+        "Statistics Theory (stat.TH)"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "fields": {
+  "Artificial Intelligence (cs.AI)": {
+   "note": "Covers all areas of AI except Vision, Robotics, Machine Learning, Multiagent Systems, and Computation and Language (Natural Language Processing), which have separate subject areas. In particular, includes Expert Systems, Theorem Proving (although this may overlap with Logic in Computer Science), Knowledge Representation, Planning, and Uncertainty in AI. Roughly includes material in ACM Subject Classes I.2.0, I.2.1, I.2.3, I.2.4, I.2.8, and I.2.11."
+  },
+  "Hardware Architecture (cs.AR)": {
+   "note": "Covers systems organization and hardware architecture. Roughly includes material in ACM Subject Classes C.0, C.1, and C.5."
+  },
+  "Computational Complexity (cs.CC)": {
+   "note": "Covers models of computation, complexity classes, structural complexity, complexity tradeoffs, upper and lower bounds. Roughly includes material in ACM Subject Classes F.1 (computation by abstract devices), F.2.3 (tradeoffs among complexity measures), and F.4.3 (formal languages), although some material in formal languages may be more appropriate for Logic in Computer Science. Some material in F.2.1 and F.2.2, may also be appropriate here, but is more likely to have Data Structures and Algorithms as the primary subject area."
+  },
+  "Computational Engineering, Finance, and Science (cs.CE)": {
+   "note": "Covers applications of computer science to the mathematical modeling of complex systems in the fields of science, engineering, and finance. Papers here are interdisciplinary and applications-oriented, focusing on techniques and tools that enable challenging computational simulations to be performed, for which the use of supercomputers or distributed computing platforms is often required. Includes material in ACM Subject Classes J.2, J.3, and J.4 (economics)."
+  },
+  "Computational Geometry (cs.CG)": {
+   "note": "Roughly includes material in ACM Subject Classes I.3.5 and F.2.2."
+  },
+  "Computation and Language (cs.CL)": {
+   "note": "Covers natural language processing. Roughly includes material in ACM Subject Class I.2.7. Note that work on artificial languages (programming languages, logics, formal systems) that does not explicitly address natural-language issues broadly construed (natural-language processing, computational linguistics, speech, text retrieval, etc.) is not appropriate for this area."
+  },
+  "Cryptography and Security (cs.CR)": {
+   "note": "Covers all areas of cryptography and security including authentication, public key cryptosytems, proof-carrying code, etc. Roughly includes material in ACM Subject Classes D.4.6 and E.3."
+  },
+  "Computer Vision and Pattern Recognition (cs.CV)": {
+   "note": "Covers image processing, computer vision, pattern recognition, and scene understanding. Roughly includes material in ACM Subject Classes I.2.10, I.4, and I.5."
+  },
+  "Computers and Society (cs.CY)": {
+   "note": "Covers impact of computers on society, computer ethics, information technology and public policy, legal aspects of computing, computers and education. Roughly includes material in ACM Subject Classes K.0, K.2, K.3, K.4, K.5, and K.7."
+  },
+  "Databases (cs.DB)": {
+   "note": "Covers database management, datamining, and data processing. Roughly includes material in ACM Subject Classes E.2, E.5, H.0, H.2, and J.1."
+  },
+  "Distributed, Parallel, and Cluster Computing (cs.DC)": {
+   "note": "Covers fault-tolerance, distributed algorithms, stabilility, parallel computation, and cluster computing. Roughly includes material in ACM Subject Classes C.1.2, C.1.4, C.2.4, D.1.3, D.4.5, D.4.7, E.1."
+  },
+  "Digital Libraries (cs.DL)": {
+   "note": "Covers all aspects of the digital library design and document and text creation. Note that there will be some overlap with Information Retrieval (which is a separate subject area). Roughly includes material in ACM Subject Classes H.3.5, H.3.6, H.3.7, I.7."
+  },
+  "Discrete Mathematics (cs.DM)": {
+   "note": "Covers combinatorics, graph theory, applications of probability. Roughly includes material in ACM Subject Classes G.2 and G.3."
+  },
+  "Data Structures and Algorithms (cs.DS)": {
+   "note": "Covers data structures and analysis of algorithms. Roughly includes material in ACM Subject Classes E.1, E.2, F.2.1, and F.2.2."
+  },
+  "Emerging Technologies (cs.ET)": {
+   "note": "Covers approaches to information processing (computing, communication, sensing) and bio-chemical analysis based on alternatives to silicon CMOS-based technologies, such as nanoscale electronic, photonic, spin-based, superconducting, mechanical, bio-chemical and quantum technologies (this list is not exclusive). Topics of interest include (1) building blocks for emerging technologies, their scalability and adoption in larger systems, including integration with traditional technologies, (2) modeling, design and optimization of novel devices and systems, (3) models of computation, algorithm desig"
+  },
+  "Formal Languages and Automata Theory (cs.FL)": {
+   "note": "Covers automata theory, formal language theory, grammars, and combinatorics on words. This roughly corresponds to ACM Subject Classes F.1.1, and F.4.3. Papers dealing with computational complexity should go to cs.CC; papers dealing with logic should go to cs.LO."
+  },
+  "General Literature (cs.GL)": {
+   "note": "Covers introductory material, survey material, predictions of future trends, biographies, and miscellaneous computer-science related material. Roughly includes all of ACM Subject Class A, except it does not include conference proceedings (which will be listed in the appropriate subject area)."
+  },
+  "Graphics (cs.GR)": {
+   "note": "Covers all aspects of computer graphics. Roughly includes material in all of ACM Subject Class I.3, except that I.3.5 is is likely to have Computational Geometry as the primary subject area."
+  },
+  "Computer Science and Game Theory (cs.GT)": {
+   "note": "Covers all theoretical and applied aspects at the intersection of computer science and game theory, including work in mechanism design, learning in games (which may overlap with Learning), foundations of agent modeling in games (which may overlap with Multiagent systems), coordination, specification and formal methods for non-cooperative computational environments. The area also deals with applications of game theory to areas such as electronic commerce."
+  },
+  "Human-Computer Interaction (cs.HC)": {
+   "note": "Covers human factors, user interfaces, and collaborative computing. Roughly includes material in ACM Subject Classes H.1.2 and all of H.5, except for H.5.1, which is more likely to have Multimedia as the primary subject area."
+  },
+  "Information Retrieval (cs.IR)": {
+   "note": "Covers indexing, dictionaries, retrieval, content and analysis. Roughly includes material in ACM Subject Classes H.3.0, H.3.1, H.3.2, H.3.3, and H.3.4."
+  },
+  "Information Theory (cs.IT)": {
+   "note": "Covers theoretical and experimental aspects of information theory and coding. Includes material in ACM Subject Class E.4 and intersects with H.1.1."
+  },
+  "Machine Learning (cs.LG)": {
+   "note": "Papers on all aspects of machine learning research (supervised, unsupervised, reinforcement learning, bandit problems, and so on) including also robustness, explanation, fairness, and methodology. cs.LG is also an appropriate primary category for applications of machine learning methods."
+  },
+  "Logic in Computer Science (cs.LO)": {
+   "note": "Covers all aspects of logic in computer science, including finite model theory, logics of programs, modal logic, and program verification. Programming language semantics should have Programming Languages as the primary subject area. Roughly includes material in ACM Subject Classes D.2.4, F.3.1, F.4.0, F.4.1, and F.4.2; some material in F.4.3 (formal languages) may also be appropriate here, although Computational Complexity is typically the more appropriate subject area."
+  },
+  "Multiagent Systems (cs.MA)": {
+   "note": "Covers multiagent systems, distributed artificial intelligence, intelligent agents, coordinated interactions. and practical applications. Roughly covers ACM Subject Class I.2.11."
+  },
+  "Multimedia (cs.MM)": {
+   "note": "Roughly includes material in ACM Subject Class H.5.1."
+  },
+  "Mathematical Software (cs.MS)": {
+   "note": "Roughly includes material in ACM Subject Class G.4."
+  },
+  "Numerical Analysis (cs.NA)": {
+   "note": "cs.NA is an alias for math.NA. Roughly includes material in ACM Subject Class G.1."
+  },
+  "Neural and Evolutionary Computing (cs.NE)": {
+   "note": "Covers neural networks, connectionism, genetic algorithms, artificial life, adaptive behavior. Roughly includes some material in ACM Subject Class C.1.3, I.2.6, I.5."
+  },
+  "Networking and Internet Architecture (cs.NI)": {
+   "note": "Covers all aspects of computer communication networks, including network architecture and design, network protocols, and internetwork standards (like TCP/IP). Also includes topics, such as web caching, that are directly relevant to Internet architecture and performance. Roughly includes all of ACM Subject Class C.2 except C.2.4, which is more likely to have Distributed, Parallel, and Cluster Computing as the primary subject area."
+  },
+  "Other Computer Science (cs.OH)": {
+   "note": "This is the classification to use for documents that do not fit anywhere else."
+  },
+  "Operating Systems (cs.OS)": {
+   "note": "Roughly includes material in ACM Subject Classes D.4.1, D.4.2., D.4.3, D.4.4, D.4.5, D.4.7, and D.4.9."
+  },
+  "Performance (cs.PF)": {
+   "note": "Covers performance measurement and evaluation, queueing, and simulation. Roughly includes material in ACM Subject Classes D.4.8 and K.6.2."
+  },
+  "Programming Languages (cs.PL)": {
+   "note": "Covers programming language semantics, language features, programming approaches (such as object-oriented programming, functional programming, logic programming). Also includes material on compilers oriented towards programming languages; other material on compilers may be more appropriate in Architecture (AR). Roughly includes material in ACM Subject Classes D.1 and D.3."
+  },
+  "Robotics (cs.RO)": {
+   "note": "Roughly includes material in ACM Subject Class I.2.9."
+  },
+  "Symbolic Computation (cs.SC)": {
+   "note": "Roughly includes material in ACM Subject Class I.1."
+  },
+  "Sound (cs.SD)": {
+   "note": "Covers all aspects of computing with sound, and sound as an information channel. Includes models of sound, analysis and synthesis, audio user interfaces, sonification of data, computer music, and sound signal processing. Includes ACM Subject Class H.5.5, and intersects with H.1.2, H.5.1, H.5.2, I.2.7, I.5.4, I.6.3, J.5, K.4.2."
+  },
+  "Software Engineering (cs.SE)": {
+   "note": "Covers design tools, software metrics, testing and debugging, programming environments, etc. Roughly includes material in all of ACM Subject Classes D.2, except that D.2.4 (program verification) should probably have Logics in Computer Science as the primary subject area."
+  },
+  "Social and Information Networks (cs.SI)": {
+   "note": "Covers the design, analysis, and modeling of social and information networks, including their applications for on-line information access, communication, and interaction, and their roles as datasets in the exploration of questions in these and other domains, including connections to the social and biological sciences. Analysis and modeling of such networks includes topics in ACM Subject classes F.2, G.2, G.3, H.2, and I.2; applications in computing include topics in H.3, H.4, and H.5; and applications at the interface of computing and other disciplines include topics in J.1--J.7. Papers on com"
+  },
+  "Systems and Control (cs.SY)": {
+   "note": "cs.SY is an alias for eess.SY. This section includes theoretical and experimental research covering all facets of automatic control systems. The section is focused on methods of control system analysis and design using tools of modeling, simulation and optimization. Specific areas of research include nonlinear, distributed, adaptive, stochastic and robust control in addition to hybrid and discrete event systems. Application areas include automotive and aerospace control systems, network control, biological systems, multiagent and cooperative control, robotics, reinforcement learning, sensor ne"
+  },
+  "Econometrics (econ.EM)": {
+   "note": "Econometric Theory, Micro-Econometrics, Macro-Econometrics, Empirical Content of Economic Relations discovered via New Methods, Methodological Aspects of the Application of Statistical Inference to Economic Data."
+  },
+  "General Economics (econ.GN)": {
+   "note": "General methodological, applied, and empirical contributions to economics."
+  },
+  "Theoretical Economics (econ.TH)": {
+   "note": "Includes theoretical contributions to Contract Theory, Decision Theory, Game Theory, General Equilibrium, Growth, Learning and Evolution, Macroeconomics, Market and Mechanism Design, and Social Choice."
+  },
+  "Audio and Speech Processing (eess.AS)": {
+   "note": "Theory and methods for processing signals representing audio, speech, and language, and their applications. This includes analysis, synthesis, enhancement, transformation, classification and interpretation of such signals as well as the design, development, and evaluation of associated signal processing systems. Machine learning and pattern analysis applied to any of the above areas is also welcome. Specific topics of interest include: auditory modeling and hearing aids; acoustic beamforming and source localization; classification of acoustic scenes; speaker separation; active noise control an"
+  },
+  "Image and Video Processing (eess.IV)": {
+   "note": "Theory, algorithms, and architectures for the formation, capture, processing, communication, analysis, and display of images, video, and multidimensional signals in a wide variety of applications. Topics of interest include: mathematical, statistical, and perceptual image and video modeling and representation; linear and nonlinear filtering, de-blurring, enhancement, restoration, and reconstruction from degraded, low-resolution or tomographic data; lossless and lossy compression and coding; segmentation, alignment, and recognition; image rendering, visualization, and printing; computational im"
+  },
+  "Signal Processing (eess.SP)": {
+   "note": "Theory, algorithms, performance analysis and applications of signal and data analysis, including physical modeling, processing, detection and parameter estimation, learning, mining, retrieval, and information extraction. The term &#34;signal&#34; includes speech, audio, sonar, radar, geophysical, physiological, (bio-) medical, image, video, and multimodal natural and man-made signals, including communication signals and data. Topics of interest include: statistical signal processing, spectral estimation and system identification; filter design, adaptive filtering / stochastic learning; (compre"
+  },
+  "Systems and Control (eess.SY)": {
+   "note": "This section includes theoretical and experimental research covering all facets of automatic control systems. The section is focused on methods of control system analysis and design using tools of modeling, simulation and optimization. Specific areas of research include nonlinear, distributed, adaptive, stochastic and robust control in addition to hybrid and discrete event systems. Application areas include automotive and aerospace control systems, network control, biological systems, multiagent and cooperative control, robotics, reinforcement learning, sensor networks, control of cyber-physic"
+  },
+  "Commutative Algebra (math.AC)": {
+   "note": "Commutative rings, modules, ideals, homological algebra, computational aspects, invariant theory, connections to algebraic geometry and combinatorics"
+  },
+  "Algebraic Geometry (math.AG)": {
+   "note": "Algebraic varieties, stacks, sheaves, schemes, moduli spaces, complex geometry, quantum cohomology"
+  },
+  "Analysis of PDEs (math.AP)": {
+   "note": "Existence and uniqueness, boundary conditions, linear and non-linear operators, stability, soliton theory, integrable PDE&#39;s, conservation laws, qualitative dynamics"
+  },
+  "Algebraic Topology (math.AT)": {
+   "note": "Homotopy theory, homological algebra, algebraic treatments of manifolds"
+  },
+  "Classical Analysis and ODEs (math.CA)": {
+   "note": "Special functions, orthogonal polynomials, harmonic analysis, ODE&#39;s, differential relations, calculus of variations, approximations, expansions, asymptotics"
+  },
+  "Combinatorics (math.CO)": {
+   "note": "Discrete mathematics, graph theory, enumeration, combinatorial optimization, Ramsey theory, combinatorial game theory"
+  },
+  "Category Theory (math.CT)": {
+   "note": "Enriched categories, topoi, abelian categories, monoidal categories, homological algebra"
+  },
+  "Complex Variables (math.CV)": {
+   "note": "Holomorphic functions, automorphic group actions and forms, pseudoconvexity, complex geometry, analytic spaces, analytic sheaves"
+  },
+  "Differential Geometry (math.DG)": {
+   "note": "Complex, contact, Riemannian, pseudo-Riemannian and Finsler geometry, relativity, gauge theory, global analysis"
+  },
+  "Dynamical Systems (math.DS)": {
+   "note": "Dynamics of differential equations and flows, mechanics, classical few-body problems, iterations, complex dynamics, delayed differential equations"
+  },
+  "Functional Analysis (math.FA)": {
+   "note": "Banach spaces, function spaces, real functions, integral transforms, theory of distributions, measure theory"
+  },
+  "General Mathematics (math.GM)": {
+   "note": "Mathematical material of general interest, topics not covered elsewhere"
+  },
+  "General Topology (math.GN)": {
+   "note": "Continuum theory, point-set topology, spaces with algebraic structure, foundations, dimension theory, local and global properties"
+  },
+  "Group Theory (math.GR)": {
+   "note": "Finite groups, topological groups, representation theory, cohomology, classification and structure"
+  },
+  "Geometric Topology (math.GT)": {
+   "note": "Manifolds, orbifolds, polyhedra, cell complexes, foliations, geometric structures"
+  },
+  "History and Overview (math.HO)": {
+   "note": "Biographies, philosophy of mathematics, mathematics education, recreational mathematics, communication of mathematics, ethics in mathematics"
+  },
+  "Information Theory (math.IT)": {
+   "note": "math.IT is an alias for cs.IT. Covers theoretical and experimental aspects of information theory and coding."
+  },
+  "K-Theory and Homology (math.KT)": {
+   "note": "Algebraic and topological K-theory, relations with topology, commutative algebra, and operator algebras"
+  },
+  "Logic (math.LO)": {
+   "note": "Logic, set theory, point-set topology, formal mathematics"
+  },
+  "Metric Geometry (math.MG)": {
+   "note": "Euclidean, hyperbolic, discrete, convex, coarse geometry, comparisons in Riemannian geometry, symmetric spaces"
+  },
+  "Mathematical Physics (math.MP)": {
+   "note": "math.MP is an alias for math-ph. Articles in this category focus on areas of research that illustrate the application of mathematics to problems in physics, develop mathematical methods for such applications, or provide mathematically rigorous formulations of existing physical theories. Submissions to math-ph should be of interest to both physically oriented mathematicians and mathematically oriented physicists; submissions which are primarily of interest to theoretical physicists or to mathematicians should probably be directed to the respective physics/math categories"
+  },
+  "Numerical Analysis (math.NA)": {
+   "note": "Numerical algorithms for problems in analysis and algebra, scientific computation"
+  },
+  "Number Theory (math.NT)": {
+   "note": "Prime numbers, diophantine equations, analytic number theory, algebraic number theory, arithmetic geometry, Galois theory"
+  },
+  "Operator Algebras (math.OA)": {
+   "note": "Algebras of operators on Hilbert space, C^*-algebras, von Neumann algebras, non-commutative geometry"
+  },
+  "Optimization and Control (math.OC)": {
+   "note": "Operations research, linear programming, control theory, systems theory, optimal control, game theory"
+  },
+  "Probability (math.PR)": {
+   "note": "Theory and applications of probability and stochastic processes: e.g. central limit theorems, large deviations, stochastic differential equations, models from statistical mechanics, queuing theory"
+  },
+  "Quantum Algebra (math.QA)": {
+   "note": "Quantum groups, skein theories, operadic and diagrammatic algebra, quantum field theory"
+  },
+  "Rings and Algebras (math.RA)": {
+   "note": "Non-commutative rings and algebras, non-associative algebras, universal algebra and lattice theory, linear algebra, semigroups"
+  },
+  "Representation Theory (math.RT)": {
+   "note": "Linear representations of algebras and groups, Lie theory, associative algebras, multilinear algebra"
+  },
+  "Symplectic Geometry (math.SG)": {
+   "note": "Hamiltonian systems, symplectic flows, classical integrable systems"
+  },
+  "Spectral Theory (math.SP)": {
+   "note": "Schrodinger operators, operators on manifolds, general differential operators, numerical studies, integral operators, discrete models, resonances, non-self-adjoint operators, random operators/matrices"
+  },
+  "Statistics Theory (math.ST)": {
+   "note": "Applied, computational and theoretical statistics: e.g. statistical inference, regression, time series, multivariate analysis, data analysis, Markov chain Monte Carlo, design of experiments, case studies"
+  },
+  "Cosmology and Nongalactic Astrophysics (astro-ph.CO)": {
+   "note": "Phenomenology of early universe, cosmic microwave background, cosmological parameters, primordial element abundances, extragalactic distance scale, large-scale structure of the universe. Groups, superclusters, voids, intergalactic medium. Particle astrophysics: dark energy, dark matter, baryogenesis, leptogenesis, inflationary models, reheating, monopoles, WIMPs, cosmic strings, primordial black holes, cosmological gravitational radiation"
+  },
+  "Earth and Planetary Astrophysics (astro-ph.EP)": {
+   "note": "Interplanetary medium, planetary physics, planetary astrobiology, extrasolar planets, comets, asteroids, meteorites. Structure and formation of the solar system"
+  },
+  "Astrophysics of Galaxies (astro-ph.GA)": {
+   "note": "Phenomena pertaining to galaxies or the Milky Way. Star clusters, HII regions and planetary nebulae, the interstellar medium, atomic and molecular clouds, dust. Stellar populations. Galactic structure, formation, dynamics. Galactic nuclei, bulges, disks, halo. Active Galactic Nuclei, supermassive black holes, quasars. Gravitational lens systems. The Milky Way and its contents"
+  },
+  "High Energy Astrophysical Phenomena (astro-ph.HE)": {
+   "note": "Cosmic ray production, acceleration, propagation, detection. Gamma ray astronomy and bursts, X-rays, charged particles, supernovae and other explosive phenomena, stellar remnants and accretion systems, jets, microquasars, neutron stars, pulsars, black holes"
+  },
+  "Instrumentation and Methods for Astrophysics (astro-ph.IM)": {
+   "note": "Detector and telescope design, experiment proposals. Laboratory Astrophysics. Methods for data analysis, statistical methods. Software, database design"
+  },
+  "Solar and Stellar Astrophysics (astro-ph.SR)": {
+   "note": "White dwarfs, brown dwarfs, cataclysmic variables. Star formation and protostellar systems, stellar astrobiology, binary and multiple systems of stars, stellar evolution and structure, coronas. Central stars of planetary nebulae. Helioseismology, solar neutrinos, production and detection of gravitational radiation from stellar systems"
+  },
+  "Disordered Systems and Neural Networks (cond-mat.dis-nn)": {
+   "note": "Glasses and spin glasses; properties of random, aperiodic and quasiperiodic systems; transport in disordered media; localization; phenomena mediated by defects and disorder; neural networks"
+  },
+  "Mesoscale and Nanoscale Physics (cond-mat.mes-hall)": {
+   "note": "Semiconducting nanostructures: quantum dots, wires, and wells. Single electronics, spintronics, 2d electron gases, quantum Hall effect, nanotubes, graphene, plasmonic nanostructures"
+  },
+  "Materials Science (cond-mat.mtrl-sci)": {
+   "note": "Techniques, synthesis, characterization, structure. Structural phase transitions, mechanical properties, phonons. Defects, adsorbates, interfaces"
+  },
+  "Other Condensed Matter (cond-mat.other)": {
+   "note": "Work in condensed matter that does not fit into the other cond-mat classifications"
+  },
+  "Quantum Gases (cond-mat.quant-gas)": {
+   "note": "Ultracold atomic and molecular gases, Bose-Einstein condensation, Feshbach resonances, spinor condensates, optical lattices, quantum simulation with cold atoms and molecules, macroscopic interference phenomena"
+  },
+  "Soft Condensed Matter (cond-mat.soft)": {
+   "note": "Membranes, polymers, liquid crystals, glasses, colloids, granular matter"
+  },
+  "Statistical Mechanics (cond-mat.stat-mech)": {
+   "note": "Phase transitions, thermodynamics, field theory, non-equilibrium phenomena, renormalization group and scaling, integrable models, turbulence"
+  },
+  "Strongly Correlated Electrons (cond-mat.str-el)": {
+   "note": "Quantum magnetism, non-Fermi liquids, spin liquids, quantum criticality, charge density waves, metal-insulator transitions"
+  },
+  "Superconductivity (cond-mat.supr-con)": {
+   "note": "Superconductivity: theory, models, experiment. Superflow in helium"
+  },
+  "General Relativity and Quantum Cosmology (gr-qc)": {
+   "note": "General Relativity and Quantum Cosmology Areas of gravitational physics, including experiments and observations related to the detection and interpretation of gravitational waves, experimental tests of gravitational theories, computational general relativity, relativistic astrophysics, solutions to Einstein&#39;s equations and their properties, alternative theories of gravity, classical and quantum cosmology, and quantum gravity."
+  },
+  "High Energy Physics - Experiment (hep-ex)": {
+   "note": "Results from high-energy/particle physics experiments and prospects for future experimental results, including tests of the standard model, measurements of standard model parameters, searches for physics beyond the standard model, and astroparticle physics experimental results. Does not include: detectors and instrumentation nor analysis methods to conduct experiments."
+  },
+  "High Energy Physics - Lattice (hep-lat)": {
+   "note": "Lattice field theory. Phenomenology from lattice field theory. Algorithms for lattice field theory. Hardware for lattice field theory."
+  },
+  "High Energy Physics - Phenomenology (hep-ph)": {
+   "note": "Theoretical particle physics and its interrelation with experiment. Prediction of particle physics observables: models, effective field theories, calculation techniques. Particle physics: analysis of theory through experimental results."
+  },
+  "High Energy Physics - Theory (hep-th)": {
+   "note": "Formal aspects of quantum field theory. String theory, supersymmetry and supergravity."
+  },
+  "Mathematical Physics (math-ph)": {
+   "note": "Articles in this category focus on areas of research that illustrate the application of mathematics to problems in physics, develop mathematical methods for such applications, or provide mathematically rigorous formulations of existing physical theories. Submissions to math-ph should be of interest to both physically oriented mathematicians and mathematically oriented physicists; submissions which are primarily of interest to theoretical physicists or to mathematicians should probably be directed to the respective physics/math categories"
+  },
+  "Adaptation and Self-Organizing Systems (nlin.AO)": {
+   "note": "Adaptation, self-organizing systems, statistical physics, fluctuating systems, stochastic processes, interacting particle systems, machine learning"
+  },
+  "Chaotic Dynamics (nlin.CD)": {
+   "note": "Dynamical systems, chaos, quantum chaos, topological dynamics, cycle expansions, turbulence, propagation"
+  },
+  "Cellular Automata and Lattice Gases (nlin.CG)": {
+   "note": "Computational methods, time series analysis, signal processing, wavelets, lattice gases"
+  },
+  "Pattern Formation and Solitons (nlin.PS)": {
+   "note": "Pattern formation, coherent structures, solitons"
+  },
+  "Exactly Solvable and Integrable Systems (nlin.SI)": {
+   "note": "Exactly solvable systems, integrable PDEs, integrable ODEs, Painleve analysis, integrable discrete maps, solvable lattice models, integrable quantum systems"
+  },
+  "Nuclear Experiment (nucl-ex)": {
+   "note": "Nuclear Experiment Results from experimental nuclear physics including the areas of fundamental interactions, measurements at low- and medium-energy, as well as relativistic heavy-ion collisions. Does not include: detectors and instrumentation nor analysis methods to conduct experiments; descriptions of experimental programs (present or future); comments on published results"
+  },
+  "Nuclear Theory (nucl-th)": {
+   "note": "Nuclear Theory Theory of nuclear structure covering wide area from models of hadron structure to neutron stars. Nuclear equation of states at different external conditions. Theory of nuclear reactions including heavy-ion reactions at low and high energies. It does not include problems of data analysis, physics of nuclear reactors, problems of safety, reactor construction"
+  },
+  "Accelerator Physics (physics.acc-ph)": {
+   "note": "Accelerator theory and simulation. Accelerator technology. Accelerator experiments. Beam Physics. Accelerator design and optimization. Advanced accelerator concepts. Radiation sources including synchrotron light sources and free electron lasers. Applications of accelerators."
+  },
+  "Atmospheric and Oceanic Physics (physics.ao-ph)": {
+   "note": "Atmospheric and oceanic physics and physical chemistry, biogeophysics, and climate science"
+  },
+  "Applied Physics (physics.app-ph)": {
+   "note": "Applications of physics to new technology, including electronic devices, optics, photonics, microwaves, spintronics, advanced materials, metamaterials, nanotechnology, and energy sciences."
+  },
+  "Atomic and Molecular Clusters (physics.atm-clus)": {
+   "note": "Atomic and molecular clusters, nanoparticles: geometric, electronic, optical, chemical, magnetic properties, shell structure, phase transitions, optical spectroscopy, mass spectrometry, photoelectron spectroscopy, ionization potential, electron affinity, interaction with intense light pulses, electron diffraction, light scattering, ab initio calculations, DFT theory, fragmentation, Coulomb explosion, hydrodynamic expansion."
+  },
+  "Atomic Physics (physics.atom-ph)": {
+   "note": "Atomic and molecular structure, spectra, collisions, and data. Atoms and molecules in external fields. Molecular dynamics and coherent and optical control. Cold atoms and molecules. Cold collisions. Optical lattices."
+  },
+  "Biological Physics (physics.bio-ph)": {
+   "note": "Molecular biophysics, cellular biophysics, neurological biophysics, membrane biophysics, single-molecule biophysics, ecological biophysics, quantum phenomena in biological systems (quantum biophysics), theoretical biophysics, molecular dynamics/modeling and simulation, game theory, biomechanics, bioinformatics, microorganisms, virology, evolution, biophysical methods."
+  },
+  "Chemical Physics (physics.chem-ph)": {
+   "note": "Experimental, computational, and theoretical physics of atoms, molecules, and clusters - Classical and quantum description of states, processes, and dynamics; spectroscopy, electronic structure, conformations, reactions, interactions, and phases. Chemical thermodynamics. Disperse systems. High pressure chemistry. Solid state chemistry. Surface and interface chemistry."
+  },
+  "Classical Physics (physics.class-ph)": {
+   "note": "Newtonian and relativistic dynamics; many particle systems; planetary motions; chaos in classical dynamics. Maxwell&#39;s equations and dynamics of charged systems and electromagnetic forces in materials. Vibrating systems such as membranes and cantilevers; optomechanics. Classical waves, including acoustics and elasticity; physics of music and musical instruments. Classical thermodynamics and heat flow problems."
+  },
+  "Computational Physics (physics.comp-ph)": {
+   "note": "All aspects of computational science applied to physics."
+  },
+  "Data Analysis, Statistics and Probability (physics.data-an)": {
+   "note": "Methods, software and hardware for physics data analysis: data processing and storage; measurement methodology; statistical and mathematical aspects such as parametrization and uncertainties."
+  },
+  "Physics Education (physics.ed-ph)": {
+   "note": "Report of results of a research study, laboratory experience, assessment or classroom practice that represents a way to improve teaching and learning in physics. Also, report on misconceptions of students, textbook errors, and other similar information relative to promoting physics understanding."
+  },
+  "Fluid Dynamics (physics.flu-dyn)": {
+   "note": "Turbulence, instabilities, incompressible/compressible flows, reacting flows. Aero/hydrodynamics, fluid-structure interactions, acoustics. Biological fluid dynamics, micro/nanofluidics, interfacial phenomena. Complex fluids, suspensions and granular flows, porous media flows. Geophysical flows, thermoconvective and stratified flows. Mathematical and computational methods for fluid dynamics, fluid flow models, experimental techniques."
+  },
+  "General Physics (physics.gen-ph)": {
+   "note": "Description coming soon"
+  },
+  "Geophysics (physics.geo-ph)": {
+   "note": "Atmospheric physics. Biogeosciences. Computational geophysics. Geographic location. Geoinformatics. Geophysical techniques. Hydrospheric geophysics. Magnetospheric physics. Mathematical geophysics. Planetology. Solar system. Solid earth geophysics. Space plasma physics. Mineral physics. High pressure physics."
+  },
+  "History and Philosophy of Physics (physics.hist-ph)": {
+   "note": "History and philosophy of all branches of physics, astrophysics, and cosmology, including appreciations of physicists."
+  },
+  "Instrumentation and Detectors (physics.ins-det)": {
+   "note": "Instrumentation and Detectors for research in natural science, including optical, molecular, atomic, nuclear and particle physics instrumentation and the associated electronics, services, infrastructure and control equipment."
+  },
+  "Medical Physics (physics.med-ph)": {
+   "note": "Radiation therapy. Radiation dosimetry. Biomedical imaging modelling. Reconstruction, processing, and analysis. Biomedical system modelling and analysis. Health physics. New imaging or therapy modalities."
+  },
+  "Optics (physics.optics)": {
+   "note": "Adaptive optics. Astronomical optics. Atmospheric optics. Biomedical optics. Cardinal points. Collimation. Doppler effect. Fiber optics. Fourier optics. Geometrical optics (Gradient index optics. Holography. Infrared optics. Integrated optics. Laser applications. Laser optical systems. Lasers. Light amplification. Light diffraction. Luminescence. Microoptics. Nano optics. Ocean optics. Optical computing. Optical devices. Optical imaging. Optical materials. Optical metrology. Optical microscopy. Optical properties. Optical signal processing. Optical testing techniques. Optical wave propagation."
+  },
+  "Plasma Physics (physics.plasm-ph)": {
+   "note": "Fundamental plasma physics. Magnetically Confined Plasmas (includes magnetic fusion energy research). High Energy Density Plasmas (inertial confinement plasmas, laser-plasma interactions). Ionospheric, Heliophysical, and Astrophysical plasmas (includes sun and solar system plasmas). Lasers, Accelerators, and Radiation Generation. Low temperature plasmas and plasma applications (include dusty plasmas, semiconductor etching, plasma-based nanotechnology, medical applications). Plasma Diagnostics, Engineering and Enabling Technologies (includes fusion reactor design, heating systems, diagnostics, "
+  },
+  "Popular Physics (physics.pop-ph)": {
+   "note": "Description coming soon"
+  },
+  "Physics and Society (physics.soc-ph)": {
+   "note": "Structure, dynamics and collective behavior of societies and groups (human or otherwise). Quantitative analysis of social networks and other complex networks. Physics and engineering of infrastructure and systems of broad societal impact (e.g., energy grids, transportation networks)."
+  },
+  "Space Physics (physics.space-ph)": {
+   "note": "Space plasma physics. Heliophysics. Space weather. Planetary magnetospheres, ionospheres and magnetotail. Auroras. Interplanetary space. Cosmic rays. Synchrotron radiation. Radio astronomy."
+  },
+  "Quantum Physics (quant-ph)": {
+   "note": "Description coming soon"
+  },
+  "Biomolecules (q-bio.BM)": {
+   "note": "DNA, RNA, proteins, lipids, etc.; molecular structures and folding kinetics; molecular interactions; single-molecule manipulation."
+  },
+  "Cell Behavior (q-bio.CB)": {
+   "note": "Cell-cell signaling and interaction; morphogenesis and development; apoptosis; bacterial conjugation; viral-host interaction; immunology"
+  },
+  "Genomics (q-bio.GN)": {
+   "note": "DNA sequencing and assembly; gene and motif finding; RNA editing and alternative splicing; genomic structure and processes (replication, transcription, methylation, etc); mutational processes."
+  },
+  "Molecular Networks (q-bio.MN)": {
+   "note": "Gene regulation, signal transduction, proteomics, metabolomics, gene and enzymatic networks"
+  },
+  "Neurons and Cognition (q-bio.NC)": {
+   "note": "Synapse, cortex, neuronal dynamics, neural network, sensorimotor control, behavior, attention"
+  },
+  "Other Quantitative Biology (q-bio.OT)": {
+   "note": "Work in quantitative biology that does not fit into the other q-bio classifications"
+  },
+  "Populations and Evolution (q-bio.PE)": {
+   "note": "Population dynamics, spatio-temporal and epidemiological models, dynamic speciation, co-evolution, biodiversity, foodwebs, aging; molecular evolution and phylogeny; directed evolution; origin of life"
+  },
+  "Quantitative Methods (q-bio.QM)": {
+   "note": "All experimental, numerical, statistical and mathematical contributions of value to biology"
+  },
+  "Subcellular Processes (q-bio.SC)": {
+   "note": "Assembly and control of subcellular structures (channels, organelles, cytoskeletons, capsules, etc.); molecular motors, transport, subcellular localization; mitosis and meiosis"
+  },
+  "Tissues and Organs (q-bio.TO)": {
+   "note": "Blood flow in vessels, biomechanics of bones, electrical waves, endocrine system, tumor growth"
+  },
+  "Computational Finance (q-fin.CP)": {
+   "note": "Computational methods, including Monte Carlo, PDE, lattice and other numerical methods with applications to financial modeling"
+  },
+  "Economics (q-fin.EC)": {
+   "note": "q-fin.EC is an alias for econ.GN. Economics, including micro and macro economics, international economics, theory of the firm, labor economics, and other economic topics outside finance"
+  },
+  "General Finance (q-fin.GN)": {
+   "note": "Development of general quantitative methodologies with applications in finance"
+  },
+  "Mathematical Finance (q-fin.MF)": {
+   "note": "Mathematical and analytical methods of finance, including stochastic, probabilistic and functional analysis, algebraic, geometric and other methods"
+  },
+  "Portfolio Management (q-fin.PM)": {
+   "note": "Security selection and optimization, capital allocation, investment strategies and performance measurement"
+  },
+  "Pricing of Securities (q-fin.PR)": {
+   "note": "Valuation and hedging of financial securities, their derivatives, and structured products"
+  },
+  "Risk Management (q-fin.RM)": {
+   "note": "Measurement and management of financial risks in trading, banking, insurance, corporate and other applications"
+  },
+  "Statistical Finance (q-fin.ST)": {
+   "note": "Statistical, econometric and econophysics analyses with applications to financial markets and economic data"
+  },
+  "Trading and Market Microstructure (q-fin.TR)": {
+   "note": "Market microstructure, liquidity, exchange and auction design, automated trading, agent-based modeling and market-making"
+  },
+  "Applications (stat.AP)": {
+   "note": "Biology, Education, Epidemiology, Engineering, Environmental Sciences, Medical, Physical Sciences, Quality Control, Social Sciences"
+  },
+  "Computation (stat.CO)": {
+   "note": "Algorithms, Simulation, Visualization"
+  },
+  "Methodology (stat.ME)": {
+   "note": "Design, Surveys, Model Selection, Multiple Testing, Multivariate Methods, Signal and Image Processing, Time Series, Smoothing, Spatial Statistics, Survival Analysis, Nonparametric and Semiparametric Methods"
+  },
+  "Machine Learning (stat.ML)": {
+   "note": "Covers machine learning papers (supervised, unsupervised, semi-supervised learning, graphical models, reinforcement learning, bandits, high dimensional inference, etc.) with a statistical or theoretical grounding"
+  },
+  "Other Statistics (stat.OT)": {
+   "note": "Work in statistics that does not fit into the other stat classifications"
+  },
+  "Statistics Theory (stat.TH)": {
+   "note": "stat.TH is an alias for math.ST. Asymptotics, Bayesian Inference, Decision Theory, Estimation, Foundations, Inference, Testing."
+  }
+ },
+ "urls": {
+  "Artificial Intelligence (cs.AI)": "https://arxiv.org/list/cs.AI/recent",
+  "Hardware Architecture (cs.AR)": "https://arxiv.org/list/cs.AR/recent",
+  "Computational Complexity (cs.CC)": "https://arxiv.org/list/cs.CC/recent",
+  "Computational Engineering, Finance, and Science (cs.CE)": "https://arxiv.org/list/cs.CE/recent",
+  "Computational Geometry (cs.CG)": "https://arxiv.org/list/cs.CG/recent",
+  "Computation and Language (cs.CL)": "https://arxiv.org/list/cs.CL/recent",
+  "Cryptography and Security (cs.CR)": "https://arxiv.org/list/cs.CR/recent",
+  "Computer Vision and Pattern Recognition (cs.CV)": "https://arxiv.org/list/cs.CV/recent",
+  "Computers and Society (cs.CY)": "https://arxiv.org/list/cs.CY/recent",
+  "Databases (cs.DB)": "https://arxiv.org/list/cs.DB/recent",
+  "Distributed, Parallel, and Cluster Computing (cs.DC)": "https://arxiv.org/list/cs.DC/recent",
+  "Digital Libraries (cs.DL)": "https://arxiv.org/list/cs.DL/recent",
+  "Discrete Mathematics (cs.DM)": "https://arxiv.org/list/cs.DM/recent",
+  "Data Structures and Algorithms (cs.DS)": "https://arxiv.org/list/cs.DS/recent",
+  "Emerging Technologies (cs.ET)": "https://arxiv.org/list/cs.ET/recent",
+  "Formal Languages and Automata Theory (cs.FL)": "https://arxiv.org/list/cs.FL/recent",
+  "General Literature (cs.GL)": "https://arxiv.org/list/cs.GL/recent",
+  "Graphics (cs.GR)": "https://arxiv.org/list/cs.GR/recent",
+  "Computer Science and Game Theory (cs.GT)": "https://arxiv.org/list/cs.GT/recent",
+  "Human-Computer Interaction (cs.HC)": "https://arxiv.org/list/cs.HC/recent",
+  "Information Retrieval (cs.IR)": "https://arxiv.org/list/cs.IR/recent",
+  "Information Theory (cs.IT)": "https://arxiv.org/list/cs.IT/recent",
+  "Machine Learning (cs.LG)": "https://arxiv.org/list/cs.LG/recent",
+  "Logic in Computer Science (cs.LO)": "https://arxiv.org/list/cs.LO/recent",
+  "Multiagent Systems (cs.MA)": "https://arxiv.org/list/cs.MA/recent",
+  "Multimedia (cs.MM)": "https://arxiv.org/list/cs.MM/recent",
+  "Mathematical Software (cs.MS)": "https://arxiv.org/list/cs.MS/recent",
+  "Numerical Analysis (cs.NA)": "https://arxiv.org/list/cs.NA/recent",
+  "Neural and Evolutionary Computing (cs.NE)": "https://arxiv.org/list/cs.NE/recent",
+  "Networking and Internet Architecture (cs.NI)": "https://arxiv.org/list/cs.NI/recent",
+  "Other Computer Science (cs.OH)": "https://arxiv.org/list/cs.OH/recent",
+  "Operating Systems (cs.OS)": "https://arxiv.org/list/cs.OS/recent",
+  "Performance (cs.PF)": "https://arxiv.org/list/cs.PF/recent",
+  "Programming Languages (cs.PL)": "https://arxiv.org/list/cs.PL/recent",
+  "Robotics (cs.RO)": "https://arxiv.org/list/cs.RO/recent",
+  "Symbolic Computation (cs.SC)": "https://arxiv.org/list/cs.SC/recent",
+  "Sound (cs.SD)": "https://arxiv.org/list/cs.SD/recent",
+  "Software Engineering (cs.SE)": "https://arxiv.org/list/cs.SE/recent",
+  "Social and Information Networks (cs.SI)": "https://arxiv.org/list/cs.SI/recent",
+  "Systems and Control (cs.SY)": "https://arxiv.org/list/cs.SY/recent",
+  "Econometrics (econ.EM)": "https://arxiv.org/list/econ.EM/recent",
+  "General Economics (econ.GN)": "https://arxiv.org/list/econ.GN/recent",
+  "Theoretical Economics (econ.TH)": "https://arxiv.org/list/econ.TH/recent",
+  "Audio and Speech Processing (eess.AS)": "https://arxiv.org/list/eess.AS/recent",
+  "Image and Video Processing (eess.IV)": "https://arxiv.org/list/eess.IV/recent",
+  "Signal Processing (eess.SP)": "https://arxiv.org/list/eess.SP/recent",
+  "Systems and Control (eess.SY)": "https://arxiv.org/list/eess.SY/recent",
+  "Commutative Algebra (math.AC)": "https://arxiv.org/list/math.AC/recent",
+  "Algebraic Geometry (math.AG)": "https://arxiv.org/list/math.AG/recent",
+  "Analysis of PDEs (math.AP)": "https://arxiv.org/list/math.AP/recent",
+  "Algebraic Topology (math.AT)": "https://arxiv.org/list/math.AT/recent",
+  "Classical Analysis and ODEs (math.CA)": "https://arxiv.org/list/math.CA/recent",
+  "Combinatorics (math.CO)": "https://arxiv.org/list/math.CO/recent",
+  "Category Theory (math.CT)": "https://arxiv.org/list/math.CT/recent",
+  "Complex Variables (math.CV)": "https://arxiv.org/list/math.CV/recent",
+  "Differential Geometry (math.DG)": "https://arxiv.org/list/math.DG/recent",
+  "Dynamical Systems (math.DS)": "https://arxiv.org/list/math.DS/recent",
+  "Functional Analysis (math.FA)": "https://arxiv.org/list/math.FA/recent",
+  "General Mathematics (math.GM)": "https://arxiv.org/list/math.GM/recent",
+  "General Topology (math.GN)": "https://arxiv.org/list/math.GN/recent",
+  "Group Theory (math.GR)": "https://arxiv.org/list/math.GR/recent",
+  "Geometric Topology (math.GT)": "https://arxiv.org/list/math.GT/recent",
+  "History and Overview (math.HO)": "https://arxiv.org/list/math.HO/recent",
+  "Information Theory (math.IT)": "https://arxiv.org/list/math.IT/recent",
+  "K-Theory and Homology (math.KT)": "https://arxiv.org/list/math.KT/recent",
+  "Logic (math.LO)": "https://arxiv.org/list/math.LO/recent",
+  "Metric Geometry (math.MG)": "https://arxiv.org/list/math.MG/recent",
+  "Mathematical Physics (math.MP)": "https://arxiv.org/list/math.MP/recent",
+  "Numerical Analysis (math.NA)": "https://arxiv.org/list/math.NA/recent",
+  "Number Theory (math.NT)": "https://arxiv.org/list/math.NT/recent",
+  "Operator Algebras (math.OA)": "https://arxiv.org/list/math.OA/recent",
+  "Optimization and Control (math.OC)": "https://arxiv.org/list/math.OC/recent",
+  "Probability (math.PR)": "https://arxiv.org/list/math.PR/recent",
+  "Quantum Algebra (math.QA)": "https://arxiv.org/list/math.QA/recent",
+  "Rings and Algebras (math.RA)": "https://arxiv.org/list/math.RA/recent",
+  "Representation Theory (math.RT)": "https://arxiv.org/list/math.RT/recent",
+  "Symplectic Geometry (math.SG)": "https://arxiv.org/list/math.SG/recent",
+  "Spectral Theory (math.SP)": "https://arxiv.org/list/math.SP/recent",
+  "Statistics Theory (math.ST)": "https://arxiv.org/list/math.ST/recent",
+  "Cosmology and Nongalactic Astrophysics (astro-ph.CO)": "https://arxiv.org/list/astro-ph.CO/recent",
+  "Earth and Planetary Astrophysics (astro-ph.EP)": "https://arxiv.org/list/astro-ph.EP/recent",
+  "Astrophysics of Galaxies (astro-ph.GA)": "https://arxiv.org/list/astro-ph.GA/recent",
+  "High Energy Astrophysical Phenomena (astro-ph.HE)": "https://arxiv.org/list/astro-ph.HE/recent",
+  "Instrumentation and Methods for Astrophysics (astro-ph.IM)": "https://arxiv.org/list/astro-ph.IM/recent",
+  "Solar and Stellar Astrophysics (astro-ph.SR)": "https://arxiv.org/list/astro-ph.SR/recent",
+  "Disordered Systems and Neural Networks (cond-mat.dis-nn)": "https://arxiv.org/list/cond-mat.dis-nn/recent",
+  "Mesoscale and Nanoscale Physics (cond-mat.mes-hall)": "https://arxiv.org/list/cond-mat.mes-hall/recent",
+  "Materials Science (cond-mat.mtrl-sci)": "https://arxiv.org/list/cond-mat.mtrl-sci/recent",
+  "Other Condensed Matter (cond-mat.other)": "https://arxiv.org/list/cond-mat.other/recent",
+  "Quantum Gases (cond-mat.quant-gas)": "https://arxiv.org/list/cond-mat.quant-gas/recent",
+  "Soft Condensed Matter (cond-mat.soft)": "https://arxiv.org/list/cond-mat.soft/recent",
+  "Statistical Mechanics (cond-mat.stat-mech)": "https://arxiv.org/list/cond-mat.stat-mech/recent",
+  "Strongly Correlated Electrons (cond-mat.str-el)": "https://arxiv.org/list/cond-mat.str-el/recent",
+  "Superconductivity (cond-mat.supr-con)": "https://arxiv.org/list/cond-mat.supr-con/recent",
+  "General Relativity and Quantum Cosmology (gr-qc)": "https://arxiv.org/list/gr-qc/recent",
+  "High Energy Physics - Experiment (hep-ex)": "https://arxiv.org/list/hep-ex/recent",
+  "High Energy Physics - Lattice (hep-lat)": "https://arxiv.org/list/hep-lat/recent",
+  "High Energy Physics - Phenomenology (hep-ph)": "https://arxiv.org/list/hep-ph/recent",
+  "High Energy Physics - Theory (hep-th)": "https://arxiv.org/list/hep-th/recent",
+  "Mathematical Physics (math-ph)": "https://arxiv.org/list/math-ph/recent",
+  "Adaptation and Self-Organizing Systems (nlin.AO)": "https://arxiv.org/list/nlin.AO/recent",
+  "Chaotic Dynamics (nlin.CD)": "https://arxiv.org/list/nlin.CD/recent",
+  "Cellular Automata and Lattice Gases (nlin.CG)": "https://arxiv.org/list/nlin.CG/recent",
+  "Pattern Formation and Solitons (nlin.PS)": "https://arxiv.org/list/nlin.PS/recent",
+  "Exactly Solvable and Integrable Systems (nlin.SI)": "https://arxiv.org/list/nlin.SI/recent",
+  "Nuclear Experiment (nucl-ex)": "https://arxiv.org/list/nucl-ex/recent",
+  "Nuclear Theory (nucl-th)": "https://arxiv.org/list/nucl-th/recent",
+  "Accelerator Physics (physics.acc-ph)": "https://arxiv.org/list/physics.acc-ph/recent",
+  "Atmospheric and Oceanic Physics (physics.ao-ph)": "https://arxiv.org/list/physics.ao-ph/recent",
+  "Applied Physics (physics.app-ph)": "https://arxiv.org/list/physics.app-ph/recent",
+  "Atomic and Molecular Clusters (physics.atm-clus)": "https://arxiv.org/list/physics.atm-clus/recent",
+  "Atomic Physics (physics.atom-ph)": "https://arxiv.org/list/physics.atom-ph/recent",
+  "Biological Physics (physics.bio-ph)": "https://arxiv.org/list/physics.bio-ph/recent",
+  "Chemical Physics (physics.chem-ph)": "https://arxiv.org/list/physics.chem-ph/recent",
+  "Classical Physics (physics.class-ph)": "https://arxiv.org/list/physics.class-ph/recent",
+  "Computational Physics (physics.comp-ph)": "https://arxiv.org/list/physics.comp-ph/recent",
+  "Data Analysis, Statistics and Probability (physics.data-an)": "https://arxiv.org/list/physics.data-an/recent",
+  "Physics Education (physics.ed-ph)": "https://arxiv.org/list/physics.ed-ph/recent",
+  "Fluid Dynamics (physics.flu-dyn)": "https://arxiv.org/list/physics.flu-dyn/recent",
+  "General Physics (physics.gen-ph)": "https://arxiv.org/list/physics.gen-ph/recent",
+  "Geophysics (physics.geo-ph)": "https://arxiv.org/list/physics.geo-ph/recent",
+  "History and Philosophy of Physics (physics.hist-ph)": "https://arxiv.org/list/physics.hist-ph/recent",
+  "Instrumentation and Detectors (physics.ins-det)": "https://arxiv.org/list/physics.ins-det/recent",
+  "Medical Physics (physics.med-ph)": "https://arxiv.org/list/physics.med-ph/recent",
+  "Optics (physics.optics)": "https://arxiv.org/list/physics.optics/recent",
+  "Plasma Physics (physics.plasm-ph)": "https://arxiv.org/list/physics.plasm-ph/recent",
+  "Popular Physics (physics.pop-ph)": "https://arxiv.org/list/physics.pop-ph/recent",
+  "Physics and Society (physics.soc-ph)": "https://arxiv.org/list/physics.soc-ph/recent",
+  "Space Physics (physics.space-ph)": "https://arxiv.org/list/physics.space-ph/recent",
+  "Quantum Physics (quant-ph)": "https://arxiv.org/list/quant-ph/recent",
+  "Biomolecules (q-bio.BM)": "https://arxiv.org/list/q-bio.BM/recent",
+  "Cell Behavior (q-bio.CB)": "https://arxiv.org/list/q-bio.CB/recent",
+  "Genomics (q-bio.GN)": "https://arxiv.org/list/q-bio.GN/recent",
+  "Molecular Networks (q-bio.MN)": "https://arxiv.org/list/q-bio.MN/recent",
+  "Neurons and Cognition (q-bio.NC)": "https://arxiv.org/list/q-bio.NC/recent",
+  "Other Quantitative Biology (q-bio.OT)": "https://arxiv.org/list/q-bio.OT/recent",
+  "Populations and Evolution (q-bio.PE)": "https://arxiv.org/list/q-bio.PE/recent",
+  "Quantitative Methods (q-bio.QM)": "https://arxiv.org/list/q-bio.QM/recent",
+  "Subcellular Processes (q-bio.SC)": "https://arxiv.org/list/q-bio.SC/recent",
+  "Tissues and Organs (q-bio.TO)": "https://arxiv.org/list/q-bio.TO/recent",
+  "Computational Finance (q-fin.CP)": "https://arxiv.org/list/q-fin.CP/recent",
+  "Economics (q-fin.EC)": "https://arxiv.org/list/q-fin.EC/recent",
+  "General Finance (q-fin.GN)": "https://arxiv.org/list/q-fin.GN/recent",
+  "Mathematical Finance (q-fin.MF)": "https://arxiv.org/list/q-fin.MF/recent",
+  "Portfolio Management (q-fin.PM)": "https://arxiv.org/list/q-fin.PM/recent",
+  "Pricing of Securities (q-fin.PR)": "https://arxiv.org/list/q-fin.PR/recent",
+  "Risk Management (q-fin.RM)": "https://arxiv.org/list/q-fin.RM/recent",
+  "Statistical Finance (q-fin.ST)": "https://arxiv.org/list/q-fin.ST/recent",
+  "Trading and Market Microstructure (q-fin.TR)": "https://arxiv.org/list/q-fin.TR/recent",
+  "Applications (stat.AP)": "https://arxiv.org/list/stat.AP/recent",
+  "Computation (stat.CO)": "https://arxiv.org/list/stat.CO/recent",
+  "Methodology (stat.ME)": "https://arxiv.org/list/stat.ME/recent",
+  "Machine Learning (stat.ML)": "https://arxiv.org/list/stat.ML/recent",
+  "Other Statistics (stat.OT)": "https://arxiv.org/list/stat.OT/recent",
+  "Statistics Theory (stat.TH)": "https://arxiv.org/list/stat.TH/recent"
+ }
+}

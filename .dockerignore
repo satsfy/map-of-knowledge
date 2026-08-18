@@ -1,0 +1,4 @@
+design/
+venv/
+__pycache__/
+.env

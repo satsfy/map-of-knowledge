@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Map of Knowledge</title>
+<meta name="description" content="A navigational instrument over the fields of study and inquiry.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%23262a60%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%277%27 fill=%27none%27 stroke=%27%23b5abfc%27 stroke-width=%272%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+<div class="page">
+  <header class="topbar">
+    <div class="topbar-row">
+      <div>
+        <div class="title-row">
+          <h1>Map of Knowledge</h1>
+        </div>
+      </div>
+      <div class="stats">
+        <div><div class="stat-n" id="nFields">0</div><div class="stat-l">fields</div></div>
+        <div><div class="stat-n" id="nGroups">0</div><div class="stat-l">groups</div></div>
+        <div><div class="stat-n accent" id="nLinks">0</div><div class="stat-l">cross-links</div></div>
+      </div>
+    </div>
+    <div class="controls">
+      <nav class="tabs" id="tabs" aria-label="Datasets"></nav>
+      <span class="vsep"></span>
+      <input class="input" id="q" type="search" placeholder="Search  fields…" autocomplete="off">
+      <button type="button" class="btn btn-secondary" id="toggleLinks">All cross-links</button>
+      <button type="button" class="btn btn-secondary" id="toggleDensity">Compact</button>
+      <span class="status" id="status"></span>
+    </div>
+  </header>
+
+  <div class="body">
+    <nav class="sidebar" id="tree" aria-label="Field index"></nav>
+    <main>
+      <div class="canvas" id="canvas">
+        <div class="link-layer" id="linkLayer"></div>
+        <div class="grid" id="grid"></div>
+      </div>
+
+
+    </main>
+
+    <div id="float" class="float" hidden></div>
+  </div>
+  <footer class="site-footer">&copy; 2026 made by <a href="https://satsfy.cc" target="_blank" rel="noopener">satsfy</a></footer>
+</div>
+<script src="/static/js/app.js"></script>
+</body>
+</html>

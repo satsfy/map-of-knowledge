@@ -1,0 +1,9 @@
+[
+ { "id": "map", "label": "Map of Knowledge", "file": "knowledge.json", "house": true },
+ { "id": "arxiv", "label": "arXiv", "file": "arxiv.json" },
+ { "id": "msc", "label": "MSC 2020", "file": "msc.json" },
+ { "id": "acm", "label": "ACM CCS", "file": "acm.json" },
+ { "id": "jel", "label": "JEL", "file": "jel.json" },
+ { "id": "philpapers", "label": "PhilPapers", "file": "philpapers.json" },
+ { "id": "ssrn", "label": "SSRN", "file": "ssrn.json" }
+]

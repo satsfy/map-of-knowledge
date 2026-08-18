@@ -1,0 +1,2679 @@
+{
+ "version": 2,
+ "source": {
+  "label": "JEL",
+  "home": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel"
+ },
+ "branches": [
+  {
+   "code": "A",
+   "name": "General Economics and Teaching",
+   "description": "JEL classification section A.",
+   "mode": "Journal of Economic Literature classification.",
+   "divisions": [
+    {
+     "name": null,
+     "groups": [
+      {
+       "name": "A1 General Economics",
+       "fields": [
+        "General (A10)",
+        "Role of Economics; Role of Economists; Market for Economists (A11)",
+        "Relation of Economics to Other Disciplines (A12)",
+        "Relation of Economics to Social Values (A13)",
+        "Sociology of Economics (A14)",
+        "Other (A19)"
+       ]
+      },
+      {
+       "name": "A2 Economic Education and Teaching of Economics",
+       "fields": [
+        "General (A20)",
+        "Pre-college (A21)",
+        "Undergraduate (A22)",
+        "Graduate (A23)",
+        "Other (A29)"
+       ]
+      },
+      {
+       "name": "A3 Collective Works",
+       "fields": [
+        "General (A30)",
+        "Collected Writings of Individuals (A31)",
+        "Collective Volumes (A32)",
+        "Handbooks (A33)",
+        "Other (A39)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "B",
+   "name": "History of Economic Thought, Methodology, and Heterodox Approaches",
+   "description": "JEL classification section B.",
+   "mode": "Journal of Economic Literature classification.",
+   "divisions": [
+    {
+     "name": null,
+     "groups": [
+      {
+       "name": "B0 General",
+       "fields": [
+        "General (B00)"
+       ]
+      },
+      {
+       "name": "B1 History of Economic Thought through 1925",
+       "fields": [
+        "General (B10)",
+        "Preclassical (Ancient, Medieval, Mercantilist, Physiocratic) (B11)",
+        "Classical (includes Adam Smith) (B12)",
+        "Neoclassical through 1925 (Austrian, Marshallian, Walrasian, Wicksellian) (B13)",
+        "Socialist; Marxist (B14)",
+        "Historical; Institutional; Evolutionary (B15)",
+        "Quantitative and Mathematical (B16)",
+        "International Trade and Finance (B17)",
+        "Other (B19)"
+       ]
+      },
+      {
+       "name": "B2 History of Economic Thought since 1925",
+       "fields": [
+        "General (B20)",
+        "Microeconomics (B21)",
+        "Macroeconomics (B22)",
+        "Econometrics; Quantitative and Mathematical Studies (B23)",
+        "Socialist; Marxist; Sraffian (B24)",
+        "Historical; Institutional; Evolutionary; Austrian; Stockholm School (B25)",
+        "Financial Economics (B26)",
+        "International Trade and Finance (B27)",
+        "Other (B29)"
+       ]
+      },
+      {
+       "name": "B3 History of Economic Thought:  Individuals",
+       "fields": [
+        "General (B30)",
+        "Individuals (B31)",
+        "Obituaries (B32)"
+       ]
+      },
+      {
+       "name": "B4 Economic Methodology",
+       "fields": [
+        "General (B40)",
+        "Economic Methodology (B41)",
+        "Other (B49)"
+       ]
+      },
+      {
+       "name": "B5 Current Heterodox Approaches",
+       "fields": [
+        "General (B50)",
+        "Socialist; Marxian; Sraffian (B51)",
+        "Historical; Institutional; Evolutionary; Modern Monetary Theory (B52)",
+        "Austrian (B53)",
+        "Feminist Economics (B54)",
+        "Social Economics (B55)",
+        "Other (B59)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "C",
+   "name": "Mathematical and Quantitative Methods",
+   "description": "JEL classification section C.",
+   "mode": "Journal of Economic Literature classification.",
+   "divisions": [
+    {
+     "name": null,
+     "groups": [
+      {
+       "name": "C0 General",
+       "fields": [
+        "General (C00)",
+        "Econometrics (C01)",
+        "Mathematical Methods (C02)"
+       ]
+      },
+      {
+       "name": "C1 Econometric and Statistical Methods and Methodology:  General",
+       "fields": [
+        "General (C10)",
+        "Bayesian Analysis: General (C11)",
+        "Hypothesis Testing: General (C12)",
+        "Estimation: General (C13)",
+        "Semiparametric and Nonparametric Methods: General (C14)",
+        "Statistical Simulation Methods: General (C15)",
+        "Methodological Issues: General (C18)",
+        "Other (C19)"
+       ]
+      },
+      {
+       "name": "C2 Single Equation Models; Single Variables",
+       "fields": [
+        "General (C20)",
+        "Cross-Sectional Models; Spatial Models; Treatment Effect Models; Quantile Regressions (C21)",
+        "Time-Series Models; Dynamic Quantile Regressions; Dynamic Treatment Effect Models; Diffusion Processes (C22)",
+        "Panel Data Models; Spatio-temporal Models (C23)",
+        "Truncated and Censored Models; Switching Regression Models; Threshold Regression Models (C24)",
+        "Discrete Regression and Qualitative Choice Models; Discrete Regressors; Proportions; Probabilities (C25)",
+        "Instrumental Variables (IV) Estimation (C26)",
+        "Other (C29)"
+       ]
+      },
+      {
+       "name": "C3 Multiple or Simultaneous Equation Models; Multiple Variables",
+       "fields": [
+        "General (C30)",
+        "Cross-Sectional Models; Spatial Models; Treatment Effect Models; Quantile Regressions; Social Interaction Models (C31)",
+        "Time-Series Models; Dynamic Quantile Regressions; Dynamic Treatment Effect Models; Diffusion Processes; State Space Models (C32)",
+        "Panel Data Models; Spatio-temporal Models (C33)",
+        "Truncated and Censored Models; Switching Regression Models (C34)",
+        "Discrete Regression and Qualitative Choice Models; Discrete Regressors; Proportions (C35)",
+        "Instrumental Variables (IV) Estimation (C36)",
+        "Classification Methods; Cluster Analysis; Principal Components; Factor Models (C38)",
+        "Other (C39)"
+       ]
+      },
+      {
+       "name": "C4 Econometric and Statistical Methods:  Special Topics",
+       "fields": [
+        "General (C40)",
+        "Duration Analysis; Optimal Timing Strategies (C41)",
+        "Index Numbers and Aggregation (C43)",
+        "Operations Research; Statistical Decision Theory (C44)",
+        "Neural Networks and Related Topics (C45)",
+        "Specific Distributions; Specific Statistics (C46)",
+        "Other (C49)"
+       ]
+      },
+      {
+       "name": "C5 Econometric Modeling",
+       "fields": [
+        "General (C50)",
+        "Model Construction and Estimation (C51)",
+        "Model Evaluation, Validation, and Selection (C52)",
+        "Forecasting and Prediction Methods; Simulation Methods (C53)",
+        "Quantitative Policy Modeling (C54)",
+        "Large Data Sets: Modeling and Analysis (C55)",
+        "Econometrics of Games and Auctions (C57)",
+        "Financial Econometrics (C58)",
+        "Other (C59)"
+       ]
+      },
+      {
+       "name": "C6 Mathematical Methods; Programming Models; Mathematical and Simulation Modeling",
+       "fields": [
+        "General (C60)",
+        "Optimization Techniques; Programming Models; Dynamic Analysis (C61)",
+        "Existence and Stability Conditions of Equilibrium (C62)",
+        "Computational Techniques; Simulation Modeling (C63)",
+        "Miscellaneous Mathematical Tools (C65)",
+        "Input&ndash;Output Models (C67)",
+        "Computable General Equilibrium Models (C68)",
+        "Other (C69)"
+       ]
+      },
+      {
+       "name": "C7 Game Theory and Bargaining Theory",
+       "fields": [
+        "General (C70)",
+        "Cooperative Games (C71)",
+        "Noncooperative Games (C72)",
+        "Stochastic and Dynamic Games; Evolutionary Games; Repeated Games (C73)",
+        "Bargaining Theory; Matching Theory (C78)",
+        "Other (C79)"
+       ]
+      },
+      {
+       "name": "C8 Data Collection and Data Estimation Methodology; Computer Programs",
+       "fields": [
+        "General (C80)",
+        "Methodology for Collecting, Estimating, and Organizing Microeconomic Data; Data Access (C81)",
+        "Methodology for Collecting, Estimating, and Organizing Macroeconomic Data; Data Access (C82)",
+        "Survey Methods; Sampling Methods (C83)",
+        "Econometric Software (C87)",
+        "Other Computer Software (C88)",
+        "Other (C89)"
+       ]
+      },
+      {
+       "name": "C9 Design of Experiments",
+       "fields": [
+        "General (C90)",
+        "Laboratory, Individual Behavior (C91)",
+        "Laboratory, Group Behavior (C92)",
+        "Field Experiments (C93)",
+        "Other (C99)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "D",
+   "name": "Microeconomics",
+   "description": "JEL classification section D.",
+   "mode": "Journal of Economic Literature classification.",
+   "divisions": [
+    {
+     "name": null,
+     "groups": [
+      {
+       "name": "D0 General",
+       "fields": [
+        "General (D00)",
+        "Microeconomic Behavior: Underlying Principles (D01)",
+        "Institutions: Design, Formation, Operations, and Impact (D02)",
+        "Microeconomic Policy: Formulation, Implementation, and Evaluation (D04)"
+       ]
+      },
+      {
+       "name": "D1 Household Behavior and Family Economics",
+       "fields": [
+        "General (D10)",
+        "Consumer Economics: Theory (D11)",
+        "Consumer Economics: Empirical Analysis (D12)",
+        "Household Production and Intrahousehold Allocation (D13)",
+        "Household Saving; Personal Finance (D14)",
+        "Intertemporal Household Choice; Life Cycle Models and Saving (D15)",
+        "Collaborative Consumption (D16)",
+        "Consumer Protection (D18)",
+        "Other (D19)"
+       ]
+      },
+      {
+       "name": "D2 Production and Organizations",
+       "fields": [
+        "General (D20)",
+        "Firm Behavior: Theory (D21)",
+        "Firm Behavior: Empirical Analysis (D22)",
+        "Organizational Behavior; Transaction Costs; Property Rights (D23)",
+        "Production; Cost; Capital; Capital, Total Factor, and Multifactor Productivity; Capacity (D24)",
+        "Intertemporal Firm Choice: Investment, Capacity, and Financing (D25)",
+        "Crowd-Based Firms (D26)",
+        "Other (D29)"
+       ]
+      },
+      {
+       "name": "D3 Distribution",
+       "fields": [
+        "General (D30)",
+        "Personal Income, Wealth, and Their Distributions (D31)",
+        "Factor Income Distribution (D33)",
+        "Other (D39)"
+       ]
+      },
+      {
+       "name": "D4 Market Structure, Pricing, and Design",
+       "fields": [
+        "General (D40)",
+        "Perfect Competition (D41)",
+        "Monopoly (D42)",
+        "Oligopoly and Other Forms of Market Imperfection (D43)",
+        "Auctions (D44)",
+        "Rationing; Licensing (D45)",
+        "Value Theory (D46)",
+        "Market Design (D47)",
+        "Other (D49)"
+       ]
+      },
+      {
+       "name": "D5 General Equilibrium and Disequilibrium",
+       "fields": [
+        "General (D50)",
+        "Exchange and Production Economies (D51)",
+        "Incomplete Markets (D52)",
+        "Financial Markets (D53)",
+        "Input&ndash;Output Tables and Analysis (D57)",
+        "Computable and Other Applied General Equilibrium Models (D58)",
+        "Other (D59)"
+       ]
+      },
+      {
+       "name": "D6 Welfare Economics",
+       "fields": [
+        "General (D60)",
+        "Allocative Efficiency; Cost&ndash;Benefit Analysis (D61)",
+        "Externalities (D62)",
+        "Equity, Justice, Inequality, and Other Normative Criteria and Measurement (D63)",
+        "Altruism; Philanthropy; Intergenerational Transfers (D64)",
+        "Other (D69)"
+       ]
+      },
+      {
+       "name": "D7 Analysis of Collective Decision-Making",
+       "fields": [
+        "General (D70)",
+        "Social Choice; Clubs; Committees; Associations (D71)",
+        "Political Processes: Rent-Seeking, Lobbying, Elections, Legislatures, and Voting Behavior (D72)",
+        "Bureaucracy; Administrative Processes in Public Organizations; Corruption (D73)",
+        "Conflict; Conflict Resolution; Alliances; Revolutions (D74)",
+        "Positive Analysis of Policy Formulation and Implementation (D78)",
+        "Other (D79)"
+       ]
+      },
+      {
+       "name": "D8 Information, Knowledge, and Uncertainty",
+       "fields": [
+        "General (D80)",
+        "Criteria for Decision-Making under Risk and Uncertainty (D81)",
+        "Asymmetric and Private Information; Mechanism Design (D82)",
+        "Search; Learning; Information and Knowledge; Communication; Belief; Unawareness (D83)",
+        "Expectations; Speculations (D84)",
+        "Network Formation and Analysis: Theory (D85)",
+        "Economics of Contract: Theory (D86)",
+        "Neuroeconomics (D87)",
+        "Other (D89)"
+       ]
+      },
+      {
+       "name": "D9 Micro-Based Behavioral Economics",
+       "fields": [
+        "General (D90)",
+        "Role and Effects of Psychological, Emotional, Social, and Cognitive Factors on Decision Making (D91)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "E",
+   "name": "Macroeconomics and Monetary Economics",
+   "description": "JEL classification section E.",
+   "mode": "Journal of Economic Literature classification.",
+   "divisions": [
+    {
+     "name": null,
+     "groups": [
+      {
+       "name": "E0 General",
+       "fields": [
+        "General (E00)",
+        "Measurement and Data on National Income and Product Accounts and Wealth; Environmental Accounts (E01)",
+        "Institutions and the Macroeconomy (E02)"
+       ]
+      },
+      {
+       "name": "E1 General Aggregative Models",
+       "fields": [
+        "General (E10)",
+        "Marxian; Sraffian; Kaleckian (E11)",
+        "Keynes; Keynesian; Post-Keynesian; Modern Monetary Theory (E12)",
+        "Austrian; Evolutionary; Institutional (E14)",
+        "Neoclassical (E13)",
+        "Social Accounting Matrix (E16)",
+        "Forecasting and Simulation: Models and Applications (E17)",
+        "Other (E19)"
+       ]
+      },
+      {
+       "name": "E2 Consumption, Saving, Production, Investment, Labor Markets, and Informal Economy",
+       "fields": [
+        "General (E20)",
+        "Consumption; Saving; Wealth (E21)",
+        "Investment; Capital; Intangible Capital; Capacity (E22)",
+        "Production (E23)",
+        "Employment; Unemployment; Wages; Intergenerational Income Distribution; Aggregate Human Capital; Aggregate Labor Productivity (E24)",
+        "Aggregate Factor Income Distribution (E25)",
+        "Informal Economy; Underground Economy (E26)",
+        "Forecasting and Simulation: Models and Applications (E27)",
+        "Other (E29)"
+       ]
+      },
+      {
+       "name": "E3 Prices, Business Fluctuations, and Cycles",
+       "fields": [
+        "General (E30)",
+        "Price Level; Inflation; Deflation (E31)",
+        "Business Fluctuations; Cycles (E32)",
+        "Forecasting and Simulation: Models and Applications (E37)",
+        "Other (E39)"
+       ]
+      },
+      {
+       "name": "E4 Money and Interest Rates",
+       "fields": [
+        "General (E40)",
+        "Demand for Money (E41)",
+        "Monetary Systems; Standards; Regimes; Government and the Monetary System; Payment Systems (E42)",
+        "Interest Rates: Determination, Term Structure, and Effects (E43)",
+        "Financial Markets and the Macroeconomy (E44)",
+        "Forecasting and Simulation: Models and Applications (E47)",
+        "Other (E49)"
+       ]
+      },
+      {
+       "name": "E5 Monetary Policy, Central Banking, and the Supply of Money and Credit",
+       "fields": [
+        "General (E50)",
+        "Money Supply; Credit; Money Multipliers (E51)",
+        "Monetary Policy (E52)",
+        "Central Banks and Their Policies (E58)",
+        "Other (E59)"
+       ]
+      },
+      {
+       "name": "E6 Macroeconomic Policy, Macroeconomic Aspects of Public Finance, and General Outlook",
+       "fields": [
+        "General (E60)",
+        "Policy  Objectives; Policy Designs and Consistency; Policy Coordination (E61)",
+        "Fiscal Policy; Modern Monetary Theory (E62)",
+        "Comparative or Joint Analysis of Fiscal and Monetary Policy; Stabilization; Treasury Policy (E63)",
+        "Incomes Policy; Price Policy (E64)",
+        "Studies of Particular Policy Episodes (E65)",
+        "General Outlook and Conditions (E66)",
+        "Other (E69)"
+       ]
+      },
+      {
+       "name": "E7 Macro-Based Behavioral Economics",
+       "fields": [
+        "General (E70)",
+        "Role and Effects of Psychological, Emotional, Social, and Cognitive Factors on the Macro Economy (E71)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "F",
+   "name": "International Economics",
+   "description": "JEL classification section F.",
+   "mode": "Journal of Economic Literature classification.",
+   "divisions": [
+    {
+     "name": null,
+     "groups": [
+      {
+       "name": "F0 General",
+       "fields": [
+        "General (F00)",
+        "Global Outlook (F01)",
+        "International Economic Order and Integration (F02)"
+       ]
+      },
+      {
+       "name": "F1 Trade",
+       "fields": [
+        "General (F10)",
+        "Neoclassical Models of Trade (F11)",
+        "Models of Trade with Imperfect Competition and Scale Economies; Fragmentation (F12)",
+        "Trade Policy; International Trade Organizations (F13)",
+        "Empirical Studies of Trade (F14)",
+        "Economic Integration (F15)",
+        "Trade and Labor Market Interactions (F16)",
+        "Trade Forecasting and Simulation (F17)",
+        "Trade and Environment (F18)",
+        "Other (F19)"
+       ]
+      },
+      {
+       "name": "F2 International Factor Movements and International Business",
+       "fields": [
+        "General (F20)",
+        "International Investment; Long-Term Capital Movements (F21)",
+        "International Migration (F22)",
+        "Multinational Firms; International Business (F23)",
+        "Remittances (F24)",
+        "Other (F29)"
+       ]
+      },
+      {
+       "name": "F3 International Finance",
+       "fields": [
+        "General (F30)",
+        "Foreign Exchange (F31)",
+        "Current Account Adjustment; Short-Term Capital Movements (F32)",
+        "International Monetary Arrangements and Institutions (F33)",
+        "International Lending and Debt Problems (F34)",
+        "Foreign Aid (F35)",
+        "Financial Aspects of Economic Integration (F36)",
+        "International Finance Forecasting and Simulation: Models and Applications (F37)",
+        "International Financial Policy: Financial Transactions Tax; Capital Controls (F38)",
+        "Other (F39)"
+       ]
+      },
+      {
+       "name": "F4 Macroeconomic Aspects of International Trade and Finance",
+       "fields": [
+        "General (F40)",
+        "Open Economy Macroeconomics (F41)",
+        "International Policy Coordination and Transmission (F42)",
+        "Economic Growth of Open Economies (F43)",
+        "International Business Cycles (F44)",
+        "Macroeconomic Issues of Monetary Unions (F45)",
+        "Forecasting and Simulation: Models and Applications (F47)",
+        "Other (F49)"
+       ]
+      },
+      {
+       "name": "F5 International Relations, National Security, and International Political Economy",
+       "fields": [
+        "General (F50)",
+        "International Conflicts; Negotiations; Sanctions (F51)",
+        "National Security; Economic Nationalism (F52)",
+        "International Agreements and Observance; International Organizations (F53)",
+        "Colonialism; Imperialism; Postcolonialism (F54)",
+        "International Institutional Arrangements (F55)",
+        "Other (F59)"
+       ]
+      },
+      {
+       "name": "F6 Economic Impacts of Globalization",
+       "fields": [
+        "General (F60)",
+        "Microeconomic Impacts (F61)",
+        "Macroeconomic Impacts (F62)",
+        "Economic Development (F63)",
+        "Environment (F64)",
+        "Finance (F65)",
+        "Labor (F66)",
+        "Policy (F68)",
+        "Other (F69)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "G",
+   "name": "Financial Economics",
+   "description": "JEL classification section G.",
+   "mode": "Journal of Economic Literature classification.",
+   "divisions": [
+    {
+     "name": null,
+     "groups": [
+      {
+       "name": "G0 General",
+       "fields": [
+        "General (G00)",
+        "Financial Crises (G01)"
+       ]
+      },
+      {
+       "name": "G1 General Financial Markets",
+       "fields": [
+        "General (G10)",
+        "Portfolio Choice; Investment Decisions (G11)",
+        "Asset Pricing; Trading Volume; Bond Interest Rates (G12)",
+        "Contingent Pricing; Futures Pricing (G13)",
+        "Information and Market Efficiency; Event Studies; Insider Trading (G14)",
+        "International Financial Markets (G15)",
+        "Financial Forecasting and Simulation (G17)",
+        "Government Policy and Regulation (G18)",
+        "Other (G19)"
+       ]
+      },
+      {
+       "name": "G2 Financial Institutions and Services",
+       "fields": [
+        "General (G20)",
+        "Banks; Depository Institutions; Micro Finance Institutions; Mortgages (G21)",
+        "Insurance; Insurance Companies; Actuarial Studies (G22)",
+        "Non-bank Financial Institutions; Financial Instruments; Institutional Investors (G23)",
+        "Investment Banking; Venture Capital; Brokerage; Ratings and Ratings Agencies (G24)",
+        "Government Policy and Regulation (G28)",
+        "Other (G29)"
+       ]
+      },
+      {
+       "name": "G3 Corporate Finance and Governance",
+       "fields": [
+        "General (G30)",
+        "Capital Budgeting; Fixed Investment and Inventory Studies; Capacity (G31)",
+        "Financing Policy; Financial Risk and Risk Management; Capital and Ownership Structure; Value of Firms; Goodwill (G32)",
+        "Bankruptcy; Liquidation (G33)",
+        "Mergers; Acquisitions; Restructuring; Corporate Governance (G34)",
+        "Payout Policy (G35)",
+        "Government Policy and Regulation (G38)",
+        "Other (G39)"
+       ]
+      },
+      {
+       "name": "G4 Behavioral Finance",
+       "fields": [
+        "General (G40)",
+        "Role and Effects of Psychological, Emotional, Social, and Cognitive Factors on Decision Making in Financial Markets (G41)"
+       ]
+      },
+      {
+       "name": "G5 Household Finance",
+       "fields": [
+        "General (G50)",
+        "Household Saving, Borrowing, Debt, and Wealth (G51)",
+        "Insurance (G52)",
+        "Financial Literacy (G53)",
+        "Other (G59)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "H",
+   "name": "Public Economics",
+   "description": "JEL classification section H.",
+   "mode": "Journal of Economic Literature classification.",
+   "divisions": [
+    {
+     "name": null,
+     "groups": [
+      {
+       "name": "H0 General",
+       "fields": [
+        "General (H00)"
+       ]
+      },
+      {
+       "name": "H1 Structure and Scope of Government",
+       "fields": [
+        "General (H10)",
+        "Structure, Scope, and Performance of Government (H11)",
+        "Crisis Management (H12)",
+        "Economics of Eminent Domain; Expropriation; Nationalization (H13)",
+        "Other (H19)"
+       ]
+      },
+      {
+       "name": "H2 Taxation, Subsidies, and Revenue",
+       "fields": [
+        "General (H20)",
+        "Efficiency; Optimal Taxation (H21)",
+        "Incidence (H22)",
+        "Externalities; Redistributive Effects; Environmental Taxes and Subsidies (H23)",
+        "Personal Income and Other Nonbusiness Taxes and Subsidies (H24)",
+        "Business Taxes and Subsidies (H25)",
+        "Tax Evasion and Avoidance (H26)",
+        "Other Sources of Revenue (H27)",
+        "Other (H29)"
+       ]
+      },
+      {
+       "name": "H3 Fiscal Policies and Behavior of Economic Agents",
+       "fields": [
+        "General (H30)",
+        "Household (H31)",
+        "Firm (H32)",
+        "Other (H39)"
+       ]
+      },
+      {
+       "name": "H4 Publicly Provided Goods",
+       "fields": [
+        "General (H40)",
+        "Public Goods (H41)",
+        "Publicly Provided Private Goods (H42)",
+        "Project Evaluation; Social Discount Rate (H43)",
+        "Publicly Provided Goods: Mixed Markets (H44)",
+        "Other (H49)"
+       ]
+      },
+      {
+       "name": "H5 National Government Expenditures and Related Policies",
+       "fields": [
+        "General (H50)",
+        "Government Expenditures and Health (H51)",
+        "Government Expenditures and Education (H52)",
+        "Government Expenditures and Welfare Programs (H53)",
+        "Infrastructures; Other Public Investment and Capital Stock (H54)",
+        "Social Security and Public Pensions (H55)",
+        "National Security and War (H56)",
+        "Procurement (H57)",
+        "Other (H59)"
+       ]
+      },
+      {
+       "name": "H6 National Budget, Deficit, and Debt",
+       "fields": [
+        "General (H60)",
+        "Budget; Budget Systems (H61)",
+        "Deficit; Surplus (H62)",
+        "Debt; Debt Management; Sovereign Debt (H63)",
+        "Forecasts of Budgets, Deficits, and Debt (H68)",
+        "Other (H69)"
+       ]
+      },
+      {
+       "name": "H7 State and Local Government; Intergovernmental Relations",
+       "fields": [
+        "General (H70)",
+        "State and Local Taxation, Subsidies, and Revenue (H71)",
+        "State and Local Budget and Expenditures (H72)",
+        "Interjurisdictional Differentials and Their Effects (H73)",
+        "State and Local Borrowing (H74)",
+        "State and Local Government: Health; Education; Welfare; Public Pensions (H75)",
+        "State and Local Government: Other Expenditure Categories (H76)",
+        "Intergovernmental Relations; Federalism; Secession (H77)",
+        "Other (H79)"
+       ]
+      },
+      {
+       "name": "H8 Miscellaneous Issues",
+       "fields": [
+        "General (H80)",
+        "Governmental Loans; Loan Guarantees; Credits; Grants; Bailouts (H81)",
+        "Governmental Property (H82)",
+        "Public Administration; Public Sector Accounting and Audits (H83)",
+        "Disaster Aid (H84)",
+        "International Fiscal Issues; International Public Goods (H87)",
+        "Other (H89)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "I",
+   "name": "Health, Education, and Welfare",
+   "description": "JEL classification section I.",
+   "mode": "Journal of Economic Literature classification.",
+   "divisions": [
+    {
+     "name": null,
+     "groups": [
+      {
+       "name": "I0 General",
+       "fields": [
+        "General (I00)"
+       ]
+      },
+      {
+       "name": "I1 Health",
+       "fields": [
+        "General (I10)",
+        "Analysis of Health Care Markets (I11)",
+        "Health Behavior (I12)",
+        "Health Insurance, Public and Private (I13)",
+        "Health and Inequality (I14)",
+        "Health and Economic Development (I15)",
+        "Government Policy; Regulation; Public Health (I18)",
+        "Other (I19)"
+       ]
+      },
+      {
+       "name": "I2 Education and Research Institutions",
+       "fields": [
+        "General (I20)",
+        "Analysis of Education (I21)",
+        "Educational Finance; Financial Aid (I22)",
+        "Higher Education; Research Institutions (I23)",
+        "Education and Inequality (I24)",
+        "Education and Economic Development (I25)",
+        "Returns to Education (I26)",
+        "Government Policy (I28)",
+        "Other (I29)"
+       ]
+      },
+      {
+       "name": "I3 Welfare, Well-Being, and Poverty",
+       "fields": [
+        "General (I30)",
+        "General Welfare, Well-Being (I31)",
+        "Measurement and Analysis of Poverty (I32)",
+        "Government Policy; Provision and Effects of Welfare Programs (I38)",
+        "Other (I39)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "J",
+   "name": "Labor and Demographic Economics",
+   "description": "JEL classification section J.",
+   "mode": "Journal of Economic Literature classification.",
+   "divisions": [
+    {
+     "name": null,
+     "groups": [
+      {
+       "name": "J0 General",
+       "fields": [
+        "General (J00)",
+        "Labor Economics: General (J01)",
+        "Labor Economics Policies (J08)"
+       ]
+      },
+      {
+       "name": "J1 Demographic Economics",
+       "fields": [
+        "General (J10)",
+        "Demographic Trends, Macroeconomic Effects, and Forecasts (J11)",
+        "Marriage; Marital Dissolution; Family Structure; Domestic Abuse (J12)",
+        "Fertility; Family Planning; Child Care; Children; Youth (J13)",
+        "Economics of the Elderly; Economics of Disability; Non-Labor Market Discrimination (J14)",
+        "Economics of Minorities, Races, Indigenous Peoples, and Immigrants; Non-labor Discrimination (J15)",
+        "Economics of Gender; Non-labor Discrimination (J16)",
+        "Value of Life; Forgone Income (J17)",
+        "Public Policy (J18)",
+        "Other (J19)"
+       ]
+      },
+      {
+       "name": "J2 Demand and Supply of Labor",
+       "fields": [
+        "General (J20)",
+        "Labor Force and Employment, Size, and Structure (J21)",
+        "Time Allocation and Labor Supply (J22)",
+        "Labor Demand (J23)",
+        "Human Capital; Skills; Occupational Choice; Labor Productivity (J24)",
+        "Retirement; Retirement Policies (J26)",
+        "Safety; Job Satisfaction; Related Public Policy (J28)",
+        "Other (J29)"
+       ]
+      },
+      {
+       "name": "J3 Wages, Compensation, and Labor Costs",
+       "fields": [
+        "General (J30)",
+        "Wage Level and Structure; Wage Differentials (J31)",
+        "Nonwage Labor Costs and Benefits; Retirement Plans; Private Pensions (J32)",
+        "Compensation Packages; Payment Methods (J33)",
+        "Public Policy (J38)",
+        "Other (J39)"
+       ]
+      },
+      {
+       "name": "J4 Particular Labor Markets",
+       "fields": [
+        "General (J40)",
+        "Labor Contracts (J41)",
+        "Monopsony; Segmented Labor Markets (J42)",
+        "Agricultural Labor Markets (J43)",
+        "Professional Labor Markets; Occupational Licensing (J44)",
+        "Public Sector Labor Markets (J45)",
+        "Informal Labor Markets (J46)",
+        "Coercive Labor Markets (J47)",
+        "Public Policy (J48)",
+        "Other (J49)"
+       ]
+      },
+      {
+       "name": "J5 Labor&ndash;Management Relations, Trade Unions, and Collective Bargaining",
+       "fields": [
+        "General (J50)",
+        "Trade Unions: Objectives, Structure, and Effects (J51)",
+        "Dispute Resolution:  Strikes, Arbitration, and Mediation; Collective Bargaining (J52)",
+        "Labor&ndash;Management Relations; Industrial Jurisprudence (J53)",
+        "Producer Cooperatives; Labor Managed Firms; Employee Ownership (J54)",
+        "Public Policy (J58)",
+        "Other (J59)"
+       ]
+      },
+      {
+       "name": "J6 Mobility, Unemployment, Vacancies, and Immigrant Workers",
+       "fields": [
+        "General (J60)",
+        "Geographic Labor Mobility; Immigrant Workers (J61)",
+        "Job, Occupational, and Intergenerational Mobility (J62)",
+        "Turnover; Vacancies; Layoffs (J63)",
+        "Unemployment: Models, Duration, Incidence, and Job Search (J64)",
+        "Unemployment Insurance; Severance Pay; Plant Closings (J65)",
+        "Public Policy (J68)",
+        "Other (J69)"
+       ]
+      },
+      {
+       "name": "J7 Labor Discrimination",
+       "fields": [
+        "General (J70)",
+        "Discrimination (J71)",
+        "Public Policy (J78)",
+        "Other (J79)"
+       ]
+      },
+      {
+       "name": "J8 Labor Standards: National and International",
+       "fields": [
+        "General (J80)",
+        "Working Conditions (J81)",
+        "Labor Force Composition (J82)",
+        "Workers' Rights (J83)",
+        "Public Policy (J88)",
+        "Other (J89)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "K",
+   "name": "Law and Economics",
+   "description": "JEL classification section K.",
+   "mode": "Journal of Economic Literature classification.",
+   "divisions": [
+    {
+     "name": null,
+     "groups": [
+      {
+       "name": "K0 General",
+       "fields": [
+        "General (K00)"
+       ]
+      },
+      {
+       "name": "K1 Basic Areas of Law",
+       "fields": [
+        "General (K10)",
+        "Property Law (K11)",
+        "Contract Law (K12)",
+        "Tort Law and Product Liability; Forensic Economics (K13)",
+        "Criminal Law (K14)",
+        "Civil Law; Common Law (K15)",
+        "Election Law (K16)",
+        "Other (K19)"
+       ]
+      },
+      {
+       "name": "K2 Regulation and Business Law",
+       "fields": [
+        "General (K20)",
+        "Antitrust Law (K21)",
+        "Business and Securities Law (K22)",
+        "Regulated Industries and Administrative Law (K23)",
+        "Cyber Law (K24)",
+        "Real Estate Law (K25)",
+        "Other (K29)"
+       ]
+      },
+      {
+       "name": "K3 Other Substantive Areas of Law",
+       "fields": [
+        "General (K30)",
+        "Labor Law (K31)",
+        "Energy, Environmental, Health, and Safety Law (K32)",
+        "International Law (K33)",
+        "Tax Law (K34)",
+        "Personal Bankruptcy Law (K35)",
+        "Family and Personal Law (K36)",
+        "Immigration Law (K37)",
+        "Human Rights Law; Gender Law; Animal Rights Law (K38)",
+        "Other (K39)"
+       ]
+      },
+      {
+       "name": "K4 Legal Procedure, the Legal System, and Illegal Behavior",
+       "fields": [
+        "General (K40)",
+        "Litigation Process (K41)",
+        "Illegal Behavior and the Enforcement of Law (K42)",
+        "Other (K49)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "L",
+   "name": "Industrial Organization",
+   "description": "JEL classification section L.",
+   "mode": "Journal of Economic Literature classification.",
+   "divisions": [
+    {
+     "name": null,
+     "groups": [
+      {
+       "name": "L0 General",
+       "fields": [
+        "General (L00)"
+       ]
+      },
+      {
+       "name": "L1 Market Structure, Firm Strategy, and Market Performance",
+       "fields": [
+        "General (L10)",
+        "Production, Pricing, and Market Structure; Size Distribution of Firms (L11)",
+        "Monopoly; Monopolization Strategies (L12)",
+        "Oligopoly and Other Imperfect Markets (L13)",
+        "Transactional Relationships; Contracts and Reputation; Networks (L14)",
+        "Information and Product Quality; Standardization and Compatibility (L15)",
+        "Industrial Organization and Macroeconomics: Industrial Structure and Structural Change; Industrial Price Indices (L16)",
+        "Open Source Products and Markets (L17)",
+        "Other (L19)"
+       ]
+      },
+      {
+       "name": "L2 Firm Objectives, Organization, and Behavior",
+       "fields": [
+        "General (L20)",
+        "Business Objectives of the Firm (L21)",
+        "Firm Organization and Market Structure (L22)",
+        "Organization of Production (L23)",
+        "Contracting Out; Joint Ventures; Technology Licensing (L24)",
+        "Firm Performance: Size, Diversification, and Scope (L25)",
+        "Entrepreneurship (L26)",
+        "Other (L29)"
+       ]
+      },
+      {
+       "name": "L3 Nonprofit Organizations and Public Enterprise",
+       "fields": [
+        "General (L30)",
+        "Nonprofit Institutions; NGOs; Social Entrepreneurship (L31)",
+        "Public Enterprises; Public-Private Enterprises (L32)",
+        "Comparison of Public and Private Enterprises and Nonprofit Institutions; Privatization; Contracting Out (L33)",
+        "Public Policy (L38)",
+        "Other (L39)"
+       ]
+      },
+      {
+       "name": "L4 Antitrust Issues and Policies",
+       "fields": [
+        "General (L40)",
+        "Monopolization; Horizontal Anticompetitive Practices (L41)",
+        "Vertical Restraints; Resale Price Maintenance; Quantity Discounts (L42)",
+        "Legal Monopolies and Regulation or Deregulation (L43)",
+        "Antitrust Policy and Public Enterprises, Nonprofit Institutions, and Professional Organizations (L44)",
+        "Other (L49)"
+       ]
+      },
+      {
+       "name": "L5 Regulation and Industrial Policy",
+       "fields": [
+        "General (L50)",
+        "Economics of Regulation (L51)",
+        "Industrial Policy; Sectoral Planning Methods (L52)",
+        "Enterprise Policy (L53)",
+        "Other (L59)"
+       ]
+      },
+      {
+       "name": "L6 Industry Studies: Manufacturing",
+       "fields": [
+        "General (L60)",
+        "Metals and Metal Products; Cement; Glass; Ceramics (L61)",
+        "Automobiles; Other Transportation Equipment; Related Parts and Equipment (L62)",
+        "Microelectronics; Computers; Communications Equipment (L63)",
+        "Other Machinery; Business Equipment; Armaments (L64)",
+        "Chemicals; Rubber; Drugs; Biotechnology; Plastics (L65)",
+        "Food; Beverages; Cosmetics; Tobacco; Wine and Spirits (L66)",
+        "Other Consumer Nondurables: Clothing, Textiles, Shoes, and Leather Goods; Household Goods; Sports Equipment (L67)",
+        "Appliances; Furniture; Other Consumer Durables (L68)",
+        "Other (L69)"
+       ]
+      },
+      {
+       "name": "L7 Industry Studies: Primary Products and Construction",
+       "fields": [
+        "General (L70)",
+        "Mining, Extraction, and Refining: Hydrocarbon Fuels (L71)",
+        "Mining, Extraction, and Refining: Other Nonrenewable Resources (L72)",
+        "Forest Products (L73)",
+        "Construction (L74)",
+        "Government Policy (L78)",
+        "Other (L79)"
+       ]
+      },
+      {
+       "name": "L8 Industry Studies: Services",
+       "fields": [
+        "General (L80)",
+        "Retail and Wholesale Trade; e-Commerce (L81)",
+        "Entertainment; Media (L82)",
+        "Sports; Gambling; Restaurants; Recreation; Tourism (L83)",
+        "Personal, Professional, and Business Services (L84)",
+        "Real Estate Services (L85)",
+        "Information and Internet Services; Computer Software (L86)",
+        "Postal and Delivery Services (L87)",
+        "Government Policy (L88)",
+        "Other (L89)"
+       ]
+      },
+      {
+       "name": "L9 Industry Studies: Transportation and Utilities",
+       "fields": [
+        "General (L90)",
+        "Transportation: General (L91)",
+        "Railroads and Other Surface Transportation (L92)",
+        "Air Transportation (L93)",
+        "Electric Utilities (L94)",
+        "Gas Utilities; Pipelines; Water Utilities (L95)",
+        "Telecommunications (L96)",
+        "Utilities: General (L97)",
+        "Government Policy (L98)",
+        "Other (L99)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "M",
+   "name": "Business Administration and Business Economics; Marketing; Accounting; Personnel Economics",
+   "description": "JEL classification section M.",
+   "mode": "Journal of Economic Literature classification.",
+   "divisions": [
+    {
+     "name": null,
+     "groups": [
+      {
+       "name": "M0 General",
+       "fields": [
+        "General (M00)"
+       ]
+      },
+      {
+       "name": "M1 Business Administration",
+       "fields": [
+        "General (M10)",
+        "Production Management (M11)",
+        "Personnel Management; Executives; Executive Compensation (M12)",
+        "New Firms; Startups (M13)",
+        "Corporate Culture; Diversity; Social Responsibility (M14)",
+        "IT Management (M15)",
+        "International Business Administration (M16)",
+        "Other (M19)"
+       ]
+      },
+      {
+       "name": "M2 Business Economics",
+       "fields": [
+        "General (M20)",
+        "Business Economics (M21)",
+        "Other (M29)"
+       ]
+      },
+      {
+       "name": "M3 Marketing and Advertising",
+       "fields": [
+        "General (M30)",
+        "Marketing (M31)",
+        "Advertising (M37)",
+        "Government Policy and Regulation (M38)",
+        "Other (M39)"
+       ]
+      },
+      {
+       "name": "M4 Accounting and Auditing",
+       "fields": [
+        "General (M40)",
+        "Accounting (M41)",
+        "Auditing (M42)",
+        "Government Policy and Regulation (M48)",
+        "Other (M49)"
+       ]
+      },
+      {
+       "name": "M5 Personnel Economics",
+       "fields": [
+        "General (M50)",
+        "Firm Employment Decisions; Promotions (M51)",
+        "Compensation and Compensation Methods and Their Effects (M52)",
+        "Training (M53)",
+        "Labor Management (M54)",
+        "Labor Contracting Devices (M55)",
+        "Other (M59)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "N",
+   "name": "Economic History",
+   "description": "JEL classification section N.",
+   "mode": "Journal of Economic Literature classification.",
+   "divisions": [
+    {
+     "name": null,
+     "groups": [
+      {
+       "name": "N0 General",
+       "fields": [
+        "General (N00)",
+        "Development of the Discipline: Historiographical; Sources and Methods (N01)"
+       ]
+      },
+      {
+       "name": "N1 Macroeconomics and Monetary Economics; Industrial Structure; Growth; Fluctuations",
+       "fields": [
+        "General, International, or Comparative (N10)",
+        "U.S.; Canada: Pre-1913 (N11)",
+        "U.S.; Canada: 1913&ndash; (N12)",
+        "Europe: Pre-1913 (N13)",
+        "Europe: 1913&ndash; (N14)",
+        "Asia including Middle East (N15)",
+        "Latin America; Caribbean (N16)",
+        "Africa; Oceania (N17)"
+       ]
+      },
+      {
+       "name": "N2 Financial Markets and Institutions",
+       "fields": [
+        "General, International, or Comparative (N20)",
+        "U.S.; Canada: Pre-1913 (N21)",
+        "U.S.; Canada: 1913&ndash; (N22)",
+        "Europe: Pre-1913 (N23)",
+        "Europe: 1913&ndash; (N24)",
+        "Asia including Middle East (N25)",
+        "Latin America; Caribbean (N26)",
+        "Africa; Oceania (N27)"
+       ]
+      },
+      {
+       "name": "N3 Labor and Consumers, Demography, Education, Health, Welfare, Income, Wealth, Religion, and Philanthropy",
+       "fields": [
+        "General, International, or Comparative (N30)",
+        "U.S.; Canada: Pre-1913 (N31)",
+        "U.S.; Canada: 1913- (N32)",
+        "Europe: Pre-1913 (N33)",
+        "Europe: 1913- (N34)",
+        "Asia including Middle East (N35)",
+        "Latin America; Caribbean (N36)",
+        "Africa; Oceania (N37)"
+       ]
+      },
+      {
+       "name": "N4 Government, War, Law, International Relations, and Regulation",
+       "fields": [
+        "General, International, or Comparative (N40)",
+        "U.S.; Canada: Pre-1913 (N41)",
+        "U.S.; Canada: 1913&ndash; (N42)",
+        "Europe: Pre-1913 (N43)",
+        "Europe: 1913&ndash; (N44)",
+        "Asia including Middle East (N45)",
+        "Latin America; Caribbean (N46)",
+        "Africa; Oceania (N47)"
+       ]
+      },
+      {
+       "name": "N5 Agriculture, Natural Resources, Environment, and Extractive Industries",
+       "fields": [
+        "General, International, or Comparative (N50)",
+        "U.S.; Canada: Pre-1913 (N51)",
+        "U.S.; Canada: 1913&ndash; (N52)",
+        "Europe: Pre-1913 (N53)",
+        "Europe: 1913&ndash; (N54)",
+        "Asia including Middle East (N55)",
+        "Latin America; Caribbean (N56)",
+        "Africa; Oceania (N57)"
+       ]
+      },
+      {
+       "name": "N6 Manufacturing and Construction",
+       "fields": [
+        "General, International, or Comparative (N60)",
+        "U.S.; Canada: Pre-1913 (N61)",
+        "U.S.; Canada: 1913&ndash; (N62)",
+        "Europe: Pre-1913 (N63)",
+        "Europe: 1913&ndash; (N64)",
+        "Asia including Middle East (N65)",
+        "Latin America; Caribbean (N66)",
+        "Africa; Oceania (N67)"
+       ]
+      },
+      {
+       "name": "N7 Transport, Trade, Energy, Technology, and Other Services",
+       "fields": [
+        "General, International, or Comparative (N70)",
+        "U.S.; Canada: Pre-1913 (N71)",
+        "U.S.; Canada: 1913&ndash; (N72)",
+        "Europe: Pre-1913 (N73)",
+        "Europe: 1913&ndash; (N74)",
+        "Asia including Middle East (N75)",
+        "Latin America; Caribbean (N76)",
+        "Africa; Oceania (N77)"
+       ]
+      },
+      {
+       "name": "N8 Micro-Business History",
+       "fields": [
+        "General, International, or Comparative (N80)",
+        "U.S.; Canada: Pre-1913 (N81)",
+        "U.S.; Canada: 1913&ndash; (N82)",
+        "Europe: Pre-1913 (N83)",
+        "Europe: 1913&ndash; (N84)",
+        "Asia including Middle East (N85)",
+        "Latin America; Caribbean (N86)",
+        "Africa; Oceania (N87)"
+       ]
+      },
+      {
+       "name": "N9 Regional and Urban History",
+       "fields": [
+        "General, International, or Comparative (N90)",
+        "U.S.; Canada: Pre-1913 (N91)",
+        "U.S.; Canada: 1913&ndash; (N92)",
+        "Europe: Pre-1913 (N93)",
+        "Europe: 1913&ndash; (N94)",
+        "Asia including Middle East (N95)",
+        "Latin America; Caribbean (N96)",
+        "Africa; Oceania (N97)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "O",
+   "name": "Economic Development, Innovation, Technological Change, and Growth",
+   "description": "JEL classification section O.",
+   "mode": "Journal of Economic Literature classification.",
+   "divisions": [
+    {
+     "name": null,
+     "groups": [
+      {
+       "name": "O1 Economic Development",
+       "fields": [
+        "General (O10)",
+        "Macroeconomic Analyses of Economic Development (O11)",
+        "Microeconomic Analyses of Economic Development (O12)",
+        "Agriculture; Natural Resources; Energy; Environment; Other Primary Products (O13)",
+        "Industrialization; Manufacturing and Service Industries; Choice of Technology (O14)",
+        "Human Resources; Human Development; Income Distribution; Migration (O15)",
+        "Financial Markets; Saving and Capital Investment; Corporate Finance and Governance (O16)",
+        "Formal and Informal Sectors; Shadow Economy; Institutional Arrangements (O17)",
+        "Urban, Rural, Regional, and Transportation Analysis; Housing; Infrastructure (O18)",
+        "International Linkages to Development; Role of International Organizations (O19)"
+       ]
+      },
+      {
+       "name": "O2 Development Planning and Policy",
+       "fields": [
+        "General (O20)",
+        "Planning Models; Planning Policy (O21)",
+        "Project Analysis (O22)",
+        "Fiscal and Monetary Policy in Development (O23)",
+        "Trade Policy; Factor Movement Policy; Foreign Exchange Policy (O24)",
+        "Industrial Policy (O25)",
+        "Other (O29)"
+       ]
+      },
+      {
+       "name": "O3 Innovation; Research and Development; Technological Change; Intellectual Property Rights",
+       "fields": [
+        "General (O30)",
+        "Innovation and Invention: Processes and Incentives (O31)",
+        "Management of Technological Innovation and R&D (O32)",
+        "Technological Change: Choices and Consequences; Diffusion Processes (O33)",
+        "Intellectual Property and Intellectual Capital (O34)",
+        "Social Innovation (O35)",
+        "Open Innovation (O36)",
+        "Government Policy (O38)",
+        "Other (O39)"
+       ]
+      },
+      {
+       "name": "O4 Economic Growth and Aggregate Productivity",
+       "fields": [
+        "General (O40)",
+        "One, Two, and Multisector Growth Models (O41)",
+        "Monetary Growth Models (O42)",
+        "Institutions and Growth (O43)",
+        "Environment and Growth (O44)",
+        "Empirical Studies of Economic Growth; Aggregate Productivity; Cross-Country Output Convergence (O47)",
+        "Other (O49)"
+       ]
+      },
+      {
+       "name": "O5 Economywide Country Studies",
+       "fields": [
+        "General (O50)",
+        "U.S.; Canada (O51)",
+        "Europe (O52)",
+        "Asia including Middle East (O53)",
+        "Latin America; Caribbean (O54)",
+        "Africa (O55)",
+        "Oceania (O56)",
+        "Comparative Studies of Countries (O57)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "P",
+   "name": "Political Economy and Comparative Economic Systems",
+   "description": "JEL classification section P.",
+   "mode": "Journal of Economic Literature classification.",
+   "divisions": [
+    {
+     "name": null,
+     "groups": [
+      {
+       "name": "P0 General",
+       "fields": [
+        "General (P00)"
+       ]
+      },
+      {
+       "name": "P1 Capitalist Economies",
+       "fields": [
+        "General (P10)",
+        "Planning, Coordination, and Reform (P11)",
+        "Capitalist Enterprises (P12)",
+        "Cooperative Enterprises (P13)",
+        "Property Rights (P14)",
+        "Capitalist Institutions; Welfare State (P16)",
+        "Performance and Prospects (P17)",
+        "Energy; Environment (P18)",
+        "Other (P19)"
+       ]
+      },
+      {
+       "name": "P2 Socialist and Transition Economies",
+       "fields": [
+        "General (P20)",
+        "Planning, Coordination, and Reform (P21)",
+        "Prices (P22)",
+        "Factor and Product Markets; Industry Studies; Population (P23)",
+        "National Income, Product, and Expenditure; Money; Inflation (P24)",
+        "Urban, Rural, and Regional Economics (P25)",
+        "Property Rights (P26)",
+        "Performance and Prospects (P27)",
+        "Natural Resources; Energy; Environment (P28)",
+        "Other (P29)"
+       ]
+      },
+      {
+       "name": "P3 Socialist Institutions and Their Transitions",
+       "fields": [
+        "General (P30)",
+        "Socialist Enterprises and Their Transitions (P31)",
+        "Collectives; Communes; Agriculture (P32)",
+        "International Trade, Finance, Investment, Relations, and Aid (P33)",
+        "Financial Economics (P34)",
+        "Public Economics (P35)",
+        "Consumer Economics; Health; Education and Training; Welfare, Income, Wealth, and Poverty (P36)",
+        "Legal Institutions; Illegal Behavior (P37)",
+        "Other (P39)"
+       ]
+      },
+      {
+       "name": "P4 Other Economic Systems",
+       "fields": [
+        "General (P40)",
+        "Planning, Coordination, and Reform (P41)",
+        "Productive Enterprises; Factor and Product Markets; Prices; Population (P42)",
+        "Public Economics; Financial Economics (P43)",
+        "National Income, Product, and Expenditure; Money; Inflation (P44)",
+        "International Trade, Finance, Investment, and Aid (P45)",
+        "Consumer Economics; Health; Education and Training; Welfare, Income, Wealth, and Poverty (P46)",
+        "Performance and Prospects (P47)",
+        "Legal Institutions; Property Rights; Natural Resources; Energy; Environment; Regional Studies (P48)",
+        "Other (P49)"
+       ]
+      },
+      {
+       "name": "P5 Comparative Economic Systems",
+       "fields": [
+        "General (P50)",
+        "Comparative Analysis of Economic Systems (P51)",
+        "Comparative Studies of Particular Economies (P52)",
+        "Other (P59)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "Q",
+   "name": "Agricultural and Natural Resource Economics; Environmental and Ecological Economics",
+   "description": "JEL classification section Q.",
+   "mode": "Journal of Economic Literature classification.",
+   "divisions": [
+    {
+     "name": null,
+     "groups": [
+      {
+       "name": "Q0 General",
+       "fields": [
+        "General (Q00)",
+        "Sustainable Development (Q01)",
+        "Commodity Markets (Q02)"
+       ]
+      },
+      {
+       "name": "Q1 Agriculture",
+       "fields": [
+        "General (Q10)",
+        "Aggregate Supply and Demand Analysis; Prices (Q11)",
+        "Micro Analysis of Farm Firms, Farm Households, and Farm Input Markets (Q12)",
+        "Agricultural Markets and Marketing; Cooperatives; Agribusiness (Q13)",
+        "Agricultural Finance (Q14)",
+        "Land Ownership and Tenure; Land Reform; Land Use; Irrigation; Agriculture and Environment (Q15)",
+        "R&D; Agricultural Technology; Biofuels; Agricultural Extension Services (Q16)",
+        "Agriculture in International Trade (Q17)",
+        "Agricultural Policy; Food Policy; Animal Welfare Policy (Q18)",
+        "Other (Q19)"
+       ]
+      },
+      {
+       "name": "Q2 Renewable Resources and Conservation",
+       "fields": [
+        "General (Q20)",
+        "Demand and Supply; Prices (Q21)",
+        "Fishery; Aquaculture (Q22)",
+        "Forestry (Q23)",
+        "Land (Q24)",
+        "Water (Q25)",
+        "Recreational Aspects of Natural Resources (Q26)",
+        "Issues in International Trade (Q27)",
+        "Government Policy (Q28)",
+        "Other (Q29)"
+       ]
+      },
+      {
+       "name": "Q3 Nonrenewable Resources and Conservation",
+       "fields": [
+        "General (Q30)",
+        "Demand and Supply; Prices (Q31)",
+        "Exhaustible Resources and Economic Development (Q32)",
+        "Resource Booms (Q33)",
+        "Natural Resources and Domestic and International Conflicts (Q34)",
+        "Hydrocarbon Resources (Q35)",
+        "Issues in International Trade (Q37)",
+        "Government Policy (Q38)",
+        "Other (Q39)"
+       ]
+      },
+      {
+       "name": "Q4 Energy",
+       "fields": [
+        "General (Q40)",
+        "Demand and Supply; Prices (Q41)",
+        "Alternative Energy Sources (Q42)",
+        "Energy and the Macroeconomy (Q43)",
+        "Energy Forecasting (Q47)",
+        "Government Policy (Q48)",
+        "Other (Q49)"
+       ]
+      },
+      {
+       "name": "Q5 Environmental Economics",
+       "fields": [
+        "General (Q50)",
+        "Valuation of Environmental Effects (Q51)",
+        "Pollution Control Adoption and Costs; Distributional Effects; Employment Effects (Q52)",
+        "Air Pollution; Water Pollution; Noise; Hazardous Waste; Solid Waste; Recycling (Q53)",
+        "Climate; Natural Disasters and Their Management; Global Warming (Q54)",
+        "Technological Innovation (Q55)",
+        "Environment and Development; Environment and Trade; Sustainability; Environmental Accounts and Accounting; Environmental Equity; Population Growth (Q56)",
+        "Ecological Economics: Ecosystem Services; Biodiversity Conservation; Bioeconomics; Industrial Ecology (Q57)",
+        "Government Policy (Q58)",
+        "Other (Q59)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "R",
+   "name": "Urban, Rural, Regional, Real Estate, and Transportation Economics",
+   "description": "JEL classification section R.",
+   "mode": "Journal of Economic Literature classification.",
+   "divisions": [
+    {
+     "name": null,
+     "groups": [
+      {
+       "name": "R0 General",
+       "fields": [
+        "General (R00)"
+       ]
+      },
+      {
+       "name": "R1 General Regional Economics",
+       "fields": [
+        "General (R10)",
+        "Regional Economic Activity: Growth, Development, Environmental Issues, and Changes (R11)",
+        "Size and Spatial Distributions of Regional Economic Activity (R12)",
+        "General Equilibrium and Welfare Economic Analysis of Regional Economies (R13)",
+        "Land Use Patterns (R14)",
+        "Econometric and Input&ndash;Output Models; Other Models (R15)",
+        "Other (R19)"
+       ]
+      },
+      {
+       "name": "R2 Household Analysis",
+       "fields": [
+        "General (R20)",
+        "Housing Demand (R21)",
+        "Other Demand (R22)",
+        "Regional Migration; Regional Labor Markets; Population; Neighborhood Characteristics (R23)",
+        "Government Policy (R28)",
+        "Other (R29)"
+       ]
+      },
+      {
+       "name": "R3 Real Estate Markets, Spatial Production Analysis, and Firm Location",
+       "fields": [
+        "General (R30)",
+        "Housing Supply and Markets (R31)",
+        "Other Spatial Production and Pricing Analysis (R32)",
+        "Nonagricultural and Nonresidential Real Estate Markets (R33)",
+        "Government Policy (R38)",
+        "Other (R39)"
+       ]
+      },
+      {
+       "name": "R4 Transportation Economics",
+       "fields": [
+        "General (R40)",
+        "Transportation: Demand, Supply, and Congestion; Travel Time; Safety and Accidents; Transportation Noise (R41)",
+        "Government and Private Investment Analysis; Road Maintenance; Transportation Planning (R42)",
+        "Government Pricing and Policy (R48)",
+        "Other (R49)"
+       ]
+      },
+      {
+       "name": "R5 Regional Government Analysis",
+       "fields": [
+        "General (R50)",
+        "Finance in Urban and Rural Economies (R51)",
+        "Land Use and Other Regulations (R52)",
+        "Public Facility Location Analysis; Public Investment and Capital Stock (R53)",
+        "Regional Development Planning and Policy (R58)",
+        "Other (R59)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "Y",
+   "name": "Miscellaneous Categories",
+   "description": "JEL classification section Y.",
+   "mode": "Journal of Economic Literature classification.",
+   "divisions": [
+    {
+     "name": null,
+     "groups": [
+      {
+       "name": "Y1 Data: Tables and Charts",
+       "fields": [
+        "Data: Tables and Charts (Y10)"
+       ]
+      },
+      {
+       "name": "Y2 Introductory Material",
+       "fields": [
+        "Introductory Material (Y20)"
+       ]
+      },
+      {
+       "name": "Y3 Book Reviews (unclassified)",
+       "fields": [
+        "Book Reviews (unclassified) (Y30)"
+       ]
+      },
+      {
+       "name": "Y4 Dissertations (unclassified)",
+       "fields": [
+        "Dissertations (unclassified) (Y40)"
+       ]
+      },
+      {
+       "name": "Y5 Further Reading (unclassified)",
+       "fields": [
+        "Further Reading (unclassified) (Y50)"
+       ]
+      },
+      {
+       "name": "Y6 Excerpts",
+       "fields": [
+        "Excerpts (Y60)"
+       ]
+      },
+      {
+       "name": "Y7 No Author General Discussions",
+       "fields": [
+        "No Author General Discussions (Y70)"
+       ]
+      },
+      {
+       "name": "Y8 Related Disciplines",
+       "fields": [
+        "Related Disciplines (Y80)"
+       ]
+      },
+      {
+       "name": "Y9 Other",
+       "fields": [
+        "Other (Y90)",
+        "Pictures and Maps (Y91)",
+        "Novels, Self-Help Books, etc. (Y92)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "Z",
+   "name": "Other Special Topics",
+   "description": "JEL classification section Z.",
+   "mode": "Journal of Economic Literature classification.",
+   "divisions": [
+    {
+     "name": null,
+     "groups": [
+      {
+       "name": "Z0 General",
+       "fields": [
+        "General (Z00)"
+       ]
+      },
+      {
+       "name": "Z1 Cultural Economics; Economic Sociology; Economic Anthropology",
+       "fields": [
+        "General (Z10)",
+        "Economics of the Arts and Literature (Z11)",
+        "Religion (Z12)",
+        "Economic Sociology; Economic Anthropology; Language; Social and Economic Stratification (Z13)",
+        "Public Policy (Z18)",
+        "Other (Z19)"
+       ]
+      },
+      {
+       "name": "Z2 Sports Economics",
+       "fields": [
+        "General (Z20)",
+        "Industry Studies (Z21)",
+        "Labor Issues (Z22)",
+        "Finance (Z23)",
+        "Policy (Z28)",
+        "Other (Z29)"
+       ]
+      },
+      {
+       "name": "Z3 Tourism Economics",
+       "fields": [
+        "General (Z30)",
+        "Industry Studies (Z31)",
+        "Tourism and Development (Z32)",
+        "Marketing and Finance (Z33)",
+        "Policy (Z38)",
+        "Other (Z39)"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "fields": {},
+ "urls": {
+  "General (A10)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#A",
+  "Role of Economics; Role of Economists; Market for Economists (A11)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#A",
+  "Relation of Economics to Other Disciplines (A12)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#A",
+  "Relation of Economics to Social Values (A13)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#A",
+  "Sociology of Economics (A14)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#A",
+  "Other (A19)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#A",
+  "General (A20)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#A",
+  "Pre-college (A21)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#A",
+  "Undergraduate (A22)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#A",
+  "Graduate (A23)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#A",
+  "Other (A29)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#A",
+  "General (A30)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#A",
+  "Collected Writings of Individuals (A31)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#A",
+  "Collective Volumes (A32)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#A",
+  "Handbooks (A33)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#A",
+  "Other (A39)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#A",
+  "General (B00)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "General (B10)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "Preclassical (Ancient, Medieval, Mercantilist, Physiocratic) (B11)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "Classical (includes Adam Smith) (B12)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "Neoclassical through 1925 (Austrian, Marshallian, Walrasian, Wicksellian) (B13)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "Socialist; Marxist (B14)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "Historical; Institutional; Evolutionary (B15)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "Quantitative and Mathematical (B16)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "International Trade and Finance (B17)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "Other (B19)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "General (B20)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "Microeconomics (B21)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "Macroeconomics (B22)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "Econometrics; Quantitative and Mathematical Studies (B23)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "Socialist; Marxist; Sraffian (B24)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "Historical; Institutional; Evolutionary; Austrian; Stockholm School (B25)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "Financial Economics (B26)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "International Trade and Finance (B27)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "Other (B29)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "General (B30)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "Individuals (B31)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "Obituaries (B32)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "General (B40)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "Economic Methodology (B41)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "Other (B49)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "General (B50)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "Socialist; Marxian; Sraffian (B51)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "Historical; Institutional; Evolutionary; Modern Monetary Theory (B52)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "Austrian (B53)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "Feminist Economics (B54)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "Social Economics (B55)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "Other (B59)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#B",
+  "General (C00)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Econometrics (C01)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Mathematical Methods (C02)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "General (C10)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Bayesian Analysis: General (C11)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Hypothesis Testing: General (C12)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Estimation: General (C13)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Semiparametric and Nonparametric Methods: General (C14)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Statistical Simulation Methods: General (C15)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Methodological Issues: General (C18)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Other (C19)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "General (C20)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Cross-Sectional Models; Spatial Models; Treatment Effect Models; Quantile Regressions (C21)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Time-Series Models; Dynamic Quantile Regressions; Dynamic Treatment Effect Models; Diffusion Processes (C22)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Panel Data Models; Spatio-temporal Models (C23)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Truncated and Censored Models; Switching Regression Models; Threshold Regression Models (C24)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Discrete Regression and Qualitative Choice Models; Discrete Regressors; Proportions; Probabilities (C25)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Instrumental Variables (IV) Estimation (C26)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Other (C29)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "General (C30)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Cross-Sectional Models; Spatial Models; Treatment Effect Models; Quantile Regressions; Social Interaction Models (C31)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Time-Series Models; Dynamic Quantile Regressions; Dynamic Treatment Effect Models; Diffusion Processes; State Space Models (C32)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Panel Data Models; Spatio-temporal Models (C33)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Truncated and Censored Models; Switching Regression Models (C34)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Discrete Regression and Qualitative Choice Models; Discrete Regressors; Proportions (C35)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Instrumental Variables (IV) Estimation (C36)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Classification Methods; Cluster Analysis; Principal Components; Factor Models (C38)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Other (C39)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "General (C40)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Duration Analysis; Optimal Timing Strategies (C41)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Index Numbers and Aggregation (C43)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Operations Research; Statistical Decision Theory (C44)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Neural Networks and Related Topics (C45)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Specific Distributions; Specific Statistics (C46)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Other (C49)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "General (C50)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Model Construction and Estimation (C51)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Model Evaluation, Validation, and Selection (C52)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Forecasting and Prediction Methods; Simulation Methods (C53)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Quantitative Policy Modeling (C54)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Large Data Sets: Modeling and Analysis (C55)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Econometrics of Games and Auctions (C57)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Financial Econometrics (C58)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Other (C59)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "General (C60)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Optimization Techniques; Programming Models; Dynamic Analysis (C61)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Existence and Stability Conditions of Equilibrium (C62)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Computational Techniques; Simulation Modeling (C63)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Miscellaneous Mathematical Tools (C65)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Input&ndash;Output Models (C67)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Computable General Equilibrium Models (C68)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Other (C69)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "General (C70)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Cooperative Games (C71)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Noncooperative Games (C72)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Stochastic and Dynamic Games; Evolutionary Games; Repeated Games (C73)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Bargaining Theory; Matching Theory (C78)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Other (C79)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "General (C80)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Methodology for Collecting, Estimating, and Organizing Microeconomic Data; Data Access (C81)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Methodology for Collecting, Estimating, and Organizing Macroeconomic Data; Data Access (C82)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Survey Methods; Sampling Methods (C83)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Econometric Software (C87)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Other Computer Software (C88)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Other (C89)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "General (C90)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Laboratory, Individual Behavior (C91)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Laboratory, Group Behavior (C92)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Field Experiments (C93)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "Other (C99)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#C",
+  "General (D00)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Microeconomic Behavior: Underlying Principles (D01)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Institutions: Design, Formation, Operations, and Impact (D02)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Microeconomic Policy: Formulation, Implementation, and Evaluation (D04)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "General (D10)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Consumer Economics: Theory (D11)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Consumer Economics: Empirical Analysis (D12)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Household Production and Intrahousehold Allocation (D13)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Household Saving; Personal Finance (D14)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Intertemporal Household Choice; Life Cycle Models and Saving (D15)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Collaborative Consumption (D16)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Consumer Protection (D18)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Other (D19)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "General (D20)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Firm Behavior: Theory (D21)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Firm Behavior: Empirical Analysis (D22)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Organizational Behavior; Transaction Costs; Property Rights (D23)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Production; Cost; Capital; Capital, Total Factor, and Multifactor Productivity; Capacity (D24)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Intertemporal Firm Choice: Investment, Capacity, and Financing (D25)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Crowd-Based Firms (D26)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Other (D29)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "General (D30)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Personal Income, Wealth, and Their Distributions (D31)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Factor Income Distribution (D33)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Other (D39)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "General (D40)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Perfect Competition (D41)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Monopoly (D42)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Oligopoly and Other Forms of Market Imperfection (D43)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Auctions (D44)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Rationing; Licensing (D45)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Value Theory (D46)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Market Design (D47)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Other (D49)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "General (D50)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Exchange and Production Economies (D51)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Incomplete Markets (D52)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Financial Markets (D53)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Input&ndash;Output Tables and Analysis (D57)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Computable and Other Applied General Equilibrium Models (D58)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Other (D59)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "General (D60)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Allocative Efficiency; Cost&ndash;Benefit Analysis (D61)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Externalities (D62)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Equity, Justice, Inequality, and Other Normative Criteria and Measurement (D63)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Altruism; Philanthropy; Intergenerational Transfers (D64)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Other (D69)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "General (D70)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Social Choice; Clubs; Committees; Associations (D71)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Political Processes: Rent-Seeking, Lobbying, Elections, Legislatures, and Voting Behavior (D72)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Bureaucracy; Administrative Processes in Public Organizations; Corruption (D73)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Conflict; Conflict Resolution; Alliances; Revolutions (D74)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Positive Analysis of Policy Formulation and Implementation (D78)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Other (D79)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "General (D80)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Criteria for Decision-Making under Risk and Uncertainty (D81)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Asymmetric and Private Information; Mechanism Design (D82)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Search; Learning; Information and Knowledge; Communication; Belief; Unawareness (D83)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Expectations; Speculations (D84)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Network Formation and Analysis: Theory (D85)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Economics of Contract: Theory (D86)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Neuroeconomics (D87)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Other (D89)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "General (D90)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "Role and Effects of Psychological, Emotional, Social, and Cognitive Factors on Decision Making (D91)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#D",
+  "General (E00)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Measurement and Data on National Income and Product Accounts and Wealth; Environmental Accounts (E01)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Institutions and the Macroeconomy (E02)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "General (E10)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Marxian; Sraffian; Kaleckian (E11)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Keynes; Keynesian; Post-Keynesian; Modern Monetary Theory (E12)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Austrian; Evolutionary; Institutional (E14)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Neoclassical (E13)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Social Accounting Matrix (E16)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Forecasting and Simulation: Models and Applications (E17)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Other (E19)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "General (E20)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Consumption; Saving; Wealth (E21)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Investment; Capital; Intangible Capital; Capacity (E22)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Production (E23)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Employment; Unemployment; Wages; Intergenerational Income Distribution; Aggregate Human Capital; Aggregate Labor Productivity (E24)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Aggregate Factor Income Distribution (E25)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Informal Economy; Underground Economy (E26)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Forecasting and Simulation: Models and Applications (E27)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Other (E29)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "General (E30)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Price Level; Inflation; Deflation (E31)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Business Fluctuations; Cycles (E32)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Forecasting and Simulation: Models and Applications (E37)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Other (E39)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "General (E40)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Demand for Money (E41)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Monetary Systems; Standards; Regimes; Government and the Monetary System; Payment Systems (E42)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Interest Rates: Determination, Term Structure, and Effects (E43)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Financial Markets and the Macroeconomy (E44)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Forecasting and Simulation: Models and Applications (E47)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Other (E49)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "General (E50)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Money Supply; Credit; Money Multipliers (E51)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Monetary Policy (E52)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Central Banks and Their Policies (E58)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Other (E59)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "General (E60)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Policy  Objectives; Policy Designs and Consistency; Policy Coordination (E61)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Fiscal Policy; Modern Monetary Theory (E62)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Comparative or Joint Analysis of Fiscal and Monetary Policy; Stabilization; Treasury Policy (E63)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Incomes Policy; Price Policy (E64)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Studies of Particular Policy Episodes (E65)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "General Outlook and Conditions (E66)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Other (E69)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "General (E70)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "Role and Effects of Psychological, Emotional, Social, and Cognitive Factors on the Macro Economy (E71)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#E",
+  "General (F00)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Global Outlook (F01)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "International Economic Order and Integration (F02)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "General (F10)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Neoclassical Models of Trade (F11)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Models of Trade with Imperfect Competition and Scale Economies; Fragmentation (F12)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Trade Policy; International Trade Organizations (F13)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Empirical Studies of Trade (F14)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Economic Integration (F15)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Trade and Labor Market Interactions (F16)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Trade Forecasting and Simulation (F17)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Trade and Environment (F18)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Other (F19)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "General (F20)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "International Investment; Long-Term Capital Movements (F21)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "International Migration (F22)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Multinational Firms; International Business (F23)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Remittances (F24)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Other (F29)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "General (F30)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Foreign Exchange (F31)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Current Account Adjustment; Short-Term Capital Movements (F32)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "International Monetary Arrangements and Institutions (F33)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "International Lending and Debt Problems (F34)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Foreign Aid (F35)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Financial Aspects of Economic Integration (F36)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "International Finance Forecasting and Simulation: Models and Applications (F37)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "International Financial Policy: Financial Transactions Tax; Capital Controls (F38)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Other (F39)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "General (F40)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Open Economy Macroeconomics (F41)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "International Policy Coordination and Transmission (F42)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Economic Growth of Open Economies (F43)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "International Business Cycles (F44)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Macroeconomic Issues of Monetary Unions (F45)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Forecasting and Simulation: Models and Applications (F47)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Other (F49)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "General (F50)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "International Conflicts; Negotiations; Sanctions (F51)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "National Security; Economic Nationalism (F52)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "International Agreements and Observance; International Organizations (F53)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Colonialism; Imperialism; Postcolonialism (F54)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "International Institutional Arrangements (F55)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Other (F59)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "General (F60)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Microeconomic Impacts (F61)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Macroeconomic Impacts (F62)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Economic Development (F63)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Environment (F64)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Finance (F65)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Labor (F66)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Policy (F68)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "Other (F69)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#F",
+  "General (G00)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "Financial Crises (G01)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "General (G10)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "Portfolio Choice; Investment Decisions (G11)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "Asset Pricing; Trading Volume; Bond Interest Rates (G12)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "Contingent Pricing; Futures Pricing (G13)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "Information and Market Efficiency; Event Studies; Insider Trading (G14)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "International Financial Markets (G15)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "Financial Forecasting and Simulation (G17)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "Government Policy and Regulation (G18)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "Other (G19)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "General (G20)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "Banks; Depository Institutions; Micro Finance Institutions; Mortgages (G21)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "Insurance; Insurance Companies; Actuarial Studies (G22)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "Non-bank Financial Institutions; Financial Instruments; Institutional Investors (G23)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "Investment Banking; Venture Capital; Brokerage; Ratings and Ratings Agencies (G24)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "Government Policy and Regulation (G28)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "Other (G29)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "General (G30)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "Capital Budgeting; Fixed Investment and Inventory Studies; Capacity (G31)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "Financing Policy; Financial Risk and Risk Management; Capital and Ownership Structure; Value of Firms; Goodwill (G32)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "Bankruptcy; Liquidation (G33)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "Mergers; Acquisitions; Restructuring; Corporate Governance (G34)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "Payout Policy (G35)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "Government Policy and Regulation (G38)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "Other (G39)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "General (G40)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "Role and Effects of Psychological, Emotional, Social, and Cognitive Factors on Decision Making in Financial Markets (G41)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "General (G50)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "Household Saving, Borrowing, Debt, and Wealth (G51)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "Insurance (G52)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "Financial Literacy (G53)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "Other (G59)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#G",
+  "General (H00)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "General (H10)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Structure, Scope, and Performance of Government (H11)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Crisis Management (H12)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Economics of Eminent Domain; Expropriation; Nationalization (H13)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Other (H19)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "General (H20)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Efficiency; Optimal Taxation (H21)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Incidence (H22)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Externalities; Redistributive Effects; Environmental Taxes and Subsidies (H23)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Personal Income and Other Nonbusiness Taxes and Subsidies (H24)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Business Taxes and Subsidies (H25)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Tax Evasion and Avoidance (H26)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Other Sources of Revenue (H27)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Other (H29)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "General (H30)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Household (H31)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Firm (H32)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Other (H39)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "General (H40)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Public Goods (H41)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Publicly Provided Private Goods (H42)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Project Evaluation; Social Discount Rate (H43)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Publicly Provided Goods: Mixed Markets (H44)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Other (H49)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "General (H50)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Government Expenditures and Health (H51)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Government Expenditures and Education (H52)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Government Expenditures and Welfare Programs (H53)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Infrastructures; Other Public Investment and Capital Stock (H54)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Social Security and Public Pensions (H55)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "National Security and War (H56)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Procurement (H57)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Other (H59)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "General (H60)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Budget; Budget Systems (H61)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Deficit; Surplus (H62)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Debt; Debt Management; Sovereign Debt (H63)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Forecasts of Budgets, Deficits, and Debt (H68)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Other (H69)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "General (H70)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "State and Local Taxation, Subsidies, and Revenue (H71)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "State and Local Budget and Expenditures (H72)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Interjurisdictional Differentials and Their Effects (H73)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "State and Local Borrowing (H74)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "State and Local Government: Health; Education; Welfare; Public Pensions (H75)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "State and Local Government: Other Expenditure Categories (H76)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Intergovernmental Relations; Federalism; Secession (H77)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Other (H79)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "General (H80)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Governmental Loans; Loan Guarantees; Credits; Grants; Bailouts (H81)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Governmental Property (H82)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Public Administration; Public Sector Accounting and Audits (H83)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Disaster Aid (H84)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "International Fiscal Issues; International Public Goods (H87)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "Other (H89)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#H",
+  "General (I00)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#I",
+  "General (I10)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#I",
+  "Analysis of Health Care Markets (I11)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#I",
+  "Health Behavior (I12)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#I",
+  "Health Insurance, Public and Private (I13)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#I",
+  "Health and Inequality (I14)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#I",
+  "Health and Economic Development (I15)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#I",
+  "Government Policy; Regulation; Public Health (I18)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#I",
+  "Other (I19)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#I",
+  "General (I20)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#I",
+  "Analysis of Education (I21)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#I",
+  "Educational Finance; Financial Aid (I22)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#I",
+  "Higher Education; Research Institutions (I23)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#I",
+  "Education and Inequality (I24)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#I",
+  "Education and Economic Development (I25)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#I",
+  "Returns to Education (I26)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#I",
+  "Government Policy (I28)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#I",
+  "Other (I29)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#I",
+  "General (I30)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#I",
+  "General Welfare, Well-Being (I31)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#I",
+  "Measurement and Analysis of Poverty (I32)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#I",
+  "Government Policy; Provision and Effects of Welfare Programs (I38)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#I",
+  "Other (I39)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#I",
+  "General (J00)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Labor Economics: General (J01)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Labor Economics Policies (J08)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "General (J10)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Demographic Trends, Macroeconomic Effects, and Forecasts (J11)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Marriage; Marital Dissolution; Family Structure; Domestic Abuse (J12)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Fertility; Family Planning; Child Care; Children; Youth (J13)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Economics of the Elderly; Economics of Disability; Non-Labor Market Discrimination (J14)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Economics of Minorities, Races, Indigenous Peoples, and Immigrants; Non-labor Discrimination (J15)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Economics of Gender; Non-labor Discrimination (J16)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Value of Life; Forgone Income (J17)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Public Policy (J18)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Other (J19)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "General (J20)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Labor Force and Employment, Size, and Structure (J21)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Time Allocation and Labor Supply (J22)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Labor Demand (J23)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Human Capital; Skills; Occupational Choice; Labor Productivity (J24)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Retirement; Retirement Policies (J26)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Safety; Job Satisfaction; Related Public Policy (J28)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Other (J29)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "General (J30)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Wage Level and Structure; Wage Differentials (J31)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Nonwage Labor Costs and Benefits; Retirement Plans; Private Pensions (J32)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Compensation Packages; Payment Methods (J33)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Public Policy (J38)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Other (J39)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "General (J40)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Labor Contracts (J41)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Monopsony; Segmented Labor Markets (J42)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Agricultural Labor Markets (J43)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Professional Labor Markets; Occupational Licensing (J44)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Public Sector Labor Markets (J45)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Informal Labor Markets (J46)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Coercive Labor Markets (J47)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Public Policy (J48)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Other (J49)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "General (J50)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Trade Unions: Objectives, Structure, and Effects (J51)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Dispute Resolution:  Strikes, Arbitration, and Mediation; Collective Bargaining (J52)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Labor&ndash;Management Relations; Industrial Jurisprudence (J53)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Producer Cooperatives; Labor Managed Firms; Employee Ownership (J54)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Public Policy (J58)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Other (J59)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "General (J60)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Geographic Labor Mobility; Immigrant Workers (J61)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Job, Occupational, and Intergenerational Mobility (J62)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Turnover; Vacancies; Layoffs (J63)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Unemployment: Models, Duration, Incidence, and Job Search (J64)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Unemployment Insurance; Severance Pay; Plant Closings (J65)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Public Policy (J68)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Other (J69)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "General (J70)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Discrimination (J71)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Public Policy (J78)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Other (J79)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "General (J80)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Working Conditions (J81)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Labor Force Composition (J82)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Workers' Rights (J83)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Public Policy (J88)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "Other (J89)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#J",
+  "General (K00)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "General (K10)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "Property Law (K11)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "Contract Law (K12)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "Tort Law and Product Liability; Forensic Economics (K13)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "Criminal Law (K14)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "Civil Law; Common Law (K15)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "Election Law (K16)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "Other (K19)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "General (K20)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "Antitrust Law (K21)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "Business and Securities Law (K22)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "Regulated Industries and Administrative Law (K23)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "Cyber Law (K24)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "Real Estate Law (K25)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "Other (K29)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "General (K30)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "Labor Law (K31)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "Energy, Environmental, Health, and Safety Law (K32)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "International Law (K33)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "Tax Law (K34)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "Personal Bankruptcy Law (K35)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "Family and Personal Law (K36)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "Immigration Law (K37)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "Human Rights Law; Gender Law; Animal Rights Law (K38)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "Other (K39)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "General (K40)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "Litigation Process (K41)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "Illegal Behavior and the Enforcement of Law (K42)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "Other (K49)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#K",
+  "General (L00)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "General (L10)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Production, Pricing, and Market Structure; Size Distribution of Firms (L11)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Monopoly; Monopolization Strategies (L12)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Oligopoly and Other Imperfect Markets (L13)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Transactional Relationships; Contracts and Reputation; Networks (L14)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Information and Product Quality; Standardization and Compatibility (L15)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Industrial Organization and Macroeconomics: Industrial Structure and Structural Change; Industrial Price Indices (L16)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Open Source Products and Markets (L17)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Other (L19)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "General (L20)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Business Objectives of the Firm (L21)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Firm Organization and Market Structure (L22)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Organization of Production (L23)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Contracting Out; Joint Ventures; Technology Licensing (L24)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Firm Performance: Size, Diversification, and Scope (L25)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Entrepreneurship (L26)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Other (L29)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "General (L30)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Nonprofit Institutions; NGOs; Social Entrepreneurship (L31)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Public Enterprises; Public-Private Enterprises (L32)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Comparison of Public and Private Enterprises and Nonprofit Institutions; Privatization; Contracting Out (L33)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Public Policy (L38)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Other (L39)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "General (L40)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Monopolization; Horizontal Anticompetitive Practices (L41)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Vertical Restraints; Resale Price Maintenance; Quantity Discounts (L42)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Legal Monopolies and Regulation or Deregulation (L43)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Antitrust Policy and Public Enterprises, Nonprofit Institutions, and Professional Organizations (L44)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Other (L49)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "General (L50)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Economics of Regulation (L51)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Industrial Policy; Sectoral Planning Methods (L52)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Enterprise Policy (L53)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Other (L59)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "General (L60)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Metals and Metal Products; Cement; Glass; Ceramics (L61)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Automobiles; Other Transportation Equipment; Related Parts and Equipment (L62)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Microelectronics; Computers; Communications Equipment (L63)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Other Machinery; Business Equipment; Armaments (L64)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Chemicals; Rubber; Drugs; Biotechnology; Plastics (L65)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Food; Beverages; Cosmetics; Tobacco; Wine and Spirits (L66)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Other Consumer Nondurables: Clothing, Textiles, Shoes, and Leather Goods; Household Goods; Sports Equipment (L67)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Appliances; Furniture; Other Consumer Durables (L68)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Other (L69)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "General (L70)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Mining, Extraction, and Refining: Hydrocarbon Fuels (L71)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Mining, Extraction, and Refining: Other Nonrenewable Resources (L72)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Forest Products (L73)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Construction (L74)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Government Policy (L78)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Other (L79)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "General (L80)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Retail and Wholesale Trade; e-Commerce (L81)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Entertainment; Media (L82)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Sports; Gambling; Restaurants; Recreation; Tourism (L83)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Personal, Professional, and Business Services (L84)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Real Estate Services (L85)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Information and Internet Services; Computer Software (L86)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Postal and Delivery Services (L87)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Government Policy (L88)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Other (L89)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "General (L90)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Transportation: General (L91)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Railroads and Other Surface Transportation (L92)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Air Transportation (L93)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Electric Utilities (L94)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Gas Utilities; Pipelines; Water Utilities (L95)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Telecommunications (L96)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Utilities: General (L97)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Government Policy (L98)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "Other (L99)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#L",
+  "General (M00)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "General (M10)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "Production Management (M11)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "Personnel Management; Executives; Executive Compensation (M12)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "New Firms; Startups (M13)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "Corporate Culture; Diversity; Social Responsibility (M14)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "IT Management (M15)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "International Business Administration (M16)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "Other (M19)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "General (M20)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "Business Economics (M21)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "Other (M29)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "General (M30)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "Marketing (M31)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "Advertising (M37)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "Government Policy and Regulation (M38)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "Other (M39)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "General (M40)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "Accounting (M41)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "Auditing (M42)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "Government Policy and Regulation (M48)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "Other (M49)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "General (M50)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "Firm Employment Decisions; Promotions (M51)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "Compensation and Compensation Methods and Their Effects (M52)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "Training (M53)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "Labor Management (M54)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "Labor Contracting Devices (M55)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "Other (M59)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#M",
+  "General (N00)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Development of the Discipline: Historiographical; Sources and Methods (N01)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "General, International, or Comparative (N10)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "U.S.; Canada: Pre-1913 (N11)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "U.S.; Canada: 1913&ndash; (N12)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Europe: Pre-1913 (N13)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Europe: 1913&ndash; (N14)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Asia including Middle East (N15)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Latin America; Caribbean (N16)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Africa; Oceania (N17)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "General, International, or Comparative (N20)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "U.S.; Canada: Pre-1913 (N21)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "U.S.; Canada: 1913&ndash; (N22)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Europe: Pre-1913 (N23)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Europe: 1913&ndash; (N24)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Asia including Middle East (N25)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Latin America; Caribbean (N26)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Africa; Oceania (N27)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "General, International, or Comparative (N30)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "U.S.; Canada: Pre-1913 (N31)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "U.S.; Canada: 1913- (N32)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Europe: Pre-1913 (N33)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Europe: 1913- (N34)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Asia including Middle East (N35)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Latin America; Caribbean (N36)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Africa; Oceania (N37)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "General, International, or Comparative (N40)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "U.S.; Canada: Pre-1913 (N41)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "U.S.; Canada: 1913&ndash; (N42)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Europe: Pre-1913 (N43)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Europe: 1913&ndash; (N44)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Asia including Middle East (N45)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Latin America; Caribbean (N46)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Africa; Oceania (N47)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "General, International, or Comparative (N50)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "U.S.; Canada: Pre-1913 (N51)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "U.S.; Canada: 1913&ndash; (N52)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Europe: Pre-1913 (N53)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Europe: 1913&ndash; (N54)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Asia including Middle East (N55)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Latin America; Caribbean (N56)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Africa; Oceania (N57)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "General, International, or Comparative (N60)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "U.S.; Canada: Pre-1913 (N61)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "U.S.; Canada: 1913&ndash; (N62)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Europe: Pre-1913 (N63)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Europe: 1913&ndash; (N64)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Asia including Middle East (N65)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Latin America; Caribbean (N66)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Africa; Oceania (N67)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "General, International, or Comparative (N70)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "U.S.; Canada: Pre-1913 (N71)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "U.S.; Canada: 1913&ndash; (N72)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Europe: Pre-1913 (N73)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Europe: 1913&ndash; (N74)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Asia including Middle East (N75)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Latin America; Caribbean (N76)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Africa; Oceania (N77)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "General, International, or Comparative (N80)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "U.S.; Canada: Pre-1913 (N81)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "U.S.; Canada: 1913&ndash; (N82)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Europe: Pre-1913 (N83)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Europe: 1913&ndash; (N84)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Asia including Middle East (N85)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Latin America; Caribbean (N86)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Africa; Oceania (N87)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "General, International, or Comparative (N90)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "U.S.; Canada: Pre-1913 (N91)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "U.S.; Canada: 1913&ndash; (N92)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Europe: Pre-1913 (N93)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Europe: 1913&ndash; (N94)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Asia including Middle East (N95)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Latin America; Caribbean (N96)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "Africa; Oceania (N97)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#N",
+  "General (O10)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Macroeconomic Analyses of Economic Development (O11)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Microeconomic Analyses of Economic Development (O12)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Agriculture; Natural Resources; Energy; Environment; Other Primary Products (O13)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Industrialization; Manufacturing and Service Industries; Choice of Technology (O14)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Human Resources; Human Development; Income Distribution; Migration (O15)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Financial Markets; Saving and Capital Investment; Corporate Finance and Governance (O16)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Formal and Informal Sectors; Shadow Economy; Institutional Arrangements (O17)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Urban, Rural, Regional, and Transportation Analysis; Housing; Infrastructure (O18)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "International Linkages to Development; Role of International Organizations (O19)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "General (O20)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Planning Models; Planning Policy (O21)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Project Analysis (O22)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Fiscal and Monetary Policy in Development (O23)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Trade Policy; Factor Movement Policy; Foreign Exchange Policy (O24)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Industrial Policy (O25)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Other (O29)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "General (O30)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Innovation and Invention: Processes and Incentives (O31)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Management of Technological Innovation and R&D (O32)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Technological Change: Choices and Consequences; Diffusion Processes (O33)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Intellectual Property and Intellectual Capital (O34)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Social Innovation (O35)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Open Innovation (O36)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Government Policy (O38)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Other (O39)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "General (O40)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "One, Two, and Multisector Growth Models (O41)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Monetary Growth Models (O42)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Institutions and Growth (O43)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Environment and Growth (O44)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Empirical Studies of Economic Growth; Aggregate Productivity; Cross-Country Output Convergence (O47)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Other (O49)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "General (O50)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "U.S.; Canada (O51)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Europe (O52)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Asia including Middle East (O53)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Latin America; Caribbean (O54)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Africa (O55)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Oceania (O56)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "Comparative Studies of Countries (O57)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#O",
+  "General (P00)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "General (P10)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Planning, Coordination, and Reform (P11)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Capitalist Enterprises (P12)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Cooperative Enterprises (P13)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Property Rights (P14)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Capitalist Institutions; Welfare State (P16)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Performance and Prospects (P17)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Energy; Environment (P18)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Other (P19)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "General (P20)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Planning, Coordination, and Reform (P21)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Prices (P22)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Factor and Product Markets; Industry Studies; Population (P23)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "National Income, Product, and Expenditure; Money; Inflation (P24)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Urban, Rural, and Regional Economics (P25)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Property Rights (P26)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Performance and Prospects (P27)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Natural Resources; Energy; Environment (P28)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Other (P29)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "General (P30)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Socialist Enterprises and Their Transitions (P31)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Collectives; Communes; Agriculture (P32)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "International Trade, Finance, Investment, Relations, and Aid (P33)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Financial Economics (P34)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Public Economics (P35)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Consumer Economics; Health; Education and Training; Welfare, Income, Wealth, and Poverty (P36)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Legal Institutions; Illegal Behavior (P37)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Other (P39)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "General (P40)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Planning, Coordination, and Reform (P41)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Productive Enterprises; Factor and Product Markets; Prices; Population (P42)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Public Economics; Financial Economics (P43)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "National Income, Product, and Expenditure; Money; Inflation (P44)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "International Trade, Finance, Investment, and Aid (P45)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Consumer Economics; Health; Education and Training; Welfare, Income, Wealth, and Poverty (P46)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Performance and Prospects (P47)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Legal Institutions; Property Rights; Natural Resources; Energy; Environment; Regional Studies (P48)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Other (P49)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "General (P50)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Comparative Analysis of Economic Systems (P51)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Comparative Studies of Particular Economies (P52)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "Other (P59)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#P",
+  "General (Q00)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Sustainable Development (Q01)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Commodity Markets (Q02)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "General (Q10)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Aggregate Supply and Demand Analysis; Prices (Q11)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Micro Analysis of Farm Firms, Farm Households, and Farm Input Markets (Q12)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Agricultural Markets and Marketing; Cooperatives; Agribusiness (Q13)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Agricultural Finance (Q14)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Land Ownership and Tenure; Land Reform; Land Use; Irrigation; Agriculture and Environment (Q15)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "R&D; Agricultural Technology; Biofuels; Agricultural Extension Services (Q16)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Agriculture in International Trade (Q17)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Agricultural Policy; Food Policy; Animal Welfare Policy (Q18)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Other (Q19)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "General (Q20)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Demand and Supply; Prices (Q21)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Fishery; Aquaculture (Q22)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Forestry (Q23)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Land (Q24)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Water (Q25)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Recreational Aspects of Natural Resources (Q26)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Issues in International Trade (Q27)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Government Policy (Q28)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Other (Q29)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "General (Q30)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Demand and Supply; Prices (Q31)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Exhaustible Resources and Economic Development (Q32)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Resource Booms (Q33)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Natural Resources and Domestic and International Conflicts (Q34)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Hydrocarbon Resources (Q35)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Issues in International Trade (Q37)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Government Policy (Q38)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Other (Q39)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "General (Q40)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Demand and Supply; Prices (Q41)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Alternative Energy Sources (Q42)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Energy and the Macroeconomy (Q43)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Energy Forecasting (Q47)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Government Policy (Q48)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Other (Q49)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "General (Q50)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Valuation of Environmental Effects (Q51)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Pollution Control Adoption and Costs; Distributional Effects; Employment Effects (Q52)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Air Pollution; Water Pollution; Noise; Hazardous Waste; Solid Waste; Recycling (Q53)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Climate; Natural Disasters and Their Management; Global Warming (Q54)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Technological Innovation (Q55)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Environment and Development; Environment and Trade; Sustainability; Environmental Accounts and Accounting; Environmental Equity; Population Growth (Q56)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Ecological Economics: Ecosystem Services; Biodiversity Conservation; Bioeconomics; Industrial Ecology (Q57)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Government Policy (Q58)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "Other (Q59)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Q",
+  "General (R00)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "General (R10)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "Regional Economic Activity: Growth, Development, Environmental Issues, and Changes (R11)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "Size and Spatial Distributions of Regional Economic Activity (R12)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "General Equilibrium and Welfare Economic Analysis of Regional Economies (R13)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "Land Use Patterns (R14)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "Econometric and Input&ndash;Output Models; Other Models (R15)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "Other (R19)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "General (R20)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "Housing Demand (R21)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "Other Demand (R22)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "Regional Migration; Regional Labor Markets; Population; Neighborhood Characteristics (R23)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "Government Policy (R28)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "Other (R29)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "General (R30)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "Housing Supply and Markets (R31)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "Other Spatial Production and Pricing Analysis (R32)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "Nonagricultural and Nonresidential Real Estate Markets (R33)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "Government Policy (R38)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "Other (R39)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "General (R40)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "Transportation: Demand, Supply, and Congestion; Travel Time; Safety and Accidents; Transportation Noise (R41)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "Government and Private Investment Analysis; Road Maintenance; Transportation Planning (R42)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "Government Pricing and Policy (R48)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "Other (R49)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "General (R50)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "Finance in Urban and Rural Economies (R51)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "Land Use and Other Regulations (R52)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "Public Facility Location Analysis; Public Investment and Capital Stock (R53)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "Regional Development Planning and Policy (R58)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "Other (R59)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#R",
+  "Data: Tables and Charts (Y10)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Y",
+  "Introductory Material (Y20)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Y",
+  "Book Reviews (unclassified) (Y30)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Y",
+  "Dissertations (unclassified) (Y40)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Y",
+  "Further Reading (unclassified) (Y50)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Y",
+  "Excerpts (Y60)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Y",
+  "No Author General Discussions (Y70)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Y",
+  "Related Disciplines (Y80)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Y",
+  "Other (Y90)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Y",
+  "Pictures and Maps (Y91)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Y",
+  "Novels, Self-Help Books, etc. (Y92)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Y",
+  "General (Z00)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Z",
+  "General (Z10)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Z",
+  "Economics of the Arts and Literature (Z11)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Z",
+  "Religion (Z12)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Z",
+  "Economic Sociology; Economic Anthropology; Language; Social and Economic Stratification (Z13)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Z",
+  "Public Policy (Z18)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Z",
+  "Other (Z19)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Z",
+  "General (Z20)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Z",
+  "Industry Studies (Z21)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Z",
+  "Labor Issues (Z22)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Z",
+  "Finance (Z23)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Z",
+  "Policy (Z28)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Z",
+  "Other (Z29)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Z",
+  "General (Z30)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Z",
+  "Industry Studies (Z31)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Z",
+  "Tourism and Development (Z32)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Z",
+  "Marketing and Finance (Z33)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Z",
+  "Policy (Z38)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Z",
+  "Other (Z39)": "https://www.aeaweb.org/econlit/jelCodes.php?view=jel#Z"
+ }
+}
