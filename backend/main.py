@@ -5,7 +5,7 @@ ForceHttps -> NoCache middleware order.
 import os
 from pathlib import Path
 
-from fastapi import FastAPI
+from fastapi import FastAPI, Request
 from fastapi.responses import FileResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from starlette.middleware.base import BaseHTTPMiddleware
@@ -31,7 +31,7 @@ class ForceHttpsMiddleware(BaseHTTPMiddleware):
 class NoCacheMiddleware(BaseHTTPMiddleware):
     async def dispatch(self, request, call_next):
         response = await call_next(request)
-        if request.url.path.startswith("/static/") or request.url.path == "/":
+        if request.url.path.startswith("/static/") or request.url.path in ("/", "/concordance"):
             response.headers["Cache-Control"] = "no-store, must-revalidate"
         return response
 
@@ -46,6 +46,17 @@ async def healthz():
     return {"ok": True}
 
 
+def _wants_concordance(request):
+    host = request.headers.get("x-forwarded-host", request.headers.get("host", ""))
+    return host.split(":")[0].startswith("map2.")
+
+
 @app.get("/")
-async def index():
-    return FileResponse(str(FRONTEND / "index.html"))
+async def index(request: Request):
+    page = "concordance.html" if _wants_concordance(request) else "index.html"
+    return FileResponse(str(FRONTEND / page))
+
+
+@app.get("/concordance")
+async def concordance():
+    return FileResponse(str(FRONTEND / "concordance.html"))

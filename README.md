@@ -68,6 +68,10 @@ urls{}               optional field -> external source page (used for
 
 Every string exists in exactly one place. `links[].to` must name an existing field. Adding content means editing this one file; the renderer picks it up on refresh.
 
+## The Concordance
+
+A second product on the same data, served at `/concordance` (and as the root page for a `map2.*` hostname): the seven classification systems joined on concept identity. `scripts/build_concordance.py` folds every node name of every dataset to a join key and emits `frontend/data/concordance.json`, every concept claimed by two or more systems with the full path each system files it under. The page (`frontend/concordance.html`, `js/concordance.js`, `css/concordance.css`) shows per-concept side-by-side placements with source links, a battlegrounds index of the most-claimed concepts, and a pairwise overlap matrix. Regenerate after editing any dataset: `python3 scripts/build_concordance.py`.
+
 ## License
 
 Code is MIT, see [LICENSE](LICENSE).
