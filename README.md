@@ -67,3 +67,9 @@ urls{}               optional field -> external source page (used for
 ```
 
 Every string exists in exactly one place. `links[].to` must name an existing field. Adding content means editing this one file; the renderer picks it up on refresh.
+
+## License
+
+Code is MIT, see [LICENSE](LICENSE).
+
+The datasets are a mix. What I wrote is CC0. The rest is derived from third-party classification systems and keeps their terms, which range from CC0 (arXiv) through share-alike (Wikipedia) to non-commercial share-alike (MSC 2020). [DATA-LICENSES.md](DATA-LICENSES.md) goes file by file.

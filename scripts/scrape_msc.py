@@ -1,4 +1,4 @@
-"""Build frontend/data/msc.json from the official MSC_2020.csv (msc2020.org, CC-BY).
+"""Build frontend/data/msc.json from the official MSC_2020.csv (msc2020.org, CC BY-NC-SA 4.0).
 Sections (11-XX) -> branches, middle level (11Axx) -> groups, leaves (11A05) -> fields.
 Section-level codes like 11-01 land in a 'Section-wide' group. Links go to zbMATH."""
 import csv, json, re, sys, os
