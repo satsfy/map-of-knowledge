@@ -70,7 +70,7 @@ Every string exists in exactly one place. `links[].to` must name an existing fie
 
 ## The Concordance
 
-A second product on the same data, served at `/concordance` (and as the root page for a `map2.*` hostname): the seven classification systems joined on concept identity. `scripts/build_concordance.py` folds every node name of every dataset to a join key and emits `frontend/data/concordance.json`, every concept claimed by two or more systems with the full path each system files it under. The page (`frontend/concordance.html`, `js/concordance.js`, `css/concordance.css`) shows per-concept side-by-side placements with source links, a battlegrounds index of the most-claimed concepts, and a pairwise overlap matrix. Regenerate after editing any dataset: `python3 scripts/build_concordance.py`.
+The seven classification systems joined on concept identity, baked into the app in two places. Every selected field's panel shows where the other systems file it, and the "Compare the systems" control in the topbar opens the full view: per-concept side-by-side placements with source links, a battlegrounds index of the most-claimed concepts, and a pairwise overlap matrix. A placement's leaf name jumps to that dataset's own tab. `scripts/build_concordance.py` folds every node name of every dataset to a join key and emits `frontend/data/concordance.json`, every concept claimed by two or more systems with the full path each system files it under. The `/concordance` path and any `map2.*` hostname open the app on that view; `#c/<key>` deep-links a concept. Regenerate after editing any dataset: `python3 scripts/build_concordance.py`.
 
 ## License
 

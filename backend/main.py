@@ -5,7 +5,7 @@ ForceHttps -> NoCache middleware order.
 import os
 from pathlib import Path
 
-from fastapi import FastAPI, Request
+from fastapi import FastAPI
 from fastapi.responses import FileResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from starlette.middleware.base import BaseHTTPMiddleware
@@ -46,17 +46,12 @@ async def healthz():
     return {"ok": True}
 
 
-def _wants_concordance(request):
-    host = request.headers.get("x-forwarded-host", request.headers.get("host", ""))
-    return host.split(":")[0].startswith("map2.")
-
-
 @app.get("/")
-async def index(request: Request):
-    page = "concordance.html" if _wants_concordance(request) else "index.html"
-    return FileResponse(str(FRONTEND / page))
+async def index():
+    return FileResponse(str(FRONTEND / "index.html"))
 
 
 @app.get("/concordance")
 async def concordance():
-    return FileResponse(str(FRONTEND / "concordance.html"))
+    # same app; the frontend opens the Concordance tab for this path (and for a map2.* host)
+    return FileResponse(str(FRONTEND / "index.html"))

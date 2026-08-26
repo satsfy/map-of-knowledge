@@ -19,11 +19,34 @@ let WIKI = {};
 const wikiUrl = (name) => (WIKI[name] && WIKI[name].u) ? WIKI[name].u
   : "https://en.wikipedia.org/wiki/Special:Search?search=" + encodeURIComponent(name);
 
+// The Concordance sidecar: the seven systems joined on concept identity
+// (concordance.json, built by scripts/build_concordance.py). CONC_NAMES maps
+// every exact placement name to its concept for the per-field panel section.
+const CONC_SYSTEMS = ["knowledge", "arxiv", "philpapers", "ssrn", "msc", "acm", "jel"];
+let CONC = null;
+const CONC_NAMES = {};
+const sysOfTab = (id) => id === "map" ? "knowledge" : id;
+const sysColor = (node, s) => { node.style.setProperty("--sc", "var(--sys-" + s + ")"); return node; };
+function indexConc(d) {
+  CONC = d;
+  d.concepts.forEach((c) => {
+    Object.values(c.sys).forEach((v) => v.forEach((e) => {
+      if (!CONC_NAMES[e.n]) CONC_NAMES[e.n] = c;
+    }));
+  });
+}
+
+// cross-view navigation, filled in by boot(): activate(entry), tab entries by id
+const GOTO = { activate: null, entries: {} };
+
 function loadDataset(entry, DATA) {
   // ---- reset the DOM the previous dataset rendered into ----
   ["grid", "tree", "linkLayer"].forEach((id) => { $(id).innerHTML = ""; });
   $("float").hidden = true;
   $("status").textContent = "";
+  document.body.classList.remove("conc");
+  $("lFields").textContent = "fields"; $("lGroups").textContent = "groups"; $("lLinks").textContent = "cross-links";
+  $("q").placeholder = "Search  fields\u2026";
 
   const DESC = {};
   const entryOf = (e) => typeof e === "string" ? { n: e, sub: [] } : { n: e.n, sub: e.sub || [] };
@@ -60,6 +83,7 @@ function loadDataset(entry, DATA) {
   const divEls = {};   // code + "/" + division -> header element
   const groupEls = {}; // code + "/" + division + "/" + group -> group element
   const treeBtns = {}; // field name -> sidebar button
+  const headByName = {}; // division/group name -> heading element (for cross-view jumps)
 
   // external link for a field: dataset's own site first, else Wikipedia
   const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return "source"; } };
@@ -106,6 +130,7 @@ function loadDataset(entry, DATA) {
         if (dv.n) {
           const dh = el("div", "division-head", dv.n);
           divEls[b.code + "/" + dv.n] = dh;
+          if (!headByName[dv.n]) headByName[dv.n] = dh;
           s.appendChild(dh);
         }
         const groups = el("div", "groups");
@@ -113,6 +138,7 @@ function loadDataset(entry, DATA) {
           nGroups++;
           const gd = el("div", "group");
           groupEls[b.code + "/" + (dv.n || "") + "/" + g[0]] = gd;
+          if (!headByName[g[0]]) headByName[g[0]] = gd;
           gd.appendChild(el("div", "group-name", g[0]));
           const cs = el("div", "chips");
           const mkChip = (name, cls) => {
@@ -338,6 +364,41 @@ function loadDataset(entry, DATA) {
     ws.appendChild(wa);
     card.appendChild(ws);
 
+    const cc = CONC_NAMES[sel.n];
+    if (cc) {
+      const cs2 = el("div", "sect conc-sect");
+      cs2.appendChild(el("div", "note-h", "The Concordance \u2014 filed by " + Object.keys(cc.sys).length + " of 7 systems"));
+      const rows = el("div", "rows");
+      const here = sysOfTab(entry.id);
+      CONC_SYSTEMS.forEach((sy) => {
+        if (sy === here || !cc.sys[sy]) return;
+        cc.sys[sy].slice(0, 2).forEach((p) => {
+          const line = sysColor(el("div", "crumbs"), sy);
+          line.appendChild(el("span", "sys-tag", CONC.systems[sy]));
+          p.path.forEach((seg, i) => {
+            if (i) line.appendChild(el("span", "sep", "\u203a"));
+            line.appendChild(el("span", i === p.path.length - 1 ? "leaf" : null, seg));
+          });
+          if (p.url) {
+            const a = el("a", "ext", "\u2197");
+            a.href = p.url; a.target = "_blank"; a.rel = "noopener";
+            line.appendChild(a);
+          }
+          rows.appendChild(line);
+        });
+        if (cc.sys[sy].length > 2) rows.appendChild(sysColor(el("div", "crumbs", "\u2026 " + (cc.sys[sy].length - 2) + " more in " + CONC.systems[sy]), sy));
+      });
+      cs2.appendChild(rows);
+      const open = el("button", "conc-open", "open in the Concordance \u2192");
+      open.type = "button";
+      open.addEventListener("click", async () => {
+        await GOTO.activate(GOTO.entries.concordance);
+        if (VIEW && VIEW.pickConcept) VIEW.pickConcept(cc.k);
+      });
+      cs2.appendChild(open);
+      card.appendChild(cs2);
+    }
+
     let s = el("div", "sect");
     s.appendChild(el("div", "note-h", "Epistemic mode"));
     s.appendChild(el("p", "sect-p", sel.mode));
@@ -419,7 +480,253 @@ function loadDataset(entry, DATA) {
   if (h && IDX[h]) state.sel = h;
   update();
 
-  VIEW = { state, chips, IDX, matches, pick, update, drawLinks, total };
+  function locate(name) {
+    if (IDX[name]) { pick(name); return; }
+    const t = headByName[name] || sections[name];
+    if (t) t.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  VIEW = { state, chips, IDX, matches, pick, locate, update, drawLinks, total };
+}
+
+
+function loadConcordance(entry, data) {
+  if (!CONC) indexConc(data);
+  ["grid", "tree", "linkLayer"].forEach((id) => { $(id).innerHTML = ""; });
+  $("float").hidden = true;
+  $("status").textContent = "";
+  document.body.classList.add("conc");
+  $("nFields").textContent = data.stats.concepts.toLocaleString();
+  $("nGroups").textContent = data.stats.placements.toLocaleString();
+  $("nLinks").textContent = data.stats.battlegrounds;
+  $("lFields").textContent = "shared concepts"; $("lGroups").textContent = "placements"; $("lLinks").textContent = "battlegrounds";
+  $("q").placeholder = "Search concepts\u2026";
+
+  const state = { sel: null, q: "", minClaims: 2, sysReq: new Set() };
+  const chips = {};   // display name -> sidebar item (reused by the Enter-cycle control)
+  const IDX = {};     // display name -> {n, meta, group, c}
+  const byKey = {};   // concept key -> display name
+  data.concepts.forEach((c) => {
+    let n = c.n;
+    while (IDX[n]) n += "\u2009";  // hair-space suffix on the rare display-name collision
+    IDX[n] = { n: n, meta: null, group: "", c: c };
+    byKey[c.k] = n;
+  });
+
+  function matches(name) {
+    const e = IDX[name], q = state.q.trim().toLowerCase();
+    if (Object.keys(e.c.sys).length < state.minClaims) return false;
+    for (const s of state.sysReq) if (!e.c.sys[s]) return false;
+    if (!q) return true;
+    if (name.toLowerCase().indexOf(q) >= 0) return true;
+    return Object.values(e.c.sys).some((v) => v.some((p) => p.n.toLowerCase().indexOf(q) >= 0));
+  }
+
+  function pick(name) {
+    state.sel = state.sel === name ? null : name;
+    if (state.sel) history.replaceState(null, "", "#c/" + encodeURIComponent(IDX[state.sel].c.k));
+    else history.replaceState(null, "", location.pathname + location.search);
+    renderMain();
+    update();
+  }
+  const pickConcept = (k) => { if (byKey[k] && state.sel !== byKey[k]) pick(byKey[k]); };
+
+  // a placement leaf jumps to its own dataset tab with the field selected
+  function jumpTo(sy, name) {
+    const entryFor = GOTO.entries[sy === "knowledge" ? "map" : sy];
+    if (!entryFor) return;
+    GOTO.activate(entryFor).then(() => {
+      if (VIEW && VIEW.locate) VIEW.locate(name);
+    });
+  }
+
+  function crumb(p, sy, compactLeafJump) {
+    const line = sysColor(el("div", "crumbs"), sy);
+    p.path.forEach((seg, i) => {
+      if (i) line.appendChild(el("span", "sep", "\u203a"));
+      if (i === p.path.length - 1 && compactLeafJump) {
+        const b = el("button", "leaf", seg);
+        b.type = "button";
+        b.title = "open in the " + CONC.systems[sy] + " tab";
+        b.addEventListener("click", () => jumpTo(sy, p.n));
+        line.appendChild(b);
+      } else {
+        line.appendChild(el("span", i === p.path.length - 1 ? "leaf" : null, seg));
+      }
+    });
+    if (p.url) {
+      const a = el("a", "ext", "\u2197");
+      a.href = p.url; a.target = "_blank"; a.rel = "noopener";
+      line.appendChild(a);
+    }
+    return line;
+  }
+
+  function renderMain() {
+    const grid = $("grid");
+    grid.innerHTML = "";
+    const wrap = el("div", "conc-main");
+    const c = state.sel ? IDX[state.sel].c : null;
+
+    if (!c) {
+      wrap.appendChild(el("p", "lede",
+        "Seven classification systems try to file all of knowledge: this map, arXiv, PhilPapers, SSRN, " +
+        "the MSC, the ACM CCS and the JEL codes. They do not agree. This is the join: every concept " +
+        "claimed by two or more of them, with the full path each system files it under. Where a " +
+        "discipline puts a concept tells you what it thinks the concept is."));
+      wrap.appendChild(el("h2", null, "Battlegrounds"));
+      wrap.appendChild(el("p", "sub", "concepts claimed by four or more of the seven systems"));
+      const bg = el("div", "bg-grid");
+      data.concepts.filter((x) => Object.keys(x.sys).length >= 4).forEach((x) => {
+        const card = el("button", "bg-card");
+        card.type = "button";
+        card.appendChild(el("span", "nm", x.n));
+        const dots = el("span", "dots");
+        CONC_SYSTEMS.forEach((s) => { if (x.sys[s]) dots.appendChild(sysColor(el("span", "dot"), s)); });
+        card.appendChild(dots);
+        card.addEventListener("click", () => pickConcept(x.k));
+        bg.appendChild(card);
+      });
+      wrap.appendChild(bg);
+
+      wrap.appendChild(el("h2", null, "How much do they overlap?"));
+      wrap.appendChild(el("p", "sub", "concepts shared by each pair of systems"));
+      const mwrap = el("div", "matrix-wrap");
+      const table = el("table", "matrix");
+      const thead = el("thead"), hr = el("tr");
+      hr.appendChild(el("th"));
+      CONC_SYSTEMS.forEach((s) => hr.appendChild(sysColor(el("th", null, data.systems[s]), s)));
+      thead.appendChild(hr); table.appendChild(thead);
+      const tbody = el("tbody");
+      let max = 0;
+      CONC_SYSTEMS.forEach((a) => CONC_SYSTEMS.forEach((b) => { if (a !== b) max = Math.max(max, data.matrix[a][b]); }));
+      CONC_SYSTEMS.forEach((a) => {
+        const tr = el("tr");
+        tr.appendChild(sysColor(el("th", "rowh", data.systems[a]), a));
+        CONC_SYSTEMS.forEach((b) => {
+          const v = a === b ? null : data.matrix[a][b];
+          const td = el("td", v ? "" : "z", v == null ? "\u00b7" : String(v));
+          td.style.setProperty("--heat", v ? String(Math.round(4 + 26 * v / max)) : "0");
+          tr.appendChild(td);
+        });
+        tbody.appendChild(tr);
+      });
+      table.appendChild(tbody);
+      mwrap.appendChild(table);
+      wrap.appendChild(mwrap);
+      grid.appendChild(wrap);
+      return;
+    }
+
+    const cv = el("div", "concept");
+    const back = el("button", "back", "\u2190 all concepts");
+    back.type = "button";
+    back.addEventListener("click", () => pick(state.sel));
+    cv.appendChild(back);
+
+    const head = el("div", "c-head");
+    head.appendChild(el("h2", null, c.n));
+    head.appendChild(el("span", "c-claims", "claimed by " + Object.keys(c.sys).length + " of 7 systems"));
+    if (c.status) head.appendChild(el("span", "status-tag", c.status));
+    cv.appendChild(head);
+
+    if (c.wiki) {
+      const w = el("p", "c-wiki", c.wiki.d);
+      const a = el("a", "wiki-link", " Wikipedia \u2197");
+      a.href = c.wiki.u; a.target = "_blank"; a.rel = "noopener";
+      w.appendChild(a);
+      cv.appendChild(w);
+    }
+    if (c.note) {
+      const n = el("div", "c-note");
+      n.appendChild(el("div", "h", "editorial note, map of knowledge"));
+      n.appendChild(el("div", null, c.note));
+      cv.appendChild(n);
+    }
+
+    const cards = el("div", "sys-cards");
+    CONC_SYSTEMS.forEach((s) => {
+      if (!c.sys[s]) return;
+      const entries = c.sys[s];
+      const card = sysColor(el("div", "sys-card"), s);
+      const name = el("div", "sys-name", data.systems[s]);
+      if (entries.length > 1) name.appendChild(el("span", "cnt", entries.length + " placements"));
+      card.appendChild(name);
+      const pl = el("div", "placements");
+      const cap = 5;
+      entries.slice(0, cap).forEach((p) => pl.appendChild(crumb(p, s, true)));
+      if (entries.length > cap) {
+        const btn = el("button", "show-more", "show all " + entries.length + " placements");
+        btn.type = "button";
+        btn.addEventListener("click", () => { pl.textContent = ""; entries.forEach((p) => pl.appendChild(crumb(p, s, true))); });
+        pl.appendChild(btn);
+      }
+      card.appendChild(pl);
+      cards.appendChild(card);
+    });
+    cv.appendChild(cards);
+    const absent = CONC_SYSTEMS.filter((s) => !c.sys[s]);
+    if (absent.length) cv.appendChild(el("p", "absent", "absent from " + absent.map((s) => data.systems[s]).join(", ")));
+    wrap.appendChild(cv);
+    grid.appendChild(wrap);
+    window.scrollTo(0, 0);
+  }
+
+  // ---- sidebar: filters + the full concept list, built once ----
+  const tree = $("tree");
+  const filters = el("div", "conc-filters");
+  [2, 3, 4].forEach((n) => {
+    const b = el("button", "cf" + (n === state.minClaims ? " active" : ""), n + "+");
+    b.type = "button"; b.title = "claimed by at least " + n + " systems";
+    b.addEventListener("click", () => {
+      state.minClaims = n;
+      filters.querySelectorAll(".cf").forEach((x) => x.classList.remove("active"));
+      b.classList.add("active");
+      update();
+    });
+    filters.appendChild(b);
+  });
+  CONC_SYSTEMS.forEach((s) => {
+    const b = sysColor(el("button", "sf", data.systems[s]), s);
+    b.type = "button"; b.title = "only concepts claimed by " + data.systems[s];
+    b.addEventListener("click", () => {
+      state.sysReq.has(s) ? state.sysReq.delete(s) : state.sysReq.add(s);
+      b.classList.toggle("active");
+      update();
+    });
+    filters.appendChild(b);
+  });
+  tree.appendChild(filters);
+  Object.keys(IDX).forEach((name) => {
+    const b = el("button", "c-item");
+    b.type = "button";
+    b.appendChild(el("span", "nm", name));
+    const dots = el("span", "dots");
+    CONC_SYSTEMS.forEach((s) => { if (IDX[name].c.sys[s]) dots.appendChild(sysColor(el("span", "dot"), s)); });
+    b.appendChild(dots);
+    b.addEventListener("click", () => pick(name));
+    chips[name] = b;
+    tree.appendChild(b);
+  });
+
+  function update() {
+    let shown = 0;
+    Object.keys(chips).forEach((name) => {
+      const ok = matches(name);
+      if (ok) shown++;
+      chips[name].classList.toggle("hide", !ok);
+      chips[name].classList.toggle("sel", name === state.sel);
+    });
+    $("status").textContent = shown === data.concepts.length ? "" : shown + " of " + data.concepts.length + " concepts";
+    if (state.sel && chips[state.sel]) chips[state.sel].scrollIntoView({ block: "nearest" });
+  }
+
+  const h = decodeURIComponent(location.hash.replace(/^#/, ""));
+  if (h.slice(0, 2) === "c/" && byKey[h.slice(2)]) state.sel = byKey[h.slice(2)];
+  renderMain();
+  update();
+
+  VIEW = { state, chips, IDX, matches: (n) => matches(n), pick, pickConcept, update, drawLinks: () => {}, total: data.concepts.length };
 }
 
 async function boot() {
@@ -470,9 +777,10 @@ async function boot() {
     }
     fill.style.width = "100%";
     history.replaceState(null, "", location.pathname + location.search + (VIEW ? "" : location.hash));
-    loadDataset(entry, data);
+    if (entry.conc) loadConcordance(entry, data); else loadDataset(entry, data);
     loading.hidden = true;
   }
+  const concEntry = { id: "concordance", file: "concordance.json", conc: true };
   registry.forEach((entry) => {
     const b = el("button", "tab", entry.label);
     b.type = "button";
@@ -480,6 +788,22 @@ async function boot() {
     tabEls[entry.id] = b;
     tabs.appendChild(b);
   });
+  tabs.appendChild(el("span", "vsep"));
+  {
+    const b = el("button", "tab tab-conc", "\u22c8 Compare the systems");
+    b.type = "button";
+    b.title = "The Concordance: where each of the seven systems files the same concept";
+    b.addEventListener("click", () => activate(concEntry));
+    tabEls[concEntry.id] = b;
+    tabs.appendChild(b);
+  }
+  registry.push(concEntry);
+  GOTO.activate = activate;
+  registry.forEach((entry) => { GOTO.entries[entry.id] = entry; });
+
+  // the concordance index also feeds the per-field panel section on every tab
+  const concReady = fetch("/static/data/concordance.json").then((r) => r.ok ? r.json() : null)
+    .then((d) => { if (d && !CONC) { indexConc(d); if (VIEW && VIEW.state.sel) VIEW.update(); } }).catch(() => {});
 
   // Wikipedia sidecar (house dataset only); re-render panel when it lands
   fetch("/static/data/wiki.json").then((r) => r.ok ? r.json() : {})
@@ -512,7 +836,11 @@ async function boot() {
   window.addEventListener("resize", () => { if (VIEW) requestAnimationFrame(VIEW.drawLinks); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (VIEW) VIEW.drawLinks(); }).catch(() => {});
 
-  await activate(houseEntry || registry[0]);
+  const startHash = decodeURIComponent(location.hash.replace(/^#/, ""));
+  const wantsConc = startHash.slice(0, 2) === "c/"
+    || location.hostname.split(".")[0] === "map2"
+    || location.pathname === "/concordance";
+  await activate(wantsConc ? concEntry : (houseEntry || registry[0]));
 }
 
 boot().catch((e) => {

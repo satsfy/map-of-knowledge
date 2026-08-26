@@ -206,6 +206,7 @@ main { flex: 1; min-width: 0; padding: 20px 22px 0 28px; }
 .grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 14px; align-items: start; }
 
 section.branch {
+  grid-column: span 12; /* datasets can have any number of branches; the .b-NN rules only add backgrounds */
   padding: var(--space-6); border: 1px solid var(--color-divider); border-radius: var(--radius-lg);
   box-shadow: var(--shadow-sm);
 }
@@ -345,3 +346,114 @@ main { padding-right: 28px; }
   .float { left: 10px; right: 10px; bottom: 10px; width: auto; max-width: none; }
   .panel-sel { max-height: 55vh; }
 }
+
+/* ---- The Concordance (the seven systems joined; tab + per-field panel section) ---- */
+:root {
+  --sys-knowledge: #b5abfc;
+  --sys-arxiv: #e08b8b;
+  --sys-philpapers: #7fc7bd;
+  --sys-ssrn: #94c47f;
+  --sys-msc: #82aede;
+  --sys-acm: #dcab72;
+  --sys-jel: #d8ca74;
+}
+body.conc #toggleLinks, body.conc #toggleDensity { display: none; }
+
+.dots { display: inline-flex; gap: 3px; flex: none; }
+.dot { width: 7px; height: 7px; border-radius: 50%; background: var(--sc); }
+
+/* sidebar: filters + concept list */
+.conc-filters { display: flex; flex-wrap: wrap; gap: 4px; padding: 2px 6px 10px; }
+.cf {
+  cursor: pointer; background: transparent; border: 1px solid var(--color-neutral-800);
+  font-family: var(--font-heading); font-size: 10.5px; color: var(--color-neutral-400);
+  padding: 2px 8px; border-radius: var(--radius-md);
+}
+.cf:hover { color: var(--color-text); }
+.cf.active { color: var(--color-accent-200); border-color: var(--color-accent-700); background: color-mix(in srgb, var(--color-accent) 10%, transparent); }
+.sf {
+  cursor: pointer; background: transparent; border: 1px solid var(--color-neutral-800);
+  font-size: 9.5px; padding: 2px 7px; border-radius: var(--radius-md); color: var(--color-neutral-400);
+}
+.sf.active { color: var(--color-bg); background: var(--sc); border-color: var(--sc); font-weight: 600; }
+.sf:not(.active):hover { border-color: var(--sc); color: var(--sc); }
+.c-item {
+  display: flex; align-items: center; gap: 8px; width: 100%;
+  text-align: left; background: transparent; border: 0; cursor: pointer;
+  font-size: 12px; line-height: 1.4; padding: 3px 8px; border-radius: var(--radius-sm);
+  color: var(--color-neutral-300);
+}
+.c-item:hover { color: var(--color-accent-100); background: color-mix(in srgb, var(--color-text) 6%, transparent); }
+.c-item.sel { color: var(--color-accent-100); background: color-mix(in srgb, var(--color-accent) 18%, transparent); }
+.c-item.hide { display: none; }
+.c-item .nm { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.list-more { margin: 8px; font-size: 11.5px; }
+
+/* main: landing + concept view live in a full-width grid section */
+.conc-main { grid-column: span 12; max-width: 1060px; }
+.conc-main .lede { font-size: 14px; max-width: 760px; color: var(--color-neutral-300); }
+.conc-main h2 { font-size: 17px; margin: 30px 0 4px; }
+.conc-main .sub { font-size: 12px; color: var(--color-neutral-500); margin-bottom: 12px; }
+.bg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
+.bg-card {
+  cursor: pointer; text-align: left; border: 1px solid var(--color-divider); background: var(--color-surface);
+  border-radius: var(--radius-md); padding: 10px 12px; display: flex; flex-direction: column; gap: 6px;
+}
+.bg-card:hover { border-color: var(--color-accent-600); }
+.bg-card .nm { font-family: var(--font-heading); font-size: 13.5px; color: var(--color-neutral-100); }
+
+.matrix-wrap { overflow-x: auto; }
+.matrix { border-collapse: collapse; font-size: 11.5px; font-variant-numeric: tabular-nums; }
+.matrix th { font-weight: 500; padding: 5px 10px; text-align: right; color: var(--sc); }
+.matrix th.rowh { text-align: left; }
+.matrix td { padding: 5px 10px; text-align: right; color: var(--color-neutral-300); border: 1px solid var(--color-neutral-900); background: color-mix(in srgb, var(--color-accent) calc(var(--heat) * 1%), transparent); }
+.matrix td.z { color: var(--color-neutral-700); }
+
+.concept h2 { font-size: 26px; margin: 0 0 2px; }
+.c-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.c-claims { font-size: 12px; color: var(--color-neutral-500); }
+.status-tag { font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; padding: 2px 8px; border-radius: var(--radius-sm); border: 1px dashed var(--color-accent-500); color: var(--color-accent-300); }
+.c-wiki { margin-top: 10px; font-size: 13px; color: var(--color-neutral-400); max-width: 780px; }
+.c-note {
+  margin-top: 14px; padding: 12px 16px; max-width: 780px;
+  border-left: 2px solid var(--color-accent-500); background: color-mix(in srgb, var(--color-accent) 7%, transparent);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0; font-size: 13px; color: var(--color-neutral-200);
+}
+.c-note .h { font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-accent-300); margin-bottom: 4px; }
+
+.sys-cards { display: flex; flex-direction: column; gap: 12px; margin-top: 22px; }
+.sys-card {
+  border: 1px solid var(--color-divider); border-left: 3px solid var(--sc);
+  border-radius: var(--radius-md); background: var(--color-surface); padding: 12px 16px;
+}
+.sys-card .sys-name { font-family: var(--font-heading); font-size: 13px; color: var(--sc); display: flex; align-items: baseline; gap: 8px; }
+.sys-card .sys-name .cnt { font-size: 10.5px; color: var(--color-neutral-500); font-family: var(--font-body); }
+.placements { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+.crumbs { font-size: 12.5px; color: var(--color-neutral-400); line-height: 1.6; }
+.crumbs .sep { color: var(--color-neutral-700); margin: 0 5px; }
+.crumbs .leaf { color: var(--color-neutral-100); }
+.crumbs button.leaf { background: none; border: 0; padding: 0; font: inherit; cursor: pointer; }
+.crumbs button.leaf:hover { color: var(--sc); }
+.crumbs a.ext { margin-left: 7px; font-size: 11px; color: var(--sc); opacity: 0.85; }
+.crumbs a.ext:hover { opacity: 1; }
+.show-more { align-self: flex-start; margin-top: 2px; font-size: 11.5px; color: var(--color-accent-300); background: none; border: 0; cursor: pointer; padding: 0; }
+.show-more:hover { color: var(--color-accent-100); }
+.absent { font-size: 11.5px; color: var(--color-neutral-600); margin-top: 8px; }
+.back { font-size: 12px; margin-bottom: 14px; display: inline-block; cursor: pointer; background: none; border: 0; color: var(--color-accent-300); padding: 0; }
+.back:hover { color: var(--color-accent-100); }
+
+/* per-field panel section: compact breadcrumbs per other system */
+.conc-sect .crumbs { font-size: 11.5px; }
+.conc-sect .sys-tag { font-size: 10px; font-family: var(--font-heading); color: var(--sc); margin-right: 6px; }
+.conc-sect .rows { display: flex; flex-direction: column; gap: 5px; margin-top: 7px; }
+.conc-open { display: inline-block; margin-top: 9px; font-size: 12px; color: var(--color-accent-300); background: none; border: 0; cursor: pointer; padding: 0; }
+.conc-open:hover { color: var(--color-accent-100); }
+
+/* the concordance control reads as a feature, not an eighth catalogue */
+.tabs .vsep { margin: 0 4px; align-self: center; }
+.tab-conc {
+  color: var(--color-accent-300); border-color: var(--color-accent-800);
+  background: color-mix(in srgb, var(--color-accent) 6%, transparent);
+}
+.tab-conc:hover { color: var(--color-accent-100); border-color: var(--color-accent-600); background: color-mix(in srgb, var(--color-accent) 14%, transparent); }
+.tab-conc.active { color: var(--color-accent-100); border-color: var(--color-accent-500); box-shadow: 0 0 18px -8px var(--color-accent); }
