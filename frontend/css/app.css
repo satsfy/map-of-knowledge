@@ -138,6 +138,24 @@ button { font-family: var(--font-body); }
 .title-row h1 { font-size: 26px; margin: 0; }
 .kicker { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-accent-300); }
 .lede { margin: 4px 0 0; font-size: 12.5px; color: var(--color-neutral-400); max-width: 860px; }
+/* the right end of the title row: the counters, then where to find the source
+   and where to write. The footer is hidden on the field maps, so these two have
+   to live up here to exist at all. */
+.topbar-right { display: flex; align-items: flex-end; gap: 16px; }
+.vsep.tall { height: 30px; align-self: center; }
+.topbar-links { display: flex; align-items: center; gap: 4px; align-self: center; }
+.tlink {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 6px 10px; border-radius: var(--radius-md);
+  border: 1px solid transparent; color: var(--color-neutral-400);
+  font-size: 12px; line-height: 1; white-space: nowrap;
+}
+.tlink svg { width: 14px; height: 14px; flex: none; opacity: 0.85; }
+.tlink:hover {
+  color: var(--color-accent-100); border-color: var(--color-accent-700);
+  background: color-mix(in srgb, var(--color-accent) 10%, transparent);
+}
+.tlink:hover svg { opacity: 1; }
 .stats { display: flex; gap: 18px; }
 .stat-n { font-size: 20px; font-family: var(--font-heading); }
 .stat-n.accent { color: var(--color-accent-300); }
@@ -321,6 +339,10 @@ section.branch, .division-head, .group { scroll-margin-top: 122px; }
 
 /* responsive */
 main { padding-right: 28px; }
+@media (max-width: 1040px) {
+  .tlink-l { display: none; }
+  .tlink { padding: 6px; }
+}
 @media (max-width: 900px) {
   .title-row h1 { font-size: 21px; }
   .stat-n { font-size: 16px; }
@@ -331,6 +353,7 @@ main { padding-right: 28px; }
 @media (max-width: 700px) {
   .topbar { padding-left: 12px; padding-right: 12px; }
   .topbar-row { gap: 10px; }
+  .topbar-right { gap: 8px; }
   .stats { gap: 12px; }
   .controls { gap: 6px; }
   .controls .input { flex: 1 1 140px; width: auto; }
