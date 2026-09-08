@@ -8,6 +8,8 @@ The code is MIT, see [LICENSE](LICENSE). The datasets under `frontend/data/` and
 
 Field names inside that file which were imported from the catalogues below keep whatever terms those catalogues carry. Each imported field is identifiable by its entry in the file's `urls{}` map.
 
+`frontend/data/philosophy.json` and `frontend/data/fieldmaps.json` are also entirely my own work under the same [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The selection of works, the dating, the field assignments, the lines of influence and every line of the `why` column are written here, not copied from anywhere. Titles, authors and dates are facts and carry no copyright of their own. Nothing in that file is derived from the catalogues below.
+
 ## arXiv, CC0 1.0
 
 `frontend/data/arxiv.json`. The category taxonomy and the category descriptions are arXiv metadata, and arXiv dedicates all metadata to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Free to reuse.
