@@ -1,0 +1,11 @@
+[
+  {
+    "id": "philosophy",
+    "label": "Philosophy",
+    "path": "/philosophy",
+    "file": "philosophy.json",
+    "kind": "timeline",
+    "glyph": "✵",
+    "blurb": "Five thousand years of books in order, with the lines of influence between them and the condition in the world that produced each one."
+  }
+]

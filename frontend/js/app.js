@@ -38,13 +38,16 @@ function indexConc(d) {
 
 // cross-view navigation, filled in by boot(): activate(entry), tab entries by id
 const GOTO = { activate: null, entries: {} };
+let FM_TRIGGER = null;   // the Field maps dropdown button, lit while a field map is open
+let FM_IDS = [];
+const FM_PATHS = new Set();
 
 function loadDataset(entry, DATA) {
   // ---- reset the DOM the previous dataset rendered into ----
   ["grid", "tree", "linkLayer"].forEach((id) => { $(id).innerHTML = ""; });
   $("float").hidden = true;
   $("status").textContent = "";
-  document.body.classList.remove("conc");
+  document.body.classList.remove("conc", "phil", "phil-sel", "phil-noedge");
   $("lFields").textContent = "fields"; $("lGroups").textContent = "groups"; $("lLinks").textContent = "cross-links";
   $("q").placeholder = "Search  fields\u2026";
 
@@ -495,6 +498,7 @@ function loadConcordance(entry, data) {
   ["grid", "tree", "linkLayer"].forEach((id) => { $(id).innerHTML = ""; });
   $("float").hidden = true;
   $("status").textContent = "";
+  document.body.classList.remove("phil", "phil-sel", "phil-noedge");
   document.body.classList.add("conc");
   $("nFields").textContent = data.stats.concepts.toLocaleString();
   $("nGroups").textContent = data.stats.placements.toLocaleString();
@@ -738,6 +742,7 @@ async function boot() {
   const tabEls = {};
   async function activate(entry) {
     Object.keys(tabEls).forEach((id) => tabEls[id].classList.toggle("active", id === entry.id));
+    if (FM_TRIGGER) FM_TRIGGER.classList.toggle("active", FM_IDS.indexOf(entry.id) >= 0);
     // clear the old dataset right away so the click has instant feedback
     ["grid", "tree", "linkLayer"].forEach((id) => { $(id).innerHTML = ""; });
     $("float").hidden = true;
@@ -776,8 +781,15 @@ async function boot() {
       return;
     }
     fill.style.width = "100%";
-    history.replaceState(null, "", location.pathname + location.search + (VIEW ? "" : location.hash));
-    if (entry.conc) loadConcordance(entry, data); else loadDataset(entry, data);
+    // keep the address bar honest: a field map owns a path, leaving one gives it back
+    let where = location.pathname;
+    if (entry.path) where = entry.path;
+    else if (FM_PATHS.has(where) || where === "/concordance") where = entry.conc ? "/concordance" : "/";
+    history.replaceState(null, "", where + location.search + (VIEW ? "" : location.hash));
+    if (VIEW && VIEW.teardown) VIEW.teardown();
+    if (entry.kind === "timeline") VIEW = window.loadPhilosophy(entry, data, { $: $, el: el, GOTO: GOTO });
+    else if (entry.conc) loadConcordance(entry, data);
+    else loadDataset(entry, data);
     loading.hidden = true;
   }
   const concEntry = { id: "concordance", file: "concordance.json", conc: true };
@@ -798,6 +810,53 @@ async function boot() {
     tabs.appendChild(b);
   }
   registry.push(concEntry);
+
+  // ---- field maps: one discipline, drawn its own way. A dropdown rather than
+  // another tab, because these are not catalogues of the same shape. ----
+  const fieldMaps = await fetch("/static/data/fieldmaps.json").then((r) => r.ok ? r.json() : []).catch(() => []);
+  if (fieldMaps.length) {
+    tabs.appendChild(el("span", "vsep"));
+    const menu = el("div", "fm-menu");
+    const trigger = el("button", "tab tab-fm");
+    trigger.type = "button";
+    trigger.setAttribute("aria-haspopup", "true");
+    trigger.setAttribute("aria-expanded", "false");
+    trigger.appendChild(el("span", "fm-glyph", "\u25F7"));
+    trigger.appendChild(el("span", null, "Field maps"));
+    trigger.appendChild(el("span", "fm-caret", "\u25BE"));
+    trigger.title = "Maps of a single field, drawn in the shape that field actually has";
+    const pop = el("div", "fm-pop");
+    pop.hidden = true;
+    pop.appendChild(el("div", "fm-h", "A single field, drawn in its own shape"));
+    fieldMaps.forEach((fm) => {
+      const item = el("button", "fm-item");
+      item.type = "button";
+      const t = el("div", "fm-t");
+      t.appendChild(el("span", "fm-i", fm.glyph || "\u25C6"));
+      t.appendChild(el("span", "fm-n", fm.label));
+      t.appendChild(el("span", "fm-k", fm.kind === "timeline" ? "timeline" : fm.kind));
+      item.appendChild(t);
+      item.appendChild(el("div", "fm-b", fm.blurb));
+      item.addEventListener("click", () => { close(); activate(fm); });
+      pop.appendChild(item);
+      tabEls[fm.id] = item;
+      registry.push(fm);
+    });
+    pop.appendChild(el("div", "fm-f", "More fields as they get drawn."));
+    menu.appendChild(trigger);
+    menu.appendChild(pop);
+    tabs.appendChild(menu);
+
+    const close = () => { pop.hidden = true; trigger.setAttribute("aria-expanded", "false"); menu.classList.remove("open"); };
+    const open = () => { pop.hidden = false; trigger.setAttribute("aria-expanded", "true"); menu.classList.add("open"); };
+    trigger.addEventListener("click", (e) => { e.stopPropagation(); pop.hidden ? open() : close(); });
+    document.addEventListener("click", (e) => { if (!menu.contains(e.target)) close(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
+    FM_TRIGGER = trigger;
+    FM_IDS = fieldMaps.map((fm) => fm.id);
+    fieldMaps.forEach((fm) => { if (fm.path) FM_PATHS.add(fm.path); });
+  }
+
   GOTO.activate = activate;
   registry.forEach((entry) => { GOTO.entries[entry.id] = entry; });
 
@@ -837,10 +896,13 @@ async function boot() {
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (VIEW) VIEW.drawLinks(); }).catch(() => {});
 
   const startHash = decodeURIComponent(location.hash.replace(/^#/, ""));
+  const path = location.pathname.replace(/\/+$/, "") || "/";
+  const wantsField = fieldMaps.find((fm) => fm.path === path)
+    || (startHash.slice(0, 2) === "p/" ? fieldMaps[0] : null);
   const wantsConc = startHash.slice(0, 2) === "c/"
     || location.hostname.split(".")[0] === "map2"
-    || location.pathname === "/concordance";
-  await activate(wantsConc ? concEntry : (houseEntry || registry[0]));
+    || path === "/concordance";
+  await activate(wantsField || (wantsConc ? concEntry : (houseEntry || registry[0])));
 }
 
 boot().catch((e) => {

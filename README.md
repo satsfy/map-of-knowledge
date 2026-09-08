@@ -32,7 +32,8 @@ docker run --rm -p 8000:8000 -e FORCE_HTTPS=0 map-of-knowledge
 - `frontend/` is the whole site. `index.html`, `css/app.css`, `js/app.js` for rendering, the sidebar tree and the SVG cross-link arcs. Served under `/static/`.
 - `frontend/data/knowledge.json` is the entire dataset (~8700 fields). The frontend fetches it at load; no content lives in JS or HTML.
 - `frontend/data/wiki.json` is a generated sidecar mapping each field to its Wikipedia article (title, extract, canonical URL), fetched from the Wikipedia API by `scripts/wikifetch.py`. Fields without a confident article match get a Wikipedia search link in the UI instead, so links never break. Regenerate after adding fields: `venv/bin/python scripts/wikifetch.py`.
-- `backend/main.py` is the whole backend: static file serving plus `/healthz`. No auth, no DB.
+- `frontend/js/philosophy.js` is the field-map renderer, a different shape of view over a different shape of data (see The field maps below). It registers `window.loadPhilosophy` and `app.js` dispatches to it.
+- `backend/main.py` is the whole backend: static file serving plus `/healthz`. No auth, no DB. It reads `fieldmaps.json` at import and adds one route per field map, so a new one needs no Python change.
 
 In the search box, Enter jumps to the first match and each further Enter advances through matches, looping. ArrowUp or Shift+Enter goes backward.
 
@@ -48,6 +49,24 @@ The topbar has one tab per dataset, registered in `frontend/data/datasets.json`.
 - `jel.json` from the AEA's official [classificationTree.xml](https://www.aeaweb.org/econlit/classificationTree.xml) via `scripts/scrape_jel.py` (856 codes, links to the JEL guide anchors)
 
 To add a dataset: produce a JSON file in the same schema, drop it in `frontend/data/`, add a row to `datasets.json`. An optional top-level `urls{}` maps field names to external pages, and `source{label, home}` names the origin.
+
+## The field maps
+
+The catalogue tabs all file knowledge as a tree. Some fields are not shaped like a tree, and get their own map instead. The "Field maps" dropdown in the topbar lists them; `frontend/data/fieldmaps.json` is the registry, one row per map with its `path`, data `file` and `kind`. Adding a map means writing the data, adding the row, and teaching `app.js` about the `kind` if it is a new one.
+
+### Philosophy
+
+`/philosophy` is a chronological tech tree over 450 books, from the Maxims of Ptahhotep to the Age of Surveillance Capitalism. Time runs left to right on a piecewise scale, one lane per field of philosophy, and an edge means the later work read the earlier one. Every work carries a `why`, the condition in the world that produced it at that moment rather than three centuries earlier, which is the column the map exists for.
+
+The header is the whole timeline squeezed into the pane width. Click or drag it to jump to a period, and the lit box shows where you are. The lane names ride the horizontal scroll in a fixed left column, era names ride it inside their own band. Clicking a work lights its ancestry three generations back and its descendants two forward; hovering one lights its immediate neighbours. `Compact` halves the row height by dropping to a single title line. `#p/<work-id>` deep-links a work.
+
+`scripts/build_philosophy.py` holds the whole dataset as source and emits `frontend/data/philosophy.json`. It refuses to write if an influence names a work that does not exist, or one that comes later in time, or if a work has no `why`. Regenerate after editing:
+
+```bash
+python3 scripts/build_philosophy.py
+```
+
+The lanes, the eras and the px-per-year of each stretch of time all live at the top of that script. Widening a stretch spreads its works out horizontally and usually removes a row of vertical stacking.
 
 ## Data schema
 
