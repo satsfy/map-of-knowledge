@@ -26,6 +26,7 @@ OUT = ROOT / "frontend" / "data" / "spirituality.json"
 # ---- the lanes: what kind of work it is, not which religion it belongs to ----
 FIELDS = [
     ("rev", "Scripture & Revelation",    "the texts received as given rather than composed"),
+    ("can", "Canon & Transmission",      "how a scripture got fixed, translated and carried"),
     ("doc", "Theology & Doctrine",       "working out what the revelation commits you to"),
     ("mys", "Mysticism & Contemplation", "the interior ascent, and the reports brought back"),
     ("lit", "Liturgy & Ritual",          "what is actually done, and the theory of doing it"),
@@ -616,6 +617,203 @@ w("cohn-pursuit", "The Pursuit of the Millennium", "Norman Cohn", 1957, "1957", 
   "Cohn traced medieval revolutionary millenarianism and argued that its template, a chosen remnant purging the world to bring in the age, was inherited intact by secular movements that believed they had no theology at all.")
 w("berger-desecularization", "The Desecularization of the World", "Peter Berger", 1999, "1999", "stu", "ame", "berger-sacred-canopy",
   "The man who had written the standard account of secularisation announced that he and almost everyone else in the field had been wrong, that the world is furiously religious, and that the exception needing explanation is Europe.")
+
+
+# ================================================================= third pass ====
+# The Bible as a made object, the councils, and the traditions the first two
+# passes covered too thinly.
+
+# --- canon, translation, transmission ---
+w("septuagint", "The Septuagint", "the seventy translators", -250, "c. 250 BC", "can rev", "jew", "torah",
+  "Alexandrian Jews who no longer read Hebrew had their scriptures put into Greek, which created the first translated sacred book, fixed a canon wider than the later Hebrew one, and gave the apostles the version they quote.")
+w("dead-sea-scrolls", "The Dead Sea Scrolls", "the Qumran community", -150, "c. 150 BC", "can rev", "jew", "torah isaiah",
+  "A sectarian library hidden in caves and found in 1947, which pushed the oldest Hebrew manuscripts back a thousand years and showed that the text was more fluid, and the Judaism of the period more various, than either synagogue or church had assumed.")
+w("muratorian-fragment", "The Muratorian Fragment", "anonymous", 180, "c. AD 180", "can", "chr", "gospels pauline-letters",
+  "The oldest surviving list of which Christian writings a church actually read aloud, and it is an argument rather than a decree, which is what canon formation looked like for the two centuries before anyone had the authority to settle it.")
+w("athanasius-39th", "The Thirty-Ninth Festal Letter", "Athanasius of Alexandria", 367, "AD 367", "can hal", "chr", "muratorian-fragment",
+  "A bishop's Easter letter lists exactly the twenty-seven books of the New Testament and no others, which is the first time the canon appears in its final form, and it is a pastoral instruction rather than a council's ruling.")
+w("vulgate", "The Vulgate", "Jerome", 405, "c. AD 405", "can", "chr", "septuagint athanasius-39th",
+  "Commissioned by a pope who wanted one Latin text instead of the many in circulation, and Jerome insisted on translating the Old Testament from Hebrew rather than Greek, which set the Latin west arguing with the Greek east about which books count.")
+w("masoretic-text", "The Masoretic Text", "the Masoretes of Tiberias", 920, "c. AD 920", "can", "jew", "septuagint",
+  "Generations of scribes added vowels, accents and marginal counts to a consonantal text so that nothing could drift, counting the letters of each book and marking the middle one, which is the most successful data-integrity system ever built by hand.")
+w("wycliffe-bible", "The Wycliffe Bible", "John Wycliffe and associates", 1382, "c. 1382", "can apo", "ang", "vulgate",
+  "The first complete English Bible, made from the Latin by a movement that held scripture should judge the Church rather than the reverse, and its makers were condemned and its author's bones later dug up and burned.")
+w("gutenberg-bible", "The Gutenberg Bible", "Johannes Gutenberg", 1455, "1455", "can", "eur", "vulgate",
+  "The first substantial book printed with movable type in Europe was the Vulgate, which meant that from the outset the technology that would break the Church's control of the text was demonstrated on the Church's own book.")
+w("erasmus-novum", "Novum Instrumentum omne", "Desiderius Erasmus", 1516, "1516", "can stu", "eur", "vulgate",
+  "Erasmus printed the Greek New Testament with his own Latin beside it, and the differences from the Vulgate were the ammunition the reformers used the following year, which is why a humanist edition is a cause of the Reformation.")
+w("tyndale-nt", "The New Testament in English", "William Tyndale", 1526, "1526", "can", "ang", "erasmus-novum",
+  "Translated from Greek rather than Latin and smuggled into England in bales of cloth, and its author was strangled and burned for it, after which about eighty per cent of his wording was taken into the version the crown authorised.")
+w("luther-bibel", "Die Bibel", "Martin Luther", 1534, "1534", "can", "pro", "erasmus-novum luther-95",
+  "Luther translated into a German a miner's son could read aloud, demoted the books he found unhelpful to an appendix, and in the process fixed the literary form of the German language for four centuries.")
+w("kjv", "The King James Version", "the translators of King James", 1611, "1611", "can lit", "ang", "tyndale-nt",
+  "A committee of forty-seven working to rules that forbade marginal notes, commissioned by a king who wanted a Bible without the Geneva edition's anti-monarchical glosses, and the result shaped English prose more than any other book.")
+w("douay-rheims", "The Douay-Rheims Bible", "the English College at Douai", 1610, "1610", "can apo", "chr", "vulgate",
+  "The Catholic answer in English, translated from the Vulgate on the argument that the Latin was more reliable than the available Greek, and deliberately literal to the point of obscurity so that no doctrine could slip in through the phrasing.")
+w("pali-canon-written", "The Pali Canon", "the Fourth Council, Sri Lanka", -29, "29 BC", "can rev", "bud", "pali-suttas",
+  "Four centuries of oral transmission were written down on palm leaves during a famine that threatened to kill the monks who carried it, which is the clearest case of a canon being fixed because the living memory looked like failing.")
+w("chinese-tripitaka", "The Chinese Buddhist Canon", "translators at Chang'an and after", 1000, "c. AD 1000", "can", "chi", "lotus-sutra heart-sutra",
+  "Centuries of translation from Sanskrit into Chinese, then carved onto printing blocks, which made East Asian Buddhism a religion of a printed canon several centuries before Europe printed anything.")
+w("diamond-sutra-print", "The Diamond Sutra", "printed by Wang Jie", 868, "AD 868", "can rev", "chi", "heart-sutra",
+  "The oldest dated printed book in existence is a Buddhist scripture with a colophon saying it was made for free distribution, which means mass printing was invented in the service of merit rather than commerce.")
+w("uthmanic-codex", "The Uthmanic Codex", "the committee of Uthman", 650, "c. AD 650", "can", "isl", "quran",
+  "Within twenty years of the Prophet's death the caliph had one recension prepared and the competing copies burned, which is the most decisive canon-fixing act on this map and the reason the Quran has almost no textual variants to argue about.")
+w("catechism-catholic-church", "Catechismus Catholicae Ecclesiae", "the Holy See", 1992, "1992", "can doc", "chr", "trent-canons vatican-ii-lumen",
+  "The first universal Catholic catechism since Trent, commissioned to settle what the Council had actually taught after twenty-five years of both sides claiming it, and structured on creed, sacraments, commandments and prayer.")
+
+# --- councils, creeds and rulings ---
+w("chalcedon-definition", "The Definition of Chalcedon", "the Council of Chalcedon", 451, "AD 451", "doc", "chr", "nicene-creed",
+  "The formula that Christ is one person in two natures without confusion or division was meant to end the argument and instead split off the Armenian, Coptic, Syriac and Ethiopian churches permanently, which they remain.")
+w("nicaea-ii", "The Decree of the Second Council of Nicaea", "the Second Council of Nicaea", 787, "AD 787", "lit doc", "orth", "chalcedon-definition",
+  "After a century of imperial iconoclasm the council ruled that images may be venerated because the honour passes to the prototype, which is the decision that makes Orthodox and Catholic worship look the way it does.")
+w("dictatus-papae", "Dictatus Papae", "Gregory VII", 1075, "1075", "hal doc", "chr", "",
+  "Twenty-seven terse propositions asserting that the pope may depose emperors and that the Roman church has never erred, jotted into a register, and the investiture conflict that followed remade the relation of church and state in the west.")
+w("unam-sanctam", "Unam Sanctam", "Boniface VIII", 1302, "1302", "hal doc", "chr", "dictatus-papae",
+  "The high-water mark of papal claims, declaring submission to the Roman pontiff necessary for salvation, issued while its author was losing a fight with the French king who would shortly have him seized.")
+w("augsburg-confession", "The Augsburg Confession", "Philipp Melanchthon", 1530, "1530", "doc apo", "pro", "luther-95",
+  "Presented to the emperor as a statement of what the Lutherans actually believed and how little it differed from the old faith, and its conciliatory tone failed to prevent the split it was written to avert.")
+w("schleitheim", "The Schleitheim Confession", "Michael Sattler and the Swiss Brethren", 1527, "1527", "doc hal", "pro", "luther-95",
+  "The radicals who thought Luther and Zwingli had stopped halfway set out adult baptism, refusal of the sword and separation from the world, and its principal author was executed within months by Catholics and hunted by Protestants.")
+w("39-articles", "The Thirty-Nine Articles", "the Church of England", 1571, "1571", "doc hal", "ang", "augsburg-confession calvin-institutio",
+  "A settlement written to be signable by as many English Christians as possible, ambiguous exactly where the country was divided, which is why Anglicanism has spent four centuries arguing about what its own formularies mean.")
+w("dort-canons", "The Canons of Dort", "the Synod of Dort", 1619, "1619", "doc apo", "pro", "calvin-institutio",
+  "An international synod answered the Arminian objections point by point and produced the five heads of doctrine later remembered by an English acronym, which fixed what Calvinism means for everyone who came after.")
+w("syllabus-errorum", "The Syllabus of Errors", "Pius IX", 1864, "1864", "apo doc", "chr", "unam-sanctam",
+  "Eighty condemned propositions ending with the refusal to reconcile with progress, liberalism and modern civilisation, published as the papal states were being annexed, and it defined the Church's posture toward modernity for a century.")
+w("pastor-aeternus", "Pastor Aeternus", "the First Vatican Council", 1870, "1870", "doc hal", "chr", "syllabus-errorum",
+  "Papal infallibility defined while Italian troops were closing on Rome, and the council was suspended when they arrived, which means the most expansive claim about papal authority was made at the moment of its greatest temporal weakness.")
+w("dignitatis-humanae", "Dignitatis Humanae", "the Second Vatican Council", 1965, "1965", "doc hal", "chr", "vatican-ii-lumen syllabus-errorum",
+  "The declaration on religious liberty is the single hardest text to reconcile with the nineteenth-century condemnations, which is why the argument about whether the Council developed or reversed doctrine concentrates here.")
+w("nostra-aetate", "Nostra Aetate", "the Second Vatican Council", 1965, "1965", "doc apo", "chr", "vatican-ii-lumen",
+  "Five paragraphs that ended the charge of collective Jewish guilt and affirmed what is true in other religions, drafted under pressure from a pope who had seen the camps, and it changed Catholic relations with Judaism and Islam more than any document since.")
+w("sacrosanctum-concilium", "Sacrosanctum Concilium", "the Second Vatican Council", 1963, "1963", "lit hal", "chr", "guardini-liturgie roman-missal",
+  "The first document the Council passed authorised liturgical reform in careful language that preserved Latin and Gregorian chant, and the reform that followed went considerably further, which is the origin of the liturgy wars still running.")
+w("humanae-vitae", "Humanae Vitae", "Paul VI", 1968, "1968", "hal doc", "chr", "vatican-ii-lumen",
+  "A pope overruled his own commission's majority and reaffirmed the prohibition on contraception, and the scale of the dissent that followed is the moment Catholic laity in the west stopped treating papal teaching as decisive.")
+
+# --- scripture and tradition, filling out ---
+w("psalms", "The Psalms", "attrib. David and the temple singers", -500, "c. 500 BC", "rev lit", "jew", "torah",
+  "The hymn book of the temple became the daily prayer of the synagogue, then of the monastery, then of every reformed household, which makes it the most continuously recited text in the western world by a wide margin.")
+w("job", "Job", "anonymous", -500, "c. 500 BC", "rev doc", "jew", "torah",
+  "A book in which the pious sufferer is proved right, his orthodox comforters wrong, and God answers not with a reason but with a tour of the wild animals, which is the sharpest thing scripture says about explanation itself.")
+w("song-of-songs", "The Song of Songs", "anonymous", -400, "c. 400 BC", "rev mys", "jew", "",
+  "Erotic poetry with no mention of God, admitted to the canon on the argument that it is an allegory of divine love, and it consequently became the single most commented-on book by Jewish and Christian mystics alike.")
+w("ecclesiastes", "Ecclesiastes", "Qoheleth", -300, "c. 300 BC", "rev unb", "jew", "job",
+  "A canonical book that concludes everything is vapour, the wise die like the fool, and there is nothing better than to eat your bread, which is why every later religious tradition has had to explain what it is doing in scripture.")
+w("acts-apostles", "The Acts of the Apostles", "Luke", 85, "c. AD 85", "rev hal", "chr", "gospels pauline-letters",
+  "The only narrative account of how the movement got from Jerusalem to Rome, written to show the expansion as divinely directed, and it is the text every later church reaches for when arguing about how a church should be organised.")
+w("apostolic-fathers", "The Letters of Ignatius", "Ignatius of Antioch", 110, "c. AD 110", "hal doc", "chr", "acts-apostles",
+  "Written on the way to be killed in Rome, and they are the earliest evidence for a single bishop over each city, insisted on so hard that the insistence suggests the arrangement was new and contested.")
+w("ramayana", "The Ramayana", "attrib. Valmiki", -300, "c. 300 BC", "rev lit", "ind", "rigveda",
+  "The story of an exiled prince and a stolen wife became the model for kingship, marriage and duty across South and Southeast Asia, and its retellings in a dozen languages are the actual religion of far more people than the Vedas.")
+w("mahabharata", "The Mahabharata", "attrib. Vyasa", -300, "c. 300 BC", "rev hal", "ind", "ramayana",
+  "The longest poem ever composed, a dynastic war in which every party is compromised, and it contains the Gita, which means the central devotional text of Hinduism sits inside a story about the impossibility of clean choices.")
+w("vijnana-bhairava", "Vijnana Bhairava Tantra", "anonymous", 800, "c. AD 800", "mys lit", "ind", "yogasutras",
+  "A hundred and twelve short techniques for entering awareness, given as a dialogue between Shiva and the goddess, with no metaphysics attached, which is why it transplanted into modern secular meditation more easily than any other tantric text.")
+w("tsongkhapa-lamrim", "Lamrim Chenmo", "Tsongkhapa", 1402, "1402", "doc mys hal", "bud", "shantideva-bodhicaryavatara nagarjuna-mmk",
+  "The graded path to enlightenment set out as a complete curriculum from beginner to buddhahood, which founded the Gelug school and is why Tibetan Buddhism is organised around a scholastic syllabus rather than a lineage of shocks.")
+w("milarepa-songs", "The Hundred Thousand Songs of Milarepa", "attrib. Milarepa", 1100, "c. 1100", "mys", "bud", "",
+  "A murderer who became Tibet's most beloved yogi taught in improvised songs from caves, and the tradition kept them because they show the doctrine being lived by someone with a great deal to atone for.")
+w("suzuki-essays-zen", "Essays in Zen Buddhism", "D. T. Suzuki", 1927, "1927", "mys stu", "jap", "platform-sutra mumonkan",
+  "A Japanese scholar with excellent English presented Zen to the west as an experience beyond doctrine and beyond Buddhism itself, a framing later scholars have shown was shaped by his own nationalist and modernist moment.")
+w("suzuki-zen-mind", "Zen Mind, Beginner's Mind", "Shunryu Suzuki", 1970, "1970", "mys lit", "ame", "dogen-shobogenzo",
+  "Talks by a Japanese priest to Californian students, transcribed, and they succeeded where the scholarship did not because they describe posture, breath and attitude rather than explaining a philosophy.")
+w("trungpa-spiritual-materialism", "Cutting Through Spiritual Materialism", "Chogyam Trungpa", 1973, "1973", "mys nrm", "bud", "tsongkhapa-lamrim",
+  "A Tibetan lama told western students that the ego cheerfully collects spiritual attainments as it collects anything else, which is the most useful warning in the whole modern literature and was issued by a teacher whose own conduct supplied further evidence.")
+w("nisargadatta-i-am-that", "I Am That", "Nisargadatta Maharaj", 1973, "1973", "mys", "ind", "shankara-brahmasutra",
+  "A Bombay cigarette seller answered visitors' questions for years, and the transcripts became the most uncompromising statement of non-dual teaching available in English, with no practice recommended and no comfort offered.")
+w("yogananda-autobiography", "Autobiography of a Yogi", "Paramahansa Yogananda", 1946, "1946", "nrm mys", "ind", "vivekananda-raja-yoga",
+  "An Indian teacher's account of his own training, full of miracles reported flatly, which sold in the millions and is the book that put Kriya Yoga and the figure of the guru into American middle-class awareness.")
+w("krishnamurti-dissolution", "The Dissolution of the Order of the Star", "Jiddu Krishnamurti", 1929, "1929", "nrm mys", "ind", "blavatsky-secret-doctrine",
+  "The young man the Theosophists had raised to be the world teacher stood up before three thousand followers and dissolved the organisation, saying truth is a pathless land, which is the most complete public refusal of a role on this map.")
+w("kitab-al-kafi", "Al-Kafi", "Muhammad al-Kulayni", 941, "c. AD 941", "rev hal", "isl", "quran",
+  "The earliest of the four books of Shia hadith, collecting reports from the imams rather than only the Prophet, which is the point at which Shia and Sunni Islam acquire separately transmitted bodies of authority.")
+w("ibn-sina-shifa", "Kitab al-Shifa", "Ibn Sina", 1020, "c. 1020", "doc", "isl", "plotinus-enneads",
+  "The most complete philosophical system produced in the Islamic world, arguing to a necessary being whose existence is identical with its essence, and it is the target Ghazali attacks and the source Aquinas quietly uses.")
+w("ibn-abd-al-wahhab-tawhid", "Kitab al-Tawhid", "Muhammad ibn Abd al-Wahhab", 1740, "c. 1740", "doc apo", "isl", "ibn-taymiyya-siyasa",
+  "A short treatise arguing that most self-described Muslims had lapsed into associating others with God through saint veneration and tomb visits, and its alliance with a local emir produced the state that still carries that family's name.")
+w("khomeini-velayat", "Velayat-e Faqih", "Ruhollah Khomeini", 1970, "1970", "hal doc", "ira", "kitab-al-kafi qutb-milestones",
+  "Lectures given in exile arguing that in the absence of the hidden imam the qualified jurist should rule directly, which broke with Shia quietism and is the constitutional theory of the Islamic Republic.")
+w("corbin-imagination", "L'Imagination creatrice dans le soufisme d'Ibn Arabi", "Henry Corbin", 1958, "1958", "stu ini", "eur", "ibn-arabi-fusus",
+  "Corbin introduced the imaginal world, a real order between sense and intellect where visions actually occur, and it is the concept that made Islamic esotericism intelligible to European readers without reducing it to psychology.")
+w("mendelssohn-jerusalem", "Jerusalem", "Moses Mendelssohn", 1783, "1783", "hal unb", "jew", "spinoza-tractatus",
+  "A Jewish philosopher argued for a state with no coercive power over belief and for a Judaism that is revealed law rather than revealed doctrine, which is the founding document of Jewish emancipation and of the argument about its price.")
+w("hirsch-nineteen-letters", "Neunzehn Briefe uber Judenthum", "Samson Raphael Hirsch", 1836, "1836", "doc hal", "jew", "mendelssohn-jerusalem",
+  "Written as young German Jews were leaving observance in numbers, this argued that the law could be kept fully while living entirely inside modern culture, which is the programme of modern Orthodoxy.")
+w("kook-orot", "Orot", "Abraham Isaac Kook", 1920, "1920", "mys doc", "jew", "luria-etz-chaim",
+  "The first chief rabbi of Palestine read secular Zionist pioneers as unknowingly performing a holy work, which is a Lurianic reading of a political movement and the theological basis of religious Zionism.")
+w("rubenstein-after-auschwitz", "After Auschwitz", "Richard Rubenstein", 1966, "1966", "doc unb", "jew", "kook-orot",
+  "The first sustained Jewish argument that the covenant theology could not survive the camps, that a God who acts in history had failed the test, and the ferocity of the response defined post-Holocaust theology for both sides.")
+w("heschel-sabbath", "The Sabbath", "Abraham Joshua Heschel", 1951, "1951", "lit mys", "jew", "talmud-bavli",
+  "Heschel argued that Judaism builds cathedrals in time rather than space, and made a weekly legal obligation legible to readers with no obligations, which is why the book is quoted far outside its own tradition.")
+w("zwingli-67-articles", "The Sixty-Seven Articles", "Huldrych Zwingli", 1523, "1523", "doc apo", "pro", "erasmus-novum",
+  "Zurich's reform proceeded by public disputation before the city council rather than by princely protection, and the articles argued there took the break further than Luther on images and the eucharist, which split the reformation immediately.")
+w("fox-journal", "The Journal of George Fox", "George Fox", 1694, "1694", "mys nrm", "ang", "bunyan-pilgrims-progress",
+  "The founder of the Quakers recorded a religion with no clergy, no sacraments and no liturgy, resting on an inner light available to anyone in silence, and the movement's refusal of oaths and hat honour got thousands jailed.")
+w("finney-revivals", "Lectures on Revivals of Religion", "Charles Finney", 1835, "1835", "nrm lit", "ame", "wesley-journal",
+  "Finney argued that a revival is not a miracle but the right use of means, and set out the techniques, protracted meetings, the anxious bench, direct address, which turned conversion into a repeatable procedure.")
+w("schweitzer-quest", "Von Reimarus zu Wrede", "Albert Schweitzer", 1906, "1906", "stu doc", "eur", "strauss-leben-jesu renan-vie-jesus",
+  "Schweitzer reviewed a century of attempts to recover the historical Jesus and concluded that each author had found his own face at the bottom of the well, then argued the real figure was an apocalyptic prophet who expected the end and was wrong.")
+w("fundamentals", "The Fundamentals", "various, funded by Lyman Stewart", 1910, "1910", "apo doc", "ame", "scofield-bible",
+  "Ninety essays defending inerrancy, the virgin birth and the resurrection, mailed free to every pastor and student in the English-speaking world by an oil millionaire, and the movement took its name from the pamphlets.")
+w("machen-christianity-liberalism", "Christianity and Liberalism", "J. Gresham Machen", 1923, "1923", "apo doc", "ame", "fundamentals harnack-wesen",
+  "Machen's argument was not that liberal theology is wrong but that it is a different religion using the same vocabulary, which is the sharpest framing of the modernist split and was made by its most academically respectable opponent.")
+w("niebuhr-moral-man", "Moral Man and Immoral Society", "Reinhold Niebuhr", 1932, "1932", "doc apo", "ame", "augustine-civitate",
+  "Niebuhr argued that groups are permanently more selfish than the individuals composing them, so that appeals to conscience fail at scale and coercion is unavoidable, which made him the theologian American policymakers actually read.")
+w("bultmann-demythologizing", "Neues Testament und Mythologie", "Rudolf Bultmann", 1941, "1941", "doc stu", "pro", "schweitzer-quest",
+  "Bultmann proposed stripping the first-century cosmology from the message on the grounds that nobody using electric light believes in a three-storey universe, and the argument about what survives the stripping has not ended.")
+w("tillich-systematic", "Systematic Theology", "Paul Tillich", 1951, "1951", "doc", "ame", "schleiermacher-reden",
+  "Tillich reworked God as the ground of being rather than a being among others, on the method of correlating existential questions with theological answers, which made him legible to a mid-century readership that had stopped believing in a person.")
+w("moltmann-theology-hope", "Theologie der Hoffnung", "Jurgen Moltmann", 1964, "1964", "doc esc", "pro", "barth-romerbrief",
+  "A former prisoner of war put the future rather than the past at the centre, arguing that Christian hope is a promise that makes the present provisional, which supplied the theological engine for the liberation movements of the next decade.")
+w("weil-attente-dieu", "Attente de Dieu", "Simone Weil", 1950, "1950", "mys", "eur", "john-cross-night",
+  "Letters and essays by a woman who worked in factories, fought in Spain, refused baptism on principle and starved herself in wartime England, and her account of attention as the substance of prayer is unlike anything else written in the century.")
+w("underhill-mysticism", "Mysticism", "Evelyn Underhill", 1911, "1911", "stu mys", "ang", "james-varieties",
+  "The book that made the mystics a coherent subject in English, with a five-stage map of the mystic way drawn from the sources themselves, and it is still the doorway most English readers come through.")
+w("climacus-ladder", "The Ladder of Divine Ascent", "John Climacus", 600, "c. AD 600", "mys hal", "orth", "benedict-rule",
+  "Thirty steps of monastic ascent written by a Sinai abbot and read aloud in Orthodox monasteries every Lent since, which makes it the most continuously used practical manual in Christian history.")
+w("symeon-hymns", "The Hymns of Divine Love", "Symeon the New Theologian", 1020, "c. 1020", "mys", "orth", "climacus-ladder",
+  "Symeon insisted that conscious experience of the divine light is available now and necessary, against a hierarchy that preferred it safely in the past, and he was exiled for saying so before being canonised for it.")
+w("isaac-syrian-homilies", "The Ascetical Homilies", "Isaac of Nineveh", 690, "c. AD 690", "mys", "orth", "climacus-ladder",
+  "A Syriac bishop who resigned after five months to live alone wrote on the merciful heart that burns for all creation including the demons, and he is read across Orthodox, Catholic and even Sufi traditions.")
+w("catherine-dialogue", "Il Dialogo della Divina Provvidenza", "Catherine of Siena", 1378, "1378", "mys hal", "chr", "eckhart-sermons",
+  "Dictated in ecstasy by an illiterate laywoman who also browbeat a pope into returning from Avignon, and the combination of visionary text and successful political intervention is why she is a doctor of the Church.")
+w("brother-lawrence-practice", "The Practice of the Presence of God", "Nicolas Herman, Brother Lawrence", 1691, "1691", "mys", "chr", "teresa-castle",
+  "Conversations with a monastery cook who claimed to be as close to God among his pots as at the altar, which is the most compressed statement anywhere that contemplation does not require withdrawal from work.")
+w("caussade-abandonment", "L'Abandon a la Providence divine", "Jean-Pierre de Caussade", 1741, "c. 1741", "mys", "chr", "ignatius-exercises",
+  "The doctrine of the sacrament of the present moment, that whatever the next hour brings is the material of sanctity, written by a Jesuit director for nuns and published a century after his death.")
+w("therese-histoire", "Histoire d'une ame", "Therese of Lisieux", 1898, "1898", "mys", "chr", "john-cross-night",
+  "A Carmelite who died at twenty-four described a little way of confidence and small acts for people with no capacity for heroic asceticism, and it made her the most popular saint of the modern era within twenty years.")
+
+# --- scholarship, cognition, and the wider world ---
+w("mbiti-african-religions", "African Religions and Philosophy", "John Mbiti", 1969, "1969", "stu doc", "afr", "van-der-leeuw-phanomenologie",
+  "A Kenyan theologian argued that African traditional religion is a coherent system rather than a stage on the way to something else, and his claim that Africans are notoriously religious set the terms for the field he was founding.")
+w("popol-vuh", "Popol Vuh", "K'iche' Maya scribes", 1554, "c. 1554", "rev lit", "lat", "",
+  "The Maya creation account written down in the Latin alphabet by converts a generation after the conquest, in order to save it, which makes the survival of Mesoamerican cosmology dependent on the script of the people who suppressed it.")
+w("black-elk-speaks", "Black Elk Speaks", "Black Elk and John Neihardt", 1932, "1932", "rev stu", "ame", "",
+  "An Oglala holy man's visions and the destruction of his people's world, recorded through his son's translation and a poet's shaping, and the layers of mediation are exactly why it has been fought over since.")
+w("metraux-vodou", "Le Vaudou haitien", "Alfred Metraux", 1958, "1958", "stu lit", "lat", "ifa-corpus",
+  "The first serious ethnography of Haitian Vodou, written by a Swiss anthropologist who attended the ceremonies, and it replaced a century of horror writing with an account of a functioning religious system.")
+w("rappaport-ritual-religion", "Ritual and Religion in the Making of Humanity", "Roy Rappaport", 1999, "1999", "stu lit", "ame", "durkheim-formes",
+  "Rappaport argued that ritual is the social act basic to humanity because performing a liturgy is itself the acceptance of an order, which lets a group establish conventions no lie can undermine, since the doing is the accepting.")
+w("boyer-religion-explained", "Religion Explained", "Pascal Boyer", 2001, "2001", "stu unb", "eur", "durkheim-formes",
+  "Boyer argued that religious concepts spread because they are minimally counterintuitive, violating just enough expectation to be memorable, which explains the recurring shapes of gods without appealing to need or function.")
+w("atran-in-gods-we-trust", "In Gods We Trust", "Scott Atran", 2002, "2002", "stu unb", "ame", "boyer-religion-explained",
+  "Atran treated religion as a by-product of ordinary cognitive systems, agency detection and coalition psychology, and argued that costly ritual works as a hard-to-fake signal of commitment.")
+w("wilson-darwins-cathedral", "Darwin's Cathedral", "David Sloan Wilson", 2002, "2002", "stu", "ame", "durkheim-formes",
+  "Against the by-product accounts, Wilson argued that religion is a group-level adaptation that makes cooperation possible, and used Calvin's Geneva as his worked case, which put group selection back into a live argument.")
+w("norenzayan-big-gods", "Big Gods", "Ara Norenzayan", 2013, "2013", "stu", "ame", "atran-in-gods-we-trust wilson-darwins-cathedral",
+  "Norenzayan's thesis is that watched people are nice people, that belief in moralising high gods let strangers cooperate at scale, and that the societies which built secular institutions to do the same job are the ones now losing the belief.")
+w("bellah-religion-human-evolution", "Religion in Human Evolution", "Robert Bellah", 2011, "2011", "stu", "ame", "durkheim-formes eliade-eternel-retour",
+  "Bellah's last book traced religion from the palaeolithic to the axial age, arguing that ritual and play precede belief and that nothing is ever lost, only reorganised, which is the most ambitious synthesis anyone has attempted in the field.")
+w("masuzawa-world-religions", "The Invention of World Religions", "Tomoko Masuzawa", 2005, "2005", "stu unb", "ame", "asad-genealogies muller-science-religion",
+  "Masuzawa showed that the tidy list of world religions was assembled in nineteenth-century European scholarship for European purposes, which means the shelf itself is an artefact rather than a discovery.")
+w("josephson-storm-myth-disenchantment", "The Myth of Disenchantment", "Jason Josephson-Storm", 2017, "2017", "stu unb", "ame", "masuzawa-world-religions weber-protestant-ethic",
+  "Storm showed that the founders of the disenchantment thesis were themselves involved in occultism and spiritualism, and that magic never went away, which undercuts the story modernity tells about its own origins.")
+w("katz-mysticism-context", "Language, Epistemology and Mysticism", "Steven Katz", 1978, "1978", "stu mys", "ame", "underhill-mysticism otto-heilige",
+  "Katz argued that there is no unmediated mystical experience, that a Kabbalist has Kabbalistic experiences and a Buddhist Buddhist ones, which demolished the perennialist assumption that the mystics all report the same thing.")
+w("zaehner-mysticism", "Mysticism Sacred and Profane", "R. C. Zaehner", 1957, "1957", "stu mys", "ang", "huxley-doors",
+  "Written directly against Huxley, arguing that drug experience, nature mysticism and theistic union are three different things and that collapsing them is a category error, which is the founding statement of the case Katz later formalised.")
 
 
 # ---- px per year, by stretch of time ----
