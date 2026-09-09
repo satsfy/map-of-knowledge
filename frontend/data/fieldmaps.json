@@ -16,5 +16,14 @@
     "kind": "timeline",
     "glyph": "⛬",
     "blurb": "How a people is made. The books on rule, ritual, schooling, money and secrecy that treat a population as something to be formed, and what each one was answering."
+  },
+  {
+    "id": "spirituality",
+    "label": "Spirituality",
+    "path": "/spirituality",
+    "file": "spirituality.json",
+    "kind": "timeline",
+    "glyph": "☽",
+    "blurb": "What men have held sacred. Scriptures, creeds, rules of life, mystical treatises, grimoires and polemics from every major tradition, with the scholarship that studies them from outside."
   }
 ]

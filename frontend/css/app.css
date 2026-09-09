@@ -510,6 +510,12 @@ body.conc #toggleLinks, body.conc #toggleDensity { display: none; }
 .f-sec { --fc: #b5abfc; } .f-eso { --fc: #d0a3e8; } .f-cri { --fc: #d87fa8; }
 .f-mac { --fc: #8fd4a8; }
 
+/* lanes of the spirituality map */
+.f-rev { --fc: #d8ca74; } .f-doc { --fc: #e0a06e; } .f-mys { --fc: #b5abfc; }
+.f-lit { --fc: #d8b25e; } .f-hal { --fc: #e08b8b; } .f-ini { --fc: #d0a3e8; }
+.f-mag { --fc: #c98fd4; } .f-apo { --fc: #6fbf95; } .f-esc { --fc: #7fc7bd; }
+.f-nrm { --fc: #6cc2d4; } .f-stu { --fc: #82aede; } .f-unb { --fc: #9397ab; }
+
 /* the dropdown in the topbar */
 .fm-menu { position: relative; display: inline-flex; }
 .tab-fm {

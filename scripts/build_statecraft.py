@@ -33,7 +33,6 @@ FIELDS = [
     ("adm", "Administration & Legibility", "counting, registering, and the science of ordering"),
     ("mon", "Money & Fiscal Power",     "the exchequer as the skeleton of the state"),
     ("sec", "Secrecy & Intelligence",   "concealment as a social form and a budget line"),
-    ("eso", "Esoteric & Initiatic",     "the traditions the room thought in, read at depth"),
     ("cri", "Critique & Counter-Reading", "the texts written to expose the machinery"),
     ("mac", "Machines & the Digital Order", "feedback, information, and government by signal"),
 ]
@@ -54,6 +53,7 @@ TRADITIONS = {
     "ame": "United States",
     "lat": "Latin America",
     "rus": "Russia",
+    "afr": "Africa & diaspora",
 }
 
 # ---- eras: the bands behind the tree and the stops on the timeline bar ----
@@ -123,14 +123,12 @@ w("cicero-republica", "De re publica", "Cicero", -51, "51 BC", "law rul sac", "r
   "A republic visibly dying of its own generals produced a consul's attempt to argue that the Roman constitution was the best regime because it had been grown rather than designed, and that its decay was moral before it was institutional.")
 w("plutarch-lycurgus", "Life of Lycurgus", "Plutarch", 100, "c. AD 100", "pai nat", "gre", "republic politics",
   "A Greek writing for Roman patrons preserved the most extreme formation system antiquity produced, a lawgiver who redistributed the land, banned coined money and took children from their parents at seven, and framed it as one man consciously designing a national character.")
-w("corpus-hermeticum", "The Corpus Hermeticum", "anonymous, Alexandria", 150, "c. AD 150", "eso", "egy", "",
+w("corpus-hermeticum", "The Corpus Hermeticum", "anonymous, Alexandria", 150, "c. AD 150", "sac", "egy", "",
   "Greek-speaking Egypt under Roman rule produced texts claiming to be ancient priestly wisdom, teaching that man contains the cosmos and can ascend to the divine, and one of them states plainly that men make gods, filling statues with spirit by rite, which is the ancestor of every later claim that collective practice can produce an operative presence.")
-w("apocryphon-john", "The Apocryphon of John", "anonymous", 180, "c. AD 180", "eso cri", "egy", "",
+w("apocryphon-john", "The Apocryphon of John", "anonymous", 180, "c. AD 180", "cri sac", "egy", "",
   "Under an empire that could not be reformed, some Christians concluded the world itself was the botched work of a lesser god and its rulers were jailers, dividing mankind by nature into those who carry the spark and those who cannot wake, which is the founding text of every elite that understands itself as awake among sleepers.")
 
 # ------------------------------------------------ christendom and the caliphate ----
-w("sefer-yetzirah", "Sefer Yetzirah", "anonymous", 300, "c. AD 300", "eso", "jew", "",
-  "A few pages written somewhere in the late-antique Jewish world claim that creation runs on thirty-two paths, ten numbers and twenty-two letters, engraved and permuted, which makes the world a text and hands every later tradition the premise that reality has a source code.")
 w("augustine-civitate", "De civitate Dei", "Augustine of Hippo", 426, "AD 426", "sac cri", "chr", "cicero-republica",
   "Rome had been sacked and the pagans blamed the new religion, so a bishop answered by denying the empire was ever the real polity, splitting history into two cities with different loves, and thereby giving the West a permanent way to hold worldly order at arm's length while still obeying it.")
 w("benedict-rule", "The Rule of Saint Benedict", "Benedict of Nursia", 530, "c. AD 530", "pai adm", "chr", "augustine-civitate",
@@ -145,9 +143,9 @@ w("gratian", "Decretum Gratiani", "Gratian", 1140, "c. 1140", "law", "chr", "jus
   "A century of papal reform had produced contradictory canons, and a Bolognese teacher reconciled them into a systematic book, giving the Church the first fully worked legal science in Europe and the model every royal chancery then imitated.")
 w("policraticus", "Policraticus", "John of Salisbury", 1159, "1159", "rul law sac", "chr", "cicero-republica gratian",
   "An English clerk who had watched popes and kings at close range wrote the first full medieval treatise on the ruler as an office with duties, comparing the realm to a body, and stated plainly that a prince who breaks the law becomes a tyrant whom it is lawful to kill.")
-w("averroes-decisive", "The Decisive Treatise", "Ibn Rushd", 1180, "c. 1180", "eso pai", "isl", "politics",
+w("averroes-decisive", "The Decisive Treatise", "Ibn Rushd", 1180, "c. 1180", "pai cri", "isl", "politics",
   "A jurist in Cordoba was asked whether philosophy was permitted, and answered that scripture obliges the capable to demonstrate while obliging them equally to keep demonstration away from those it would destroy, which turns truth-telling into a dosage schedule with legal force.")
-w("maimonides-guide", "The Guide for the Perplexed", "Moses Maimonides", 1190, "1190", "eso", "jew", "averroes-decisive",
+w("maimonides-guide", "The Guide for the Perplexed", "Moses Maimonides", 1190, "1190", "cri pai", "jew", "averroes-decisive",
   "Writing for the educated Jew whose philosophy had made his scripture unreadable, Maimonides announced in his own introduction that the book contains deliberate contradictions, listed the causes of contradiction in books, and named intentional concealment as one of them.")
 
 # --------------------------------------------------- the schools and the mirror ----
@@ -155,11 +153,9 @@ w("aquinas-deregno", "De Regno", "Thomas Aquinas", 1267, "c. 1267", "rul sac law
   "Asked by a crusader king how to govern, Aquinas wrote the mirror as a treatise on the office rather than the man, arguing that a king exists to lead his people to virtue and beyond that to God, which makes bad government a failure of purpose rather than of technique.")
 w("aquinas-law", "Summa Theologiae, the Treatise on Law", "Thomas Aquinas", 1272, "1272", "law sac", "chr", "aquinas-deregno gratian",
   "The universities had recovered Aristotle and needed his politics reconciled with revelation, and the eight questions on law that resulted defined law as an ordinance of reason for the common good, which every later European argument about legitimate authority either builds on or defects from.")
-w("zohar", "The Zohar", "attrib. Moses de Leon", 1280, "c. 1280", "eso", "jew", "sefer-yetzirah",
-  "Castilian Jews living under intensifying pressure produced a vast pseudepigraphic commentary in which the divine unfolds through ten faces and human action affects the inner life of God, making ordinary observance cosmically consequential.")
 w("muqaddimah", "The Muqaddimah", "Ibn Khaldun", 1377, "1377", "eli nat sac", "isl", "siyasatnama",
   "A diplomat who had served and outlived a series of collapsing North African dynasties stepped outside the chronicle to ask why they all lasted about four generations, and answered with asabiyya, the group feeling that conquest requires and that luxury then dissolves.")
-w("pico-oration", "Oration on the Dignity of Man", "Giovanni Pico della Mirandola", 1486, "1486", "eso pai", "eur", "corpus-hermeticum",
+w("pico-oration", "Oration on the Dignity of Man", "Giovanni Pico della Mirandola", 1486, "1486", "pai", "eur", "corpus-hermeticum",
   "A young Florentine with access to newly translated Hermetic and Kabbalistic texts inverted the ancient claim: man is great not because he contains the cosmos but because he has no fixed nature at all, which is the charter every later programme for improving the species has quoted without knowing it.")
 
 # --------------------------------------------------------------- reason of state ----
@@ -181,7 +177,7 @@ w("botero-ragion", "Della ragion di Stato", "Giovanni Botero", 1589, "1589", "ru
   "A Jesuit-trained writer set out to answer Machiavelli without conceding the field, and in doing so made the term reason of state respectable and argued that the real substance of power is population and its productivity, which puts demography on the ruler's desk for the first time.")
 w("lipsius-politica", "Politicorum libri sex", "Justus Lipsius", 1589, "1589", "rul pai", "eur", "principe",
   "The Netherlands revolt taught a generation that states survive by discipline rather than by piety, and Lipsius fused Tacitus with Stoicism into a doctrine of constancy, drilled armies and calculated prudence that European courts adopted almost immediately.")
-w("fama", "Fama Fraternitatis", "anonymous, Tubingen circle", 1614, "1614", "eso sec", "eur", "pico-oration",
+w("fama", "Fama Fraternitatis", "anonymous, Tubingen circle", 1614, "1614", "sec", "eur", "pico-oration",
   "A manifesto announced a hidden brotherhood of learned reformers that did not exist, one of its likely authors later called it a jest, and within two generations the announcement had assembled its own referent in the correspondence networks that fed the Royal Society.")
 w("naude-coups", "Considerations politiques sur les coups d'Estat", "Gabriel Naude", 1639, "1639", "rul sec", "eur", "discorsi",
   "Richelieu's librarian, writing for a readership of about a dozen, produced the first treatise on the extraordinary stroke, the secret action taken outside law to save the state, and defended surprise and speed as the whole art.")
@@ -197,7 +193,7 @@ w("richelieu-testament", "Testament politique", "Armand-Jean du Plessis de Riche
   "The minister who had broken the Huguenot places of safety and the great nobility left his king a working memorandum on how it was done, the first document in which a European state is discussed frankly as a machine with parts that can be rebuilt.")
 w("bossuet-politique", "Politique tiree des propres paroles de l'Ecriture sainte", "Jacques-Benigne Bossuet", 1709, "1709", "sac rul", "eur", "leviathan",
   "Tutor to the dauphin at the summit of European monarchy, Bossuet argued divine right verse by verse, producing the strongest sincere statement of sacral kingship ever written, which is why it is the right measure for everything that replaced it.")
-w("anderson-constitutions", "The Constitutions of the Free-Masons", "James Anderson", 1723, "1723", "eso pai", "ang", "fama",
+w("anderson-constitutions", "The Constitutions of the Free-Masons", "James Anderson", 1723, "1723", "pai eli", "ang", "fama",
   "London lodges organising into a Grand Lodge needed a public charter, and the one they printed required only the religion in which all men agree, creating the first sizeable institution in Christendom where confessional identity was checked at the door, and drawing Rome's condemnation within fifteen years.")
 w("vico-scienza", "Scienza Nuova", "Giambattista Vico", 1725, "1725", "nat cri sac", "eur", "policraticus",
   "An underpaid Neapolitan professor argued against the Cartesians that the one thing men can truly know is what men have made, which is history, and produced the first theory of nations passing through fixed stages of poetry, heroism and reason before dissolving.")
@@ -241,7 +237,7 @@ w("list-nationale-system", "Das nationale System der politischen Okonomie", "Fri
   "An exiled German who had seen American development argued that Smith's free trade was the ladder a leading economy kicks away, and that a nation must first build its productive powers behind tariffs, which is the standard reference for every later state that industrialised on purpose.")
 w("donoso-ensayo", "Ensayo sobre el catolicismo, el liberalismo y el socialismo", "Juan Donoso Cortes", 1851, "1851", "sac cri", "eur", "maistre-dupape",
   "A Spanish diplomat who had watched 1848 up close concluded that every political question is a theological question in disguise, and that a society which stops believing will be governed by a policeman on every corner instead.")
-w("levi-dogme", "Dogme et rituel de la haute magie", "Eliphas Levi", 1856, "1856", "eso", "eur", "corpus-hermeticum zohar",
+w("levi-dogme", "Dogme et rituel de la haute magie", "Eliphas Levi", 1856, "1856", "opi", "eur", "corpus-hermeticum",
   "A failed seminarian in Paris fused Kabbalah, Hermetism, tarot and mesmerism into one system with two pillars, the trained will and the medium it works through, and every later occult school in Europe and America is downstream of these two volumes.")
 w("tocqueville-ancien", "L'Ancien Regime et la Revolution", "Alexis de Tocqueville", 1856, "1856", "cri nat adm", "eur", "tocqueville-democratie",
   "Working in the intendants' archives, Tocqueville found that the centralised state the Revolution was supposed to have created already existed under the monarchy, and that reform, not oppression, is what precipitates revolution, which remains the most uncomfortable finding in the field.")
@@ -253,7 +249,7 @@ w("marx-kapital", "Das Kapital, volume I", "Karl Marx", 1867, "1867", "mon cri",
   "Thirty years of British factory inspectors' reports gave Marx the evidence for a theory in which the working day, the school and the family are all shaped by what capital needs a worker to be, which put production at the centre of every later account of how people are formed.")
 
 # ------------------------------------------------------------------ mass politics ----
-w("pike-morals-dogma", "Morals and Dogma", "Albert Pike", 1871, "1871", "eso", "ame", "anderson-constitutions levi-dogme",
+w("pike-morals-dogma", "Morals and Dogma", "Albert Pike", 1871, "1871", "sec pai", "ame", "anderson-constitutions levi-dogme",
   "The Scottish Rite in the American South needed a coherent body of doctrine for its degrees, and the result is the clearest printed admission by a real initiatic body that the lower grades are intentionally given readings their members will later have to discard.")
 w("taine-origines", "Les Origines de la France contemporaine", "Hippolyte Taine", 1876, "1876", "cri nat", "eur", "tocqueville-ancien",
   "The Commune convinced a positivist literary critic to spend twenty years in the revolutionary archives, and he came out arguing that the abstract reasoning of the philosophes had produced a governing class incapable of seeing actual Frenchmen, which is the sharpest indictment of rule by theory in French.")
@@ -263,7 +259,7 @@ w("leo-immortale", "Immortale Dei", "Leo XIII", 1885, "1885", "sac law", "chr", 
   "With the Church stripped of temporal power across Europe, Leo restated the doctrine of the Christian constitution of states, conceding the form of modern government while denying its philosophy, which is the beginning of a strategy of influence without sovereignty.")
 w("pastor-popes", "Geschichte der Papste", "Ludwig von Pastor", 1886, "1886", "sac adm eli", "eur", "",
   "The Vatican archives opened to a Catholic historian for the first time, and the volumes that resulted set the standard against which every later claim about curial machinery, sincere or hostile, has to be measured.")
-w("blavatsky-secret-doctrine", "The Secret Doctrine", "Helena Blavatsky", 1888, "1888", "eso", "rus", "levi-dogme",
+w("blavatsky-secret-doctrine", "The Secret Doctrine", "Helena Blavatsky", 1888, "1888", "pai opi", "rus", "levi-dogme",
   "A generation whose religion had been damaged by Darwin and geology was offered an alternative in which evolution has a direction, humanity ascends through stages, and hidden masters supervise the ascent, a template that outlived the book by a century.")
 w("leo-rerum", "Rerum Novarum", "Leo XIII", 1891, "1891", "sac mon", "chr", "leo-immortale marx-kapital",
   "Industrial cities had produced a working class that the Church was visibly losing to socialism, and the answer accepted the reality of the conflict while denying both remedies, asserting a right to property and a right to a living wage at the same time.")
@@ -281,8 +277,6 @@ w("pareto-systemes", "Les Systemes socialistes", "Vilfredo Pareto", 1902, "1902"
   "An engineer turned economist introduced the circulation of elites, the claim that history is a graveyard of aristocracies which fell not to their enemies but to their own closure and squeamishness about using force.")
 w("durkheim-education-morale", "L'Education morale", "Emile Durkheim", 1903, "1903", "pai adm", "eur", "ferry-laws",
   "Lecturing to the teachers of the new secular schools, Durkheim had to answer what replaces catechism, and concluded that discipline, attachment to the group and autonomy have to be built deliberately, because a society that stops transmitting itself does not survive the gap.")
-w("crowley-liber-al", "Liber AL vel Legis", "Aleister Crowley", 1904, "1904", "eso", "ang", "levi-dogme blavatsky-secret-doctrine",
-  "The occult revival's most capable operator produced a short text elevating will from a faculty to a cosmic principle, and his later definition of magic as causing change in conformity with will was written wide on purpose, so that advertising and persuasion fall inside it.")
 w("tikhomirov-monarchical", "Monarchical Statehood", "Lev Tikhomirov", 1905, "1905", "rul sac", "rus", "pobedonostsev-reflections",
   "A member of the terrorist organisation that killed Alexander II recanted and then wrote the systematic theory of the regime he had tried to destroy, which makes it the rare case of defector testimony running toward the throne rather than away from it.")
 w("simmel-secrecy", "The Sociology of Secrecy and of Secret Societies", "Georg Simmel", 1906, "1906", "sec", "eur", "",
@@ -303,7 +297,7 @@ w("romano-ordinamento", "L'ordinamento giuridico", "Santi Romano", 1918, "1918",
   "A state that had just proved it could not monopolise anything during total war produced the argument that every organised group secretes its own legal order, so churches, firms, unions and criminal societies are legal systems in the same sense that states are.")
 w("cochin-societes", "Les Societes de pensee et la democratie", "Augustin Cochin", 1921, "1921", "sec opi", "eur", "taine-origines barruel-jacobinisme",
   "A Catholic historian killed at the Somme left the sociological version of the claim Barruel made mythologically, that the philosophical societies of the 1780s worked as machines for manufacturing unanimous opinion, with membership and correspondence rather than a plot.")
-w("guenon-theosophisme", "Le Theosophisme, histoire d'une pseudo-religion", "Rene Guenon", 1921, "1921", "eso cri", "eur", "blavatsky-secret-doctrine",
+w("guenon-theosophisme", "Le Theosophisme, histoire d'une pseudo-religion", "Rene Guenon", 1921, "1921", "cri sec", "eur", "blavatsky-secret-doctrine",
   "A man who had passed through the occult milieu and left it wrote the forensic history of how a religion is assembled, founder by founder and funder by funder, which remains the model for examining a manufactured tradition from inside its own vocabulary.")
 w("schmitt-politische-theologie", "Politische Theologie", "Carl Schmitt", 1922, "1922", "sac law rul", "eur", "bodin-republique donoso-ensayo",
   "Weimar's emergency article let a president rule by decree, and Schmitt drew the conclusion in four chapters, that sovereign is whoever decides on the exception, and that the central concepts of modern statecraft are secularised theological concepts.")
@@ -311,7 +305,7 @@ w("lippmann-public-opinion", "Public Opinion", "Walter Lippmann", 1922, "1922", 
   "A propagandist from the American war effort came home convinced that citizens act on the pictures in their heads rather than on the world, and concluded that a modern public cannot govern itself directly and that manufacturing its consent is a permanent function of government.")
 w("weber-wirtschaft", "Wirtschaft und Gesellschaft", "Max Weber", 1922, "1922", "adm rul eli", "eur", "michels-parteiwesens",
   "Published from the papers of a man who had watched imperial Germany's bureaucracy outlive its emperor, this gives the three legitimacies and the finding that matters most here, that a trained officialdom with files and careers survives every master it serves.")
-w("wilmshurst-masonry", "The Meaning of Masonry", "Walter Leslie Wilmshurst", 1922, "1922", "eso pai", "ang", "anderson-constitutions",
+w("wilmshurst-masonry", "The Meaning of Masonry", "Walter Leslie Wilmshurst", 1922, "1922", "pai", "ang", "anderson-constitutions",
   "Written for a fraternity that had swelled with men who treated it as a dining club, this restates the degrees as a school for the perfection of man, the rough stone dressed into the finished one, which is the idealist self-description at its most explicit.")
 w("meinecke-staatsraison", "Die Idee der Staatsrason in der neueren Geschichte", "Friedrich Meinecke", 1924, "1924", "rul", "eur", "botero-ragion principe",
   "A liberal German historian traced reason of state from Machiavelli to Bismarck and concluded that the tension between power and morality is not a stage a state passes through but the permanent condition of having one.")
@@ -321,9 +315,7 @@ w("hauriou-institution", "La theorie de l'institution et de la fondation", "Maur
   "A French Catholic jurist defined an institution as an idea of a work that recruits its own duration, which explains why some organisations outlive every founder and purpose while others with better funding evaporate.")
 w("vasconcelos-raza", "La Raza Cosmica", "Jose Vasconcelos", 1925, "1925", "nat pai", "lat", "fichte-reden",
   "Mexico's education minister after the revolution needed a national story that made a mixed population an asset rather than a defect, and produced one in which mixture is the future of the species, then backed it with murals, rural schools and a publishing programme.")
-w("fulcanelli-mystere", "Le Mystere des cathedrales", "anonymous, as Fulcanelli", 1926, "1926", "eso", "eur", "levi-dogme",
-  "An anonymous author read the Gothic cathedrals as alchemical texts in stone, and the book is assigned to be run and then resisted, because the method is seductive, internally consistent, and will prove anything at all once its premises are granted.")
-w("guenon-crise", "La Crise du monde moderne", "Rene Guenon", 1927, "1927", "cri eso", "eur", "guenon-theosophisme",
+w("guenon-crise", "La Crise du monde moderne", "Rene Guenon", 1927, "1927", "cri", "eur", "guenon-theosophisme",
   "Guenon indicted modernity from inside the spiritual register rather than against it, granting everything about hierarchy and initiation and then arguing that the modern order is not the work but its inversion, which cuts deeper than any secular critique.")
 w("bernays-propaganda", "Propaganda", "Edward Bernays", 1928, "1928", "opi", "ame", "lippmann-public-opinion",
   "Freud's nephew, fresh from selling the war, opened his book by asserting that the conscious manipulation of the masses is an invisible government and the true ruling power, and treated the sentence as a description of a profession rather than an accusation.")
@@ -345,8 +337,6 @@ w("elias-prozess", "Uber den Prozess der Zivilisation", "Norbert Elias", 1939, "
   "Tracing manners books from the Middle Ages forward, Elias showed external constraint becoming internal habit as courts monopolised violence, which is the best documented account anywhere of a political fact turning into a personality trait over generations.")
 w("tchakhotine-viol", "Le Viol des foules par la propagande politique", "Serge Tchakhotine", 1939, "1939", "opi", "eur", "reich-massenpsychologie bernays-propaganda",
   "A Pavlovian physiologist who had fought the Nazis symbol against symbol, three arrows against the swastika, and lost, wrote the manual afterwards, treating political propaganda as conditioning applied to reflexes rather than argument applied to minds.")
-w("scholem-major-trends", "Major Trends in Jewish Mysticism", "Gershom Scholem", 1941, "1941", "eso", "jew", "zohar sefer-yetzirah",
-  "Scholem made a body of material that scholarship had dismissed into serious history, and the lecture on Lurianic Kabbalah supplied the vocabulary of contraction, breaking and repair that later thinkers use without attribution whenever they speak of mending a broken world.")
 w("burnham-managerial", "The Managerial Revolution", "James Burnham", 1941, "1941", "eli adm", "ame", "michels-parteiwesens mosca-elementi",
   "A Trotskyist who had read the Italian elite theorists argued that neither capitalists nor workers were winning, that control was passing to the managers who ran the machinery in every system, and that fascism, the New Deal and Stalinism were three versions of one transition.")
 w("polanyi-great-transformation", "The Great Transformation", "Karl Polanyi", 1944, "1944", "mon cri", "eur", "marx-kapital list-nationale-system",
@@ -361,7 +351,7 @@ w("jouvenel-pouvoir", "Du Pouvoir", "Bertrand de Jouvenel", 1945, "1945", "rul e
 # ------------------------------------------------------- the administered peace ----
 w("huxley-unesco", "UNESCO: Its Purpose and Its Philosophy", "Julian Huxley", 1946, "1946", "pai adm", "ang", "blavatsky-secret-doctrine popper-open-society",
   "The first director-general of a new global education agency wrote its charter announcing evolutionary humanism as its guiding philosophy, which put a directed-evolution doctrine at the head of the institution that would standardise curricula across the postwar world.")
-w("guenon-apercus", "Apercus sur l'initiation", "Rene Guenon", 1946, "1946", "eso", "eur", "guenon-crise wilmshurst-masonry",
+w("guenon-apercus", "Apercus sur l'initiation", "Rene Guenon", 1946, "1946", "pai cri", "eur", "guenon-crise wilmshurst-masonry",
   "The strongest theory of initiation ever written from inside, arguing that transmission is an objective fact conveyed by rite regardless of the participants' understanding, with the corollary that most surviving orders no longer know what they are carrying.")
 w("bernays-engineering-consent", "The Engineering of Consent", "Edward Bernays", 1947, "1947", "opi", "ame", "bernays-propaganda lippmann-public-opinion",
   "Twenty years on, Bernays restated his trade for an academic journal as an engineering discipline, thorough knowledge of the situation plus scientific principles applied to getting people to support a programme, which is the profession describing itself without any need for cover.")
@@ -377,7 +367,7 @@ w("eliade-eternel-retour", "Le Mythe de l'eternel retour", "Mircea Eliade", 1949
   "Eliade set out the archaic grammar of sacred space and time, the centre, the threshold, the festival that returns to origin time, and the grammar turned out to survive secularisation intact, which is why capitols are still built as world-axes.")
 w("schmitt-nomos", "Der Nomos der Erde", "Carl Schmitt", 1950, "1950", "law rul", "eur", "schmitt-begriff",
   "Writing after the order he had served was destroyed, Schmitt argued that law begins with the appropriation and division of land, and that the European public law which had made war between states limited was an achievement now irrecoverably lost.")
-w("strauss-persecution", "Persecution and the Art of Writing", "Leo Strauss", 1952, "1952", "eso cri", "ame", "maimonides-guide averroes-decisive",
+w("strauss-persecution", "Persecution and the Art of Writing", "Leo Strauss", 1952, "1952", "cri", "ame", "maimonides-guide averroes-decisive",
   "An emigre who had watched free thought become lethal in Germany recovered the fact that writers under persecution had for two thousand years written between the lines, and that the modern habit of reading every text at face value is the historical anomaly.")
 w("milosz-captive-mind", "Zniewolony umysl", "Czeslaw Milosz", 1953, "1953", "cri opi", "eur", "",
   "A Polish diplomat who defected described how intelligent people talk themselves into a doctrine they do not believe, borrowing the Islamic term ketman for the practice of holding a private reservation while performing full assent, which is the best account of what a licensed intellectual costs the regime that licensed him.")
@@ -393,7 +383,7 @@ w("kantorowicz-two-bodies", "The King's Two Bodies", "Ernst Kantorowicz", 1957, 
   "A German emigre traced how Tudor lawyers, borrowing from theology, gave the king a body natural that dies and a body politic that never does, which is the legal engineering that makes an office immortal while its occupant is disposable.")
 w("packard-hidden-persuaders", "The Hidden Persuaders", "Vance Packard", 1957, "1957", "opi", "ame", "bernays-engineering-consent",
   "A journalist got hold of what motivation researchers were selling to advertisers and to campaign managers, and published it while the methods were still new, which is why the book reads as an early warning rather than a history.")
-w("jonas-gnostic-religion", "The Gnostic Religion", "Hans Jonas", 1958, "1958", "eso cri", "ame", "apocryphon-john",
+w("jonas-gnostic-religion", "The Gnostic Religion", "Hans Jonas", 1958, "1958", "cri", "ame", "apocryphon-john",
   "A student of Heidegger who had fled him read the ancient gnostics as the record of a mind that experiences the world as foreign machinery, and then argued that modern nihilism rebuilds the same structure with the god removed and nothing to be exiled from.")
 w("hyman-political-socialization", "Political Socialization", "Herbert Hyman", 1959, "1959", "pai", "ame", "durkheim-education-morale",
   "Postwar American social science wanted to know how democratic loyalty is transmitted rather than assumed, and Hyman's synthesis opened the subfield that studies, quantitatively and without any accusation attached, how a polity installs its politics in children.")
@@ -409,15 +399,15 @@ w("bachrach-baratz-two-faces", "Two Faces of Power", "Peter Bachrach and Morton 
   "American political scientists studying who wins decisions were told they were measuring the wrong thing, because the greater power is keeping an issue off the agenda entirely, which shifted the discipline's attention from votes to non-decisions.")
 w("de-roover-medici", "The Rise and Decline of the Medici Bank", "Raymond de Roover", 1963, "1963", "mon eli", "eur", "le-goff-marchands",
   "Working from the bank's own ledgers, de Roover reconstructed how a family financed popes, bought a city and engineered its exchange dealings around the usury prohibition, which is the best archival anatomy of money turning into dynasty.")
-w("wiener-god-golem", "God and Golem, Inc.", "Norbert Wiener", 1964, "1964", "mac eso", "ame", "wiener-cybernetics sefer-yetzirah",
+w("wiener-god-golem", "God and Golem, Inc.", "Norbert Wiener", 1964, "1964", "mac", "ame", "wiener-cybernetics",
   "The founder of cybernetics, near the end of his life, classed learning machines with the golem and named the danger as the literal-minded servant executing the letter of the wish, stating the alignment problem in theological vocabulary before the field that owns it existed.")
 w("marcuse-one-dimensional", "One-Dimensional Man", "Herbert Marcuse", 1964, "1964", "cri opi", "ame", "gramsci-quaderni ellul-technique",
   "Affluence had failed to produce the revolt the Frankfurt School expected, so Marcuse argued that advanced industrial society contains opposition by satisfying manufactured needs, which makes comfort itself the instrument and leaves no outside from which to object.")
-w("yates-bruno", "Giordano Bruno and the Hermetic Tradition", "Frances Yates", 1964, "1964", "eso", "ang", "corpus-hermeticum pico-oration",
+w("yates-bruno", "Giordano Bruno and the Hermetic Tradition", "Frances Yates", 1964, "1964", "cri", "ang", "corpus-hermeticum pico-oration",
   "Yates showed that Renaissance Europe reoriented itself around Egyptian wisdom that turned out to be late Greek forgery, and that when the dating was corrected the current did not die but went underground into the societies of the following century.")
 w("olson-collective-action", "The Logic of Collective Action", "Mancur Olson", 1965, "1965", "adm eli", "ame", "michels-parteiwesens",
   "Olson showed that large groups with a shared interest will not organise for it while small concentrated ones will, which explains without any conspiracy why diffuse publics lose systematically to organised minorities.")
-w("scholem-golem-rehovot", "The Golem of Prague and the Golem of Rehovot", "Gershom Scholem", 1965, "1965", "eso mac", "jew", "scholem-major-trends wiener-god-golem",
+w("scholem-golem-rehovot", "The Golem of Prague and the Golem of Rehovot", "Gershom Scholem", 1965, "1965", "mac", "jew", "wiener-god-golem",
   "The greatest scholar of Kabbalah was asked to speak at the dedication of an Israeli computer that had been named Golem I, and used the occasion to draw the line from Prague to the machine himself and repeat the tradition's warnings.")
 w("berger-luckmann", "The Social Construction of Reality", "Peter Berger and Thomas Luckmann", 1966, "1966", "pai adm", "ame", "durkheim-formes goffman-presentation",
   "Two sociologists set out the pipeline by which a practice becomes a habit, a habit becomes an institution and an institution becomes the way things simply are, which is the mechanism every deliberate formation programme is trying to run on purpose.")
@@ -473,8 +463,6 @@ w("havel-powerless", "Moc bezmocnych", "Vaclav Havel", 1978, "1978", "cri opi", 
   "Havel's greengrocer puts a sign in his window that he does not believe, and the essay shows that the regime does not need belief at all, only the daily public performance that makes every neighbour complicit and isolated at once.")
 w("jones-most-secret-war", "Most Secret War", "R. V. Jones", 1978, "1978", "sec", "ang", "",
   "The scientist who ran wartime British scientific intelligence described the method, form a hypothesis, derive the physical signature it must leave, then go and look for that signature, and demonstrated it on a beam-navigation system nobody senior believed existed.")
-w("carroll-liber-null", "Liber Null", "Peter Carroll", 1978, "1978", "eso", "ang", "crowley-liber-al",
-  "Chaos magic stripped the occult of its metaphysics and kept the operation, treating belief itself as a tool to be adopted and discarded by results, which is why the stripped version spread through engineers and traders who would have refused the original.")
 w("bennassar-inquisition", "L'Inquisition espagnole", "Bartolome Bennassar", 1979, "1979", "sac adm sec", "eur", "",
   "Working from the tribunal's own procedural records, Bennassar produced the numbers and the routine, which turn out to support neither the black legend nor the apologia, and which show an institution that governed belief mainly through the credible threat of being investigated.")
 w("skocpol-revolutions", "States and Social Revolutions", "Theda Skocpol", 1979, "1979", "nat cri adm", "ame", "tocqueville-ancien",
@@ -495,7 +483,7 @@ w("nora-lieux", "Les Lieux de memoire", "Pierre Nora", 1984, "1984", "nat", "eur
   "Nora argued that we build memorials precisely because living memory has gone, so that a monument marks an absence, and treated the sites themselves, the flag, the archive, the anniversary, as the instruments by which a state maintains a past.")
 w("andrew-missing-dimension", "The Missing Dimension", "Christopher Andrew and David Dilks", 1984, "1984", "sec", "ang", "jones-most-secret-war bloch-apologie",
   "Andrew's argument is that twentieth-century diplomatic history was written blind to signals intelligence and covert action because the files were sealed, so entire fields were confidently wrong, and absence of evidence in this domain usually means classification.")
-w("couliano-eros-magic", "Eros et magie a la Renaissance", "Ioan Couliano", 1984, "1984", "eso opi", "eur", "yates-bruno levi-dogme",
+w("couliano-eros-magic", "Eros et magie a la Renaissance", "Ioan Couliano", 1984, "1984", "opi", "eur", "yates-bruno levi-dogme",
   "Couliano argued that Renaissance magic was a technology for manipulating images and desire, and that its descendant is not chemistry but advertising and mass media, which means the magician did not disappear but was renamed.")
 w("hani-royaute", "La Royaute sacree", "Jean Hani", 1984, "1984", "sac", "eur", "kantorowicz-two-bodies eliade-eternel-retour",
   "A short traditionalist synthesis of coronation ritual that is exact where the academic literature sprawls, treating the rite as an operative act rather than as symbolism, which is how the people who commissioned such rites understood them.")
@@ -505,8 +493,6 @@ w("mann-sources-power", "The Sources of Social Power", "Michael Mann", 1986, "19
   "Mann replaced the singular noun with four overlapping networks, ideological, economic, military and political, which rarely coincide, so that most historical drama turns out to be one network outrunning the others.")
 w("girardet-mythes", "Mythes et mythologies politiques", "Raoul Girardet", 1986, "1986", "nat opi", "eur", "girard-violence",
   "Girardet isolated four political myths that recur across every modern ideology, the conspiracy, the saviour, the golden age and unity, and treated them as a working typology rather than as errors to be corrected.")
-w("faivre-esoterisme", "Acces de l'esoterisme occidental", "Antoine Faivre", 1986, "1986", "eso", "eur", "yates-bruno",
-  "Faivre gave the esoteric corpus academic definitions and lineages, correspondence, living nature, imagination, transmutation, so that the terrain could be named precisely by scholars who had no intention of joining it.")
 w("herman-chomsky-consent", "Manufacturing Consent", "Edward Herman and Noam Chomsky", 1988, "1988", "opi cri", "ame", "lippmann-public-opinion",
   "Taking Lippmann's phrase and inverting his approval, the propaganda model explains news selection by ownership, advertising, sourcing, flak and an enemy ideology, which produces a filtered output without anyone having to issue an instruction.")
 w("bourdieu-noblesse", "La Noblesse d'Etat", "Pierre Bourdieu", 1989, "1989", "eli pai", "eur", "bourdieu-reproduction",
@@ -541,10 +527,8 @@ w("unrestricted-warfare", "Unrestricted Warfare", "Qiao Liang and Wang Xiangsui"
   "Two PLA colonels writing after watching the Gulf War argued that a weaker power should stop competing militarily and instead combine legal, financial, media and network instruments, which is the clearest doctrinal statement that everything is a weapon.")
 w("martin-affirmative-action-empire", "The Affirmative Action Empire", "Terry Martin", 2001, "2001", "nat adm", "ame", "thiesse-identites",
   "From Soviet archives, Martin documented korenizatsiya, a state that deliberately created national identities where none had existed, complete with alphabets, elites and territories, on the theory that satisfied nationalism would be politically harmless.")
-w("beaurepaire-francs-macons", "L'Europe des francs-macons", "Pierre-Yves Beaurepaire", 2002, "2002", "eso sec eli", "eur", "anderson-constitutions",
+w("beaurepaire-francs-macons", "L'Europe des francs-macons", "Pierre-Yves Beaurepaire", 2002, "2002", "sec eli", "eur", "anderson-constitutions",
   "Working from lodge archives across the continent, Beaurepaire showed what Masonry documentably was in the eighteenth century, Europe's first pan-national sociability network with correspondence, mobility and mixed elites, which is power enough without any secret doctrine.")
-w("owen-place-enchantment", "The Place of Enchantment", "Alex Owen", 2004, "2004", "eso", "ang", "crowley-liber-al",
-  "Owen established that the occult revival was a thoroughly modern, professional-class phenomenon contemporary with electricity and psychoanalysis and shaped by both, which corrects the reflex of filing the material as medieval residue.")
 w("thomas-reflexive-control", "Russia's Reflexive Control Theory and the Military", "Timothy Thomas", 2004, "2004", "sec opi", "ame", "schelling-strategy",
   "Thomas set out a Soviet and Russian concept with no clean Western equivalent, feeding an adversary the premises from which he will derive your preferred decision as his own, which reframes deception as an input to someone else's planning process.")
 w("schimmelfennig-conditionality", "Governance by Conditionality", "Frank Schimmelfennig and Ulrich Sedelmeier", 2004, "2004", "adm law", "eur", "monnet-memoires milward-european-rescue",
@@ -553,9 +537,7 @@ w("van-middelaar-passage", "De passage naar Europa", "Luuk van Middelaar", 2009,
   "A political philosopher who then went to work inside the institutions argued that European power was acquired in the improvised handling of crises rather than in the treaties, which is where to look for any constitution that was never ratified.")
 w("rouvroy-berns-algorithmic", "Gouvernementalite algorithmique et perspectives d'emancipation", "Antoinette Rouvroy and Thomas Berns", 2013, "2013", "mac adm", "eur", "foucault-stp",
   "Rouvroy and Berns named what happens when government works on infra-individual signals and statistical profiles, never addressing a subject and never asking for belief, which removes the point at which a person could refuse.")
-w("principe-secrets-alchemy", "The Secrets of Alchemy", "Lawrence Principe", 2013, "2013", "eso", "ame", "yates-bruno",
-  "A chemist and historian reproduced alchemical recipes in a laboratory and established that alchemy was mostly serious material practice, and that the reading of it as always-really-spiritual was a nineteenth-century invention.")
-w("melzer-between-lines", "Philosophy Between the Lines", "Arthur Melzer", 2014, "2014", "eso cri", "ame", "strauss-persecution",
+w("melzer-between-lines", "Philosophy Between the Lines", "Arthur Melzer", 2014, "2014", "cri", "ame", "strauss-persecution",
   "Melzer supplied what Strauss had asserted, an appendix of hundreds of explicit testimonies from writers across two millennia saying plainly that they and their predecessors wrote with concealed meanings, plus a classifier for the four reasons they did.")
 w("agenda-2030", "Transforming Our World: the 2030 Agenda", "United Nations General Assembly", 2015, "2015", "adm law", "ame", "huxley-unesco",
   "A universal development agenda with seventeen goals and two hundred and thirty-two indicators, which matters here less for its aims than for its method, governing by measurement and voluntary reporting rather than by treaty obligation.")
@@ -565,7 +547,7 @@ w("rand-firehose", "The Russian Firehose of Falsehood Propaganda Model", "Christ
   "A think tank memo describing a model that abandons consistency and plausibility entirely in favour of volume, speed and repetition across channels, on the finding that contradiction does not damage a message whose purpose is to exhaust rather than convince.")
 w("matz-psychological-targeting", "Psychological targeting as an effective approach to digital mass persuasion", "Sandra Matz and colleagues", 2017, "2017", "opi mac", "ame", "packard-hidden-persuaders",
   "A field experiment on several million people showed that advertisements matched to inferred personality outperformed mismatched ones by a measurable margin, which put an effect size on the whole tradition running back to motivation research.")
-w("stavish-egregores", "Egregores", "Mark Stavish", 2018, "2018", "eso", "ame", "corpus-hermeticum crowley-liber-al",
+w("stavish-egregores", "Egregores", "Mark Stavish", 2018, "2018", "sac", "ame", "corpus-hermeticum",
   "A statement from inside the tradition of the doctrine that groups generate thoughtforms which are fed by attention and ritual and can outlive and steer their own memberships, which is worth holding beside the sociological account of the same observables.")
 w("da-empoli-ingenieurs", "Les Ingenieurs du chaos", "Giuliano da Empoli", 2019, "2019", "opi eli", "eur", "herman-chomsky-consent rand-firehose",
   "A political adviser turned writer profiled the operatives who ran the populist campaigns of the 2010s and found technicians rather than believers, selling the deliberate production of chaos as a service to whoever was buying.")
@@ -592,12 +574,8 @@ w("da-empoli-predateurs", "L'Heure des predateurs", "Giuliano da Empoli", 2025, 
 
 w("thessalonians", "The Second Letter to the Thessalonians", "Paul of Tarsus", 52, "c. AD 52", "sac", "chr", "",
   "A congregation convinced the end had already come was told that something is still restraining it, and the unnamed restrainer became the oldest self-description available to any power that claims its function is to hold back a worse thing.")
-w("emerald-tablet", "The Emerald Tablet", "attrib. Hermes Trismegistus", 800, "c. AD 800", "eso", "isl", "corpus-hermeticum",
-  "A single page circulating first in Arabic compressed the whole doctrine of correspondence into a formula short enough to memorise, which is why it functions in the tradition as a key that unlocks recognition in alchemical plates, lodge boards and modern logos alike.")
 w("zizhi-tongjian", "Zizhi Tongjian", "Sima Guang", 1084, "1084", "rul pai", "chi", "shujing",
   "A chancellor out of office spent nineteen years compiling thirteen centuries of Chinese history explicitly as training material for emperors, selecting each episode for the decision it illustrates, which makes it the largest case-method curriculum for rulers ever assembled.")
-w("ficino-pimander", "Pimander", "Marsilio Ficino", 1463, "1463", "eso", "eur", "corpus-hermeticum",
-  "Cosimo de' Medici, dying, ordered his translator to put Plato aside and render the newly arrived Hermetic manuscripts first, on the belief that they were Egyptian wisdom older than Moses, and a civilisation's elite reoriented itself around a misdating.")
 w("frederick-antimachiavel", "Anti-Machiavel", "Frederick II of Prussia", 1740, "1740", "rul cri", "eur", "principe",
   "A crown prince published a refutation of Machiavelli, edited by Voltaire, months before invading Silesia without a pretext, which makes the pair of documents the cleanest available demonstration of a head of state maintaining a public doctrine and a working one at the same time.")
 w("frederick-testaments", "The Political Testaments", "Frederick II of Prussia", 1752, "1752", "rul sec", "eur", "frederick-antimachiavel",
@@ -622,13 +600,13 @@ w("cohn-warrant", "Warrant for Genocide", "Norman Cohn", 1967, "1967", "opi cri"
   "Cohn traced the forgery's career rather than its content, showing how a document repeatedly and publicly exposed kept circulating because its readers needed it, which is the best case study anywhere of why refutation does not kill a text.")
 w("galton-eugenics", "Eugenics: Its Definition, Scope and Aims", "Francis Galton", 1904, "1904", "pai adm", "ang", "",
   "Darwin's cousin proposed that a nation could improve its hereditary stock the way a breeder improves a herd, and asked explicitly that the programme be introduced into the national conscience like a new religion, which it briefly was across most of the industrial world.")
-w("fedorov-common-task", "The Philosophy of the Common Task", "Nikolai Fedorov", 1906, "1906", "eso pai", "rus", "",
+w("fedorov-common-task", "The Philosophy of the Common Task", "Nikolai Fedorov", 1906, "1906", "pai mac", "rus", "",
   "A Moscow librarian argued that the shared project uniting mankind should be the scientific resurrection of every ancestor who ever died and the settlement of the cosmos to house them, and this is the source of Russian cosmism and of a strain in present-day technological eschatology.")
 w("pareto-trattato", "Trattato di sociologia generale", "Vilfredo Pareto", 1916, "1916", "eli opi", "eur", "pareto-systemes",
   "Pareto separated the constant sentiments that actually move people from the shifting justifications they give, residues and derivations, which turns every published rationale into evidence about what its author needed to be believed rather than about the decision.")
 w("wells-open-conspiracy", "The Open Conspiracy", "H. G. Wells", 1928, "1928", "eli adm", "ang", "",
   "Wells proposed a world order run by a self-selected minority of the competent, and argued it should proceed in the open because nothing else would work at scale, which makes the book a rare specimen of a programme of the type usually only alleged.")
-w("crowley-magick", "Magick in Theory and Practice", "Aleister Crowley", 1929, "1929", "eso", "ang", "crowley-liber-al",
+w("crowley-magick", "Magick in Theory and Practice", "Aleister Crowley", 1929, "1929", "opi", "ang", "",
   "The theorems at the front define magic as causing change in conformity with will and declare every intentional act a magical act, a definition drawn deliberately wide enough that advertising, training and persuasion all fall inside it.")
 w("malaparte-coup", "Technique du coup d'Etat", "Curzio Malaparte", 1931, "1931", "rul sec", "eur", "naude-coups",
   "Written by a fascist who had watched several seizures of power at first hand, this argues that a modern coup is a technical operation against infrastructure rather than a political one against a government, and it was banned in Italy for saying so.")
@@ -642,9 +620,9 @@ w("adorno-horkheimer", "Dialektik der Aufklarung", "Max Horkheimer and Theodor A
   "Two exiles in Los Angeles watching Hollywood at work argued that mass culture is an industry producing standardised goods that pre-empt the desire for anything else, and that enlightenment reason had turned into an instrument for administering people.")
 w("bush-endless-frontier", "Science, The Endless Frontier", "Vannevar Bush", 1945, "1945", "adm mac", "ame", "bernal-social-function",
   "The man who had run American wartime research told the president that the state should fund basic science permanently while leaving its direction to the scientists, and the compromise built the postwar research system and the class of people who staff it.")
-w("guenon-regne", "Le Regne de la quantite et les signes des temps", "Rene Guenon", 1945, "1945", "cri eso", "eur", "guenon-crise",
+w("guenon-regne", "Le Regne de la quantite et les signes des temps", "Rene Guenon", 1945, "1945", "cri", "eur", "guenon-crise",
   "Guenon's last major work argues that the modern order first reduces everything to the measurable and then, in its final phase, admits a counterfeit spirituality that inverts rather than restores, which is the sharpest available account of a tradition being parodied by its own successor.")
-w("schuon-unite", "De l'unite transcendante des religions", "Frithjof Schuon", 1948, "1948", "eso", "eur", "guenon-apercus",
+w("schuon-unite", "De l'unite transcendante des religions", "Frithjof Schuon", 1948, "1948", "cri", "eur", "guenon-apercus",
   "The perennialist claim in its strongest form, that the great religions differ at the level of form and converge at the level of essence, which matters here because it is the doctrine that lets an elite hold a public confession and a private one without experiencing it as hypocrisy.")
 w("kent-strategic-intelligence", "Strategic Intelligence for American World Policy", "Sherman Kent", 1949, "1949", "sec adm", "ame", "",
   "A Yale historian turned analyst wrote the charter of the postwar analytic profession, arguing that intelligence is a research discipline with standards rather than a collection of secrets, and that its worst failure mode is telling the policymaker what he wants.")
@@ -656,18 +634,14 @@ w("voegelin-new-science", "The New Science of Politics", "Eric Voegelin", 1952, 
   "Voegelin's Walgreen lectures introduced the formula that modern mass movements attempt to immanentise the eschaton, to bring the end of history about by human action, and identified the puritan saint, the positivist engineer and the party vanguard as one type in three costumes.")
 w("ashby-cybernetics", "An Introduction to Cybernetics", "W. Ross Ashby", 1956, "1956", "mac adm", "ang", "wiener-cybernetics",
   "Ashby proved that only variety can absorb variety, which means a controller must be at least as complex as what it controls, and thereby set the hard limit every scheme for governing a plural population runs into.")
-w("eliade-forgerons", "Forgerons et alchimistes", "Mircea Eliade", 1956, "1956", "eso", "eur", "eliade-eternel-retour",
-  "Eliade traced the sacred charge carried by mining and metallurgy long before any laboratory, the smith as master of fire who hurries nature's gestation, which supplies the older half of the alchemical inheritance that the chemists did not take.")
 w("eliade-sacred-profane", "Das Heilige und das Profane", "Mircea Eliade", 1957, "1957", "sac", "eur", "eliade-eternel-retour",
   "The compact statement of sacred space and time, the centre, the threshold and the festival, written for a general reader and consequently the version that reached the architects, planners and designers who then built with it.")
 w("huxley-transhumanism", "Transhumanism", "Julian Huxley", 1957, "1957", "pai mac", "ang", "huxley-unesco galton-eugenics",
   "The essay that coined the word argues that the human species can and should transcend itself deliberately, which is Pico's claim restated by a man who had just spent a decade running the institution meant to standardise the world's education.")
 w("barthes-mythologies", "Mythologies", "Roland Barthes", 1957, "1957", "opi cri", "eur", "gramsci-quaderni",
   "Reading wrestling, soap powder and the Citroen, Barthes showed how a historical arrangement is made to look like nature, which is the mechanism by which any settled order stops being visible as a choice that someone made.")
-w("teilhard-avenir", "L'Avenir de l'homme", "Pierre Teilhard de Chardin", 1959, "1959", "eso mac", "eur", "fedorov-common-task",
+w("teilhard-avenir", "L'Avenir de l'homme", "Pierre Teilhard de Chardin", 1959, "1959", "mac", "eur", "fedorov-common-task",
   "A Jesuit palaeontologist argued that evolution is still running, that it now runs through mind, and that thought is enveloping the planet in a layer converging on a single point, which is the metaphysics the builders of planetary computation quote back, sometimes knowingly.")
-w("scholem-idea-golem", "The Idea of the Golem", "Gershom Scholem", 1960, "1960", "eso", "jew", "scholem-major-trends",
-  "Scholem assembled the tradition's own record of animating matter by language and found the warnings built in from the start, the creature that is powerful, mute and liable to outgrow the man who made it.")
 w("dulles-craft", "The Craft of Intelligence", "Allen Dulles", 1963, "1963", "sec", "ame", "kent-strategic-intelligence",
   "A dismissed director of central intelligence published an account of his own trade, which is useful less for what it discloses than as a specimen of a service explaining itself to the public that funds it.")
 w("quigley-tragedy-hope", "Tragedy and Hope", "Carroll Quigley", 1966, "1966", "eli sec", "ame", "",
@@ -682,7 +656,7 @@ w("elias-court-society", "Die hofische Gesellschaft", "Norbert Elias", 1969, "19
   "Elias reconstructed Versailles as a machine that converted a warrior nobility into courtiers by making rank depend on proximity and etiquette, which is the best documented case of an elite being disarmed by being formed rather than defeated.")
 w("meadows-limits", "The Limits to Growth", "Donella Meadows and colleagues", 1972, "1972", "mac adm", "ame", "ashby-cybernetics",
   "A systems model run on an early computer for a private club of industrialists and scientists put a projected ceiling on industrial expansion, and the report established the pattern in which a simulation, rather than an argument, becomes the warrant for policy.")
-w("yates-rosicrucian", "The Rosicrucian Enlightenment", "Frances Yates", 1972, "1972", "eso sec", "ang", "fama yates-bruno",
+w("yates-rosicrucian", "The Rosicrucian Enlightenment", "Frances Yates", 1972, "1972", "sec", "ang", "fama yates-bruno",
   "Yates followed the manifestos that announced a brotherhood which did not exist and showed the announcement assembling its own referent, seekers organising and corresponding until something answering the description was actually there.")
 w("beer-designing-freedom", "Designing Freedom", "Stafford Beer", 1973, "1973", "mac adm", "ang", "ashby-cybernetics",
   "The cybernetician who had just built a real-time economic control room for the Chilean state gave the Massey lectures on governing by feedback rather than by command, months before the government that commissioned it was overthrown.")
@@ -714,8 +688,6 @@ w("deleuze-control", "Post-scriptum sur les societes de controle", "Gilles Deleu
   "Six pages arguing that the enclosures Foucault described, the school, the factory, the prison, are being replaced by continuous modulation with no inside or outside, where you are never finished with anything and control is exercised through access rather than confinement.")
 w("king-schneider-global-revolution", "The First Global Revolution", "Alexander King and Bertrand Schneider", 1991, "1991", "adm eli", "eur", "meadows-limits",
   "A Club of Rome report containing the notorious passage about searching for a common enemy to unite humanity and settling on pollution and its like, written as a candid remark about the difficulty of motivating collective action and read ever since as a confession.")
-w("hine-condensed-chaos", "Condensed Chaos", "Phil Hine", 1995, "1995", "eso", "ang", "carroll-liber-null",
-  "The practical handbook of the stripped tradition, belief adopted as a tool and discarded by results, which is the form the operative current took once it had to recruit from people who would have refused anything requiring faith.")
 w("ferguson-rothschild", "The House of Rothschild", "Niall Ferguson", 1998, "1998", "mon eli", "ang", "de-roover-medici",
   "Given access to the family's own archive, Ferguson reconstructed how a bank became a durable transnational actor through correspondence, courier speed and marriage, which is the documented version of a subject that mostly circulates undocumented.")
 w("sloterdijk-menschenpark", "Regeln fur den Menschenpark", "Peter Sloterdijk", 1999, "1999", "pai cri", "eur", "huxley-transhumanism",
@@ -750,7 +722,7 @@ w("rothkopf-superclass", "Superclass", "David Rothkopf", 2008, "2008", "eli", "a
   "A former deputy under secretary of commerce counted the people who attend the same handful of annual meetings and estimated the transnational elite at about six thousand, which is a census of the convening layer written by someone with a pass to it.")
 w("ahamed-lords-finance", "Lords of Finance", "Liaquat Ahamed", 2009, "2009", "mon eli", "ame", "",
   "Four central bankers between the wars, corresponding privately and coordinating without any mandate to, which is the clearest narrative account of how a small professional club with technical authority made decisions that reordered several economies.")
-w("campion-astrology", "A History of Western Astrology, volume II", "Nicholas Campion", 2009, "2009", "eso", "ang", "levi-dogme",
+w("campion-astrology", "A History of Western Astrology, volume II", "Nicholas Campion", 2009, "2009", "sac", "ang", "levi-dogme",
   "Campion documented the doctrine of ages and the court astrologers who timed policy from Baghdad to Florence, which establishes as fact that elites have repeatedly synchronised action to cosmic calendars, whatever one concludes about the stars.")
 w("cullather-hungry-world", "The Hungry World", "Nick Cullather", 2010, "2010", "adm mon", "ame", "",
   "Cullather read the green revolution as counterinsurgency conducted by agronomy, showing American planners choosing seed programmes explicitly for their effect on rural politics rather than only on yield.")
@@ -818,6 +790,108 @@ w("diresta-invisible-rulers", "Invisible Rulers", "Renee DiResta", 2024, "2024",
   "DiResta described how influencers, algorithms and crowds now co-produce bespoke realities in which each audience receives a coherent and incompatible account, which removes the shared factual ground that propaganda used to have to contest.")
 w("aschenbrenner-situational", "Situational Awareness", "Leopold Aschenbrenner", 2024, "2024", "mac rul", "ame", "kissinger-age-ai",
   "A former researcher at a frontier laboratory published a long memorandum arguing that machine intelligence will become a national security asset requiring state control, which is a primary document of how the people building it expect to be governed.")
+
+
+# ================================================================= third pass ====
+# The classical, geopolitical, institutional and anticolonial spine the first two
+# passes left thin.
+
+w("iching", "The Book of Changes", "Zhou diviners", -1000, "c. 1000 BC", "sac rul", "chi", "shujing",
+  "A dynasty that claimed heaven changes its mandate needed a way to read which way it was changing, and the manual that resulted treats the cosmos as something that moves in legible patterns rather than by the whim of persons.")
+w("thucydides", "History of the Peloponnesian War", "Thucydides", -400, "c. 400 BC", "rul eli", "gre", "",
+  "An exiled Athenian general wrote up the war that destroyed his city with the gods left out, and the Melian dialogue, where the strong do what they can and the weak suffer what they must, is the founding text of every realism since.")
+w("xenophon-cyropaedia", "Cyropaedia", "Xenophon", -370, "c. 370 BC", "rul pai", "gre", "",
+  "A mercenary commander wrote a largely fictional education of the Persian king in order to argue that men can be got to obey willingly, which makes it the first leadership manual and the book Machiavelli and Jefferson both kept.")
+w("plato-laws", "The Laws", "Plato", -350, "c. 350 BC", "law pai", "gre", "republic",
+  "Plato's last and longest work abandons the philosopher king for a second-best city governed by written law, with a nocturnal council, censorship of music and a state religion, which is the practical rather than the aspirational version of the same project.")
+w("mencius", "Mencius", "Mencius", -300, "c. 300 BC", "rul sac", "chi", "analects",
+  "Confucianism's second founder argued that human nature is good and that a ruler who fails the people forfeits the mandate and may be killed as a mere fellow, which is the strongest right of rebellion any premodern tradition wrote down.")
+w("xunzi", "Xunzi", "Xun Kuang", -250, "c. 250 BC", "pai law", "chi", "analects mencius",
+  "Xunzi answered Mencius by holding that human nature is bad and that ritual and law are deliberate artifice built by sages to correct it, which is the position that trained the Legalists and lost the argument officially while winning it in practice.")
+w("guanzi", "Guanzi", "attrib. Guan Zhong", -250, "c. 250 BC", "adm mon rul", "chi", "",
+  "A compilation of statecraft essays covering price stabilisation, salt and iron monopolies, granary reserves and population registers, which makes it the oldest sustained treatment of economic policy as an instrument of rule.")
+w("ashoka-edicts", "The Edicts of Ashoka", "Ashoka", -250, "c. 250 BC", "sac nat law", "ind", "",
+  "An emperor who had conquered by massacre published his remorse and his new policy on rocks and pillars across the subcontinent, in local languages, which is the earliest surviving attempt to broadcast a change of state ideology to a whole population.")
+w("polybius-histories", "The Histories", "Polybius", -140, "c. 140 BC", "rul law", "gre", "thucydides plato-laws",
+  "A Greek hostage in Rome tried to explain to Greeks how Rome had conquered them in fifty-three years, and answered with the mixed constitution and the cycle by which each simple form decays, which is the theory the American founders worked from.")
+w("manusmriti", "Manusmriti", "attrib. Manu", -100, "c. 100 BC", "law sac", "ind", "ashoka-edicts",
+  "The most cited Hindu law book, fixing caste, the stages of a life and the duties of each in verse, and it matters as much for the two centuries of modern argument about it as for anything it commanded when written.")
+w("farabi-virtuous-city", "The Virtuous City", "Al-Farabi", 940, "c. AD 940", "rul pai sac", "isl", "republic",
+  "The first Islamic philosopher to rewrite Plato's ideal city with a prophet at its head, arguing that revelation is philosophical truth translated into images the many can hold, which is the two-truths doctrine installed at the foundation of political thought.")
+w("mawardi-ahkam", "Al-Ahkam al-Sultaniyya", "Al-Mawardi", 1045, "1045", "law rul", "isl", "farabi-virtuous-city",
+  "Written as the caliphate became a figurehead and real power passed to warlords, this is the jurist's attempt to define the offices of an Islamic state so that legitimacy could survive the loss of actual authority.")
+w("magna-carta", "Magna Carta", "the English barons and King John", 1215, "1215", "law rul", "ang", "",
+  "A peace treaty between a defeated king and his rebellious magnates, annulled by the pope within ten weeks, which acquired its constitutional meaning four centuries later when lawyers needed a precedent and reached for the oldest one available.")
+w("marsilius-defensor", "Defensor Pacis", "Marsilius of Padua", 1324, "1324", "law sac", "eur", "politics",
+  "Marsilius argued that all coercive authority derives from the body of citizens and that the Church has none, which is the most radical thing written in the Middle Ages and got him excommunicated and sheltered by an emperor.")
+w("ibn-taymiyya-siyasa", "Al-Siyasa al-Shar'iyya", "Ibn Taymiyya", 1310, "c. 1310", "law rul sac", "isl", "mawardi-ahkam",
+  "Written after the Mongol conquest by a jurist who held that rulers professing Islam while ruling by other law could be judged accordingly, and it is the medieval text every modern revivalist movement reaches for first.")
+w("vitoria-de-indis", "De Indis", "Francisco de Vitoria", 1539, "1539", "law rul", "eur", "aquinas-law",
+  "A Salamanca theologian asked by what right Spain held the Americas and answered that discovery conferred none and the natives were true owners, which is where international law begins, in a lecture against his own crown.")
+w("grotius-jure-belli", "De Jure Belli ac Pacis", "Hugo Grotius", 1625, "1625", "law rul", "eur", "vitoria-de-indis",
+  "Written in exile during a religious war that had removed any shared authority, this grounds the law of nations in what reason requires between states even if, as he put it, there were no God, which is the founding move of secular international law.")
+w("locke-second-treatise", "Second Treatise of Government", "John Locke", 1689, "1689", "law rul", "ang", "leviathan grotius-jure-belli",
+  "Written before the revolution it is usually said to justify, and its claims, that property precedes government and that a people may dissolve a government that betrays its trust, became the standard vocabulary of every subsequent constitutional rebellion.")
+w("spinoza-political-treatise", "Tractatus Politicus", "Baruch Spinoza", 1677, "1677", "rul law", "eur", "leviathan",
+  "Left unfinished at his death, this asks how to design institutions that work given men as they actually are rather than as moralists wish, which is Machiavelli's premise turned into constitutional engineering rather than advice to a prince.")
+w("sieyes-third-estate", "Qu'est-ce que le tiers etat?", "Emmanuel Joseph Sieyes", 1789, "1789", "nat law", "eur", "rousseau-contrat",
+  "A pamphlet answering its own title in three lines, that the third estate is everything, has been nothing, and asks to be something, and it supplied the constituent power doctrine by which an assembly can simply declare itself the nation.")
+w("constant-liberty", "De la liberte des anciens comparee a celle des modernes", "Benjamin Constant", 1819, "1819", "cri law", "eur", "sieyes-third-estate rousseau-contrat",
+  "Having watched the Terror invoke ancient civic freedom to abolish the modern private kind, Constant separated the two and warned that a state promising the first while taking the second is the characteristic danger of the age.")
+w("renan-what-is-nation", "Qu'est-ce qu'une nation?", "Ernest Renan", 1882, "1882", "nat", "eur", "fustel-cite",
+  "A lecture answering the German claim that nations are made of language and race with the argument that a nation is a daily plebiscite resting on shared memory and, crucially, on shared forgetting of how it was assembled.")
+w("mahan-sea-power", "The Influence of Sea Power upon History", "Alfred Thayer Mahan", 1890, "1890", "rul", "ame", "",
+  "A naval instructor argued from the British case that command of the sea decides the fate of empires, and the book was read so attentively in Berlin, Tokyo and Washington that it helped cause the naval race it described.")
+w("mackinder-pivot", "The Geographical Pivot of History", "Halford Mackinder", 1904, "1904", "rul", "ang", "mahan-sea-power",
+  "A twenty-five page lecture arguing that the inner Eurasian heartland is beyond the reach of sea power and that whoever organises it commands the world, which is the founding text of geopolitics and has never stopped being quoted by general staffs.")
+w("lenin-what-is-to-be-done", "What Is to Be Done?", "Vladimir Lenin", 1902, "1902", "eli opi", "rus", "marx-kapital",
+  "Lenin argued that workers left alone reach only trade union consciousness and require a small professional conspiratorial party to supply the rest, which is the organisational doctrine that produced every later vanguard movement.")
+w("clr-james-black-jacobins", "The Black Jacobins", "C. L. R. James", 1938, "1938", "nat cri", "lat", "taine-origines",
+  "The Haitian revolution written as the one slave revolt that succeeded, by a Trinidadian who intended it as a manual for the African independence movements he expected, which makes it history written deliberately as an instrument.")
+w("carr-twenty-years", "The Twenty Years' Crisis", "E. H. Carr", 1939, "1939", "rul cri", "ang", "thucydides",
+  "Finished as the war began, this attacked the interwar faith in international institutions as the utopianism of satisfied powers, and its charge, that appeals to a harmony of interests are usually the ideology of whoever is winning, still lands.")
+w("dubois-black-reconstruction", "Black Reconstruction in America", "W. E. B. Du Bois", 1935, "1935", "nat cri eli", "ame", "marx-kapital",
+  "Du Bois rewrote the standard account of the American South after the civil war and named the mechanism by which a cross-racial coalition was prevented, a compensation in status paid to poor whites in place of wages.")
+w("lewis-abolition-man", "The Abolition of Man", "C. S. Lewis", 1943, "1943", "pai cri", "ang", "",
+  "Starting from a schoolbook that taught children value judgements are merely subjective, Lewis argued that a generation formed this way can be conditioned by anyone, and that the conditioners themselves end up ruled by their own appetites.")
+w("morgenthau-politics-among-nations", "Politics Among Nations", "Hans Morgenthau", 1948, "1948", "rul", "ame", "carr-twenty-years thucydides",
+  "The textbook that made realism the working theory of American foreign policy, written by a German emigre who had watched the legalistic settlement fail, and its six principles were taught to two generations of officials as fact.")
+w("orwell-1984", "Nineteen Eighty-Four", "George Orwell", 1949, "1949", "opi pai", "ang", "burnham-managerial",
+  "The only novel on this map, included because its account of a language engineered to make dissent unthinkable and a past continuously rewritten has supplied the vocabulary in which the whole subject is now argued, for better and for worse.")
+w("arendt-totalitarianism", "The Origins of Totalitarianism", "Hannah Arendt", 1951, "1951", "cri eli", "ame", "ortega-rebelion",
+  "Arendt argued that totalitarian movements recruit not the poor but the atomised, people with no stable place in society, and that terror's purpose is not to punish opposition but to keep the population in permanent motion.")
+w("mills-power-elite", "The Power Elite", "C. Wright Mills", 1956, "1956", "eli", "ame", "mosca-elementi burnham-managerial",
+  "Mills argued that the commanding positions of the corporation, the military and the executive had interlocked into a single group with a common formation, and the book made the phrase power elite unavoidable in American argument.")
+w("downs-economic-theory", "An Economic Theory of Democracy", "Anthony Downs", 1957, "1957", "eli adm", "ame", "michels-parteiwesens",
+  "Downs applied the assumption that parties maximise votes rather than pursue policy, and derived both the convergence of platforms on the median voter and the rational ignorance of voters, which is why campaigns look the way they do.")
+w("hoggart-uses-literacy", "The Uses of Literacy", "Richard Hoggart", 1957, "1957", "pai cri opi", "ang", "",
+  "A scholarship boy described the working-class culture he came from and what the new mass entertainment was doing to it, and in doing so founded cultural studies and gave the argument about mass media a class dimension it had lacked.")
+w("fanon-damnes", "Les Damnes de la terre", "Frantz Fanon", 1961, "1961", "nat cri", "afr", "clr-james-black-jacobins",
+  "A Martinican psychiatrist working in the Algerian war argued that colonialism is maintained inside the colonised and that the native bourgeoisie inheriting the state will simply continue it, which is the anticolonial text every later movement read.")
+w("buchanan-tullock-calculus", "The Calculus of Consent", "James Buchanan and Gordon Tullock", 1962, "1962", "law adm", "ame", "downs-economic-theory",
+  "By assuming that officials pursue their own interest exactly as businessmen do, this founded public choice theory and shifted constitutional design from picking good rulers to building rules that survive bad ones.")
+w("moore-social-origins", "Social Origins of Dictatorship and Democracy", "Barrington Moore Jr.", 1966, "1966", "nat adm eli", "ame", "tocqueville-ancien",
+  "Comparing England, France, America, China, Japan and India, Moore argued that how the landed upper class dealt with commercial agriculture determined which of three routes to the modern world a country took, and the finding is the blunt one, no bourgeois no democracy.")
+w("alinsky-rules-radicals", "Rules for Radicals", "Saul Alinsky", 1971, "1971", "opi eli", "ame", "lenin-what-is-to-be-done",
+  "A Chicago organiser wrote down the tactics of pressure politics as a numbered list, ridicule, the target personalised and frozen, the pressure kept up, and it has since been studied at least as carefully by the people it was aimed at.")
+w("north-institutions", "Institutions, Institutional Change and Economic Performance", "Douglass North", 1990, "1990", "law adm mon", "ame", "buchanan-tullock-calculus",
+  "North defined institutions as the humanly devised constraints that structure interaction, formal and informal alike, and argued that path dependence keeps inefficient ones in place, which is why economies do not converge the way theory says they should.")
+w("kissinger-diplomacy", "Diplomacy", "Henry Kissinger", 1994, "1994", "rul", "ame", "morgenthau-politics-among-nations",
+  "A former secretary of state wrote three centuries of European statecraft as a single argument for balance-of-power management over crusading, which is both a history and an extended defence of the author's own record.")
+w("huntington-clash", "The Clash of Civilizations and the Remaking of World Order", "Samuel Huntington", 1996, "1996", "nat rul", "ame", "huntington-political-order",
+  "Written against the assumption that the end of the Cold War meant convergence on liberal democracy, this predicted that the fault lines would be cultural and religious, and the argument has been attacked continuously and quoted more than its attackers.")
+w("klein-no-logo", "No Logo", "Naomi Klein", 1999, "1999", "opi mon", "ame", "debord-spectacle",
+  "Klein documented the shift from selling products to selling brand meaning, with production outsourced and the value held in the symbol, which is the clearest account of culture becoming the actual asset on the balance sheet.")
+w("mearsheimer-tragedy", "The Tragedy of Great Power Politics", "John Mearsheimer", 2001, "2001", "rul", "ame", "morgenthau-politics-among-nations",
+  "Mearsheimer argued that great powers maximise relative power rather than merely balancing, because no state can ever be certain of another's intentions, and derived from it a set of predictions specific enough to be scored.")
+w("nye-soft-power", "Soft Power", "Joseph Nye", 2004, "2004", "opi rul", "ame", "gramsci-quaderni",
+  "Nye named the capacity to get outcomes through attraction rather than payment or force, and the concept was immediately adopted by the foreign ministries of states trying to acquire some, which is a rare case of a coinage becoming a budget line.")
+w("fukuyama-origins", "The Origins of Political Order", "Francis Fukuyama", 2011, "2011", "adm law nat", "ame", "north-institutions huntington-political-order",
+  "Fukuyama asked how states, rule of law and accountable government arose separately and rarely together, and put the tendency of elites to recapture institutions for their kin at the centre, which he calls repatrimonialisation.")
+w("kaplan-revenge-geography", "The Revenge of Geography", "Robert Kaplan", 2012, "2012", "rul", "ame", "mackinder-pivot",
+  "Written after a decade of American wars premised on the irrelevance of terrain, this revived Mackinder and the geographers to argue that maps constrain policy more reliably than intentions do.")
+w("graeber-wengrow-dawn", "The Dawn of Everything", "David Graeber and David Wengrow", 2021, "2021", "nat adm cri", "ame", "scott-seeing-like-state",
+  "An anthropologist and an archaeologist attacked the standard story in which agriculture produces hierarchy and the state, arguing from the evidence that early societies experimented deliberately with different arrangements, sometimes seasonally.")
 
 
 # ---- px per year, by stretch of time ----

@@ -70,7 +70,7 @@ The lanes, the eras and the px-per-year of each stretch of time all live at the 
 
 ### Statecraft
 
-`/statecraft` is the same kind of tree over 351 works, from the Maxims of Ptahhotep to the current papers on machine persuasion. Where the philosophy map asks what people thought, this one asks how a population gets made: law codes, mirrors for princes, monastic rules, school statutes, cameralist manuals, propaganda handbooks, intelligence doctrine, initiation rituals and surveillance prospectuses. The lanes are instruments rather than fields of enquiry, thirteen of them, from rule and reason of state through to machines and the digital order.
+`/statecraft` is the same kind of tree over 385 works, from the Maxims of Ptahhotep to the current papers on machine persuasion. Where the philosophy map asks what people thought, this one asks how a population gets made: law codes, mirrors for princes, monastic rules, school statutes, cameralist manuals, propaganda handbooks, intelligence doctrine and surveillance prospectuses. The lanes are instruments rather than fields of enquiry, twelve of them, from rule and reason of state through to machines and the digital order.
 
 `scripts/build_statecraft.py` holds the dataset and emits `frontend/data/statecraft.json`, with the same validation as the philosophy build, no dangling influences, none pointing forward in time, no work without a `why`.
 
@@ -78,7 +78,17 @@ The lanes, the eras and the px-per-year of each stretch of time all live at the 
 python3 scripts/build_statecraft.py
 ```
 
-Both maps are rendered by `frontend/js/philosophy.js`, since `kind` is `timeline` for each. A timeline dataset can set `meta.gutter` to name what its lanes are; the philosophy map leaves it unset and gets the default.
+### Spirituality
+
+`/spirituality` covers 250 works across every major tradition, from the Pyramid Texts to the current literature on psychedelics and machine consciousness. Scriptures, creeds, commentaries, rules of life, liturgies, mystical treatises, grimoires and polemics, plus the modern scholarship that studies all of it from outside. The lanes are kinds of work rather than religions, so a Buddhist commentary and a Lutheran one sit in the same lane and the traditions are a colour filter across the top.
+
+It is not written from inside any one tradition and does not pretend the traditions agree. Where a text is a forgery, a fabrication or a later attribution, the `why` says so.
+
+```bash
+python3 scripts/build_spirituality.py
+```
+
+All three maps are rendered by `frontend/js/philosophy.js`, since `kind` is `timeline` for each. A timeline dataset can set `meta.gutter` to name what its lanes are; the philosophy map leaves it unset and gets the default. Lane keys are unique across the three datasets so each map's hues can be defined once in `app.css`.
 
 ## Data schema
 
