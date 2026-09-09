@@ -25,5 +25,59 @@
     "kind": "timeline",
     "glyph": "☽",
     "blurb": "What men have held sacred. Scriptures, creeds, rules of life, mystical treatises, grimoires and polemics from every major tradition, with the scholarship that studies them from outside."
+  },
+  {
+    "id": "economics",
+    "label": "Economics",
+    "path": "/economics",
+    "file": "economics.json",
+    "kind": "timeline",
+    "glyph": "⚖",
+    "blurb": "How a people feeds, lends to and taxes itself. Bullion pamphlets, systems of political economy, national accounts and growth models, with what each one was answering."
+  },
+  {
+    "id": "sociology",
+    "label": "Sociology",
+    "path": "/sociology",
+    "file": "sociology.json",
+    "kind": "timeline",
+    "glyph": "◍",
+    "blurb": "A society treated as an object with structure of its own. Solidarity and anomie, slums and suburbs, bureaucracy, race, deviance, movements and networks."
+  },
+  {
+    "id": "anthropology",
+    "label": "Anthropology",
+    "path": "/anthropology",
+    "file": "anthropology.json",
+    "kind": "timeline",
+    "glyph": "☗",
+    "blurb": "The attempt to describe other human beings as they live. Traveller reports, fieldwork monographs, kinship algebra, myth, bones and the long reckoning with the colonial conditions behind it."
+  },
+  {
+    "id": "psychology",
+    "label": "Psychology",
+    "path": "/psychology",
+    "file": "psychology.json",
+    "kind": "timeline",
+    "glyph": "❂",
+    "blurb": "The attempt to make the inside of a person into an object of study. Psychophysics, conditioning, case histories, tests, cognitive models, brain lesions and the replication reckoning."
+  },
+  {
+    "id": "geography",
+    "label": "Geography & Demography",
+    "path": "/geography",
+    "file": "geography.json",
+    "kind": "timeline",
+    "glyph": "◈",
+    "blurb": "Where things are and how many people there are. Measurements of the earth, atlases, regional monographs, spatial models, life tables, censuses and climate attribution."
+  },
+  {
+    "id": "media",
+    "label": "Communication & Media",
+    "path": "/media",
+    "file": "media.json",
+    "kind": "timeline",
+    "glyph": "⌁",
+    "blurb": "How a message gets from one person to many. Rhetorics, print controversies, propaganda manuals, audience studies, medium theory, ownership and platforms."
   }
 ]

@@ -787,6 +787,7 @@ async function boot() {
     else if (FM_PATHS.has(where) || where === "/concordance") where = entry.conc ? "/concordance" : "/";
     history.replaceState(null, "", where + location.search + (VIEW ? "" : location.hash));
     if (VIEW && VIEW.teardown) VIEW.teardown();
+    $("fmStrip").hidden = !(houseEntry && entry.id === houseEntry.id);
     if (entry.kind === "timeline") VIEW = window.loadPhilosophy(entry, data, { $: $, el: el, GOTO: GOTO });
     else if (entry.conc) loadConcordance(entry, data);
     else loadDataset(entry, data);
@@ -827,22 +828,31 @@ async function boot() {
     trigger.title = "Maps of a single field, drawn in the shape that field actually has";
     const pop = el("div", "fm-pop");
     pop.hidden = true;
-    pop.appendChild(el("div", "fm-h", "A single field, drawn in its own shape"));
     fieldMaps.forEach((fm) => {
       const item = el("button", "fm-item");
       item.type = "button";
       const t = el("div", "fm-t");
       t.appendChild(el("span", "fm-i", fm.glyph || "\u25C6"));
       t.appendChild(el("span", "fm-n", fm.label));
-      t.appendChild(el("span", "fm-k", fm.kind === "timeline" ? "timeline" : fm.kind));
       item.appendChild(t);
-      item.appendChild(el("div", "fm-b", fm.blurb));
+      item.title = fm.blurb || "";
       item.addEventListener("click", () => { close(); activate(fm); });
       pop.appendChild(item);
       tabEls[fm.id] = item;
       registry.push(fm);
+
+      // the same map, again, as a card on the house view. The dropdown is easy
+      // to miss and these are the best thing on the site.
+      const card = el("button", "fm-card");
+      card.type = "button";
+      const ch = el("div", "fm-card-h");
+      ch.appendChild(el("span", "fm-card-i", fm.glyph || "\u25C6"));
+      ch.appendChild(el("span", "fm-card-n", fm.label));
+      card.appendChild(ch);
+      card.appendChild(el("p", "fm-card-b", fm.blurb || ""));
+      card.addEventListener("click", () => activate(fm));
+      $("fmCards").appendChild(card);
     });
-    pop.appendChild(el("div", "fm-f", "More fields as they get drawn."));
     menu.appendChild(trigger);
     menu.appendChild(pop);
     tabs.appendChild(menu);

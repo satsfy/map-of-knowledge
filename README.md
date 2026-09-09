@@ -88,7 +88,55 @@ It is not written from inside any one tradition and does not pretend the traditi
 python3 scripts/build_spirituality.py
 ```
 
-All three maps are rendered by `frontend/js/philosophy.js`, since `kind` is `timeline` for each. A timeline dataset can set `meta.gutter` to name what its lanes are; the philosophy map leaves it unset and gets the default. Lane keys are unique across the three datasets so each map's hues can be defined once in `app.css`.
+### Economics
+
+`/economics` covers 281 works, from Hesiod's Works and Days to the current arguments about trade imbalances and carbon prices. Household manuals, tax treatises, bullion pamphlets, systems of political economy, marginalist theory, national accounts, econometrics, growth models, and the heterodox literature that keeps arguing the whole apparatus measures the wrong thing. The lanes are kinds of question rather than schools, thirteen of them, from value and money through to method and behaviour, with the school as a colour filter.
+
+```bash
+python3 scripts/build_economics.py
+```
+
+### Sociology
+
+`/sociology` covers 159 works, from Ibn Khaldun on group feeling to the current work on algorithmic administration of the poor. Solidarity and anomie, slums and suburbs, bureaucracy, deviance, race, gender, movements and networks. Thirteen lanes, by kind of question rather than by school, with the school as a colour filter.
+
+```bash
+python3 scripts/build_sociology.py
+```
+
+### Anthropology
+
+`/anthropology` covers 119 works, from Herodotus on Egypt to the current arguments about ontology and indigenous refusal. Traveller reports, evolutionist ladders, fieldwork monographs, kinship algebra, structural analyses of myth, medical and linguistic work, archaeology, and the reckoning with the colonial conditions that made the fieldwork possible.
+
+```bash
+python3 scripts/build_anthropology.py
+```
+
+### Psychology
+
+`/psychology` covers 137 works, from Aristotle on the soul to the replication projects. Psychophysics, conditioning, case histories, intelligence testing, cognitive models, brain lesions, attachment, heuristics, and the statistical reckoning of the last fifteen years.
+
+```bash
+python3 scripts/build_psychology.py
+```
+
+### Geography and demography
+
+`/geography` covers 115 works, from Anaximander's map to global forest monitoring. Measurements of the earth, itineraries, projections, atlases, regional monographs, spatial models, life tables, censuses, epidemiological maps, climate reconstruction and the political ecology that asks who the description serves. Demography sits in the same map because the two subjects have shared their data and their arguments since Graunt.
+
+```bash
+python3 scripts/build_geography.py
+```
+
+### Communication and media
+
+`/media` covers 111 works, from Gorgias to the current work on platform moderation. Rhetorics, print controversies, journalism codes, propaganda manuals, audience studies, semiotics, medium theory, political economy of ownership and the platform literature.
+
+```bash
+python3 scripts/build_media.py
+```
+
+All the maps are rendered by `frontend/js/philosophy.js`, since `kind` is `timeline` for each. A timeline dataset can set `meta.gutter` to name what its lanes are; the philosophy map leaves it unset and gets the default. Lane keys are unique across all the datasets so each map's hues can be defined once in `app.css`.
 
 ## Data schema
 
