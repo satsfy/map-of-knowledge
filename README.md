@@ -68,6 +68,18 @@ python3 scripts/build_philosophy.py
 
 The lanes, the eras and the px-per-year of each stretch of time all live at the top of that script. Widening a stretch spreads its works out horizontally and usually removes a row of vertical stacking.
 
+### Statecraft
+
+`/statecraft` is the same kind of tree over 351 works, from the Maxims of Ptahhotep to the current papers on machine persuasion. Where the philosophy map asks what people thought, this one asks how a population gets made: law codes, mirrors for princes, monastic rules, school statutes, cameralist manuals, propaganda handbooks, intelligence doctrine, initiation rituals and surveillance prospectuses. The lanes are instruments rather than fields of enquiry, thirteen of them, from rule and reason of state through to machines and the digital order.
+
+`scripts/build_statecraft.py` holds the dataset and emits `frontend/data/statecraft.json`, with the same validation as the philosophy build, no dangling influences, none pointing forward in time, no work without a `why`.
+
+```bash
+python3 scripts/build_statecraft.py
+```
+
+Both maps are rendered by `frontend/js/philosophy.js`, since `kind` is `timeline` for each. A timeline dataset can set `meta.gutter` to name what its lanes are; the philosophy map leaves it unset and gets the default.
+
 ## Data schema
 
 Everything editable lives in `frontend/data/knowledge.json`:

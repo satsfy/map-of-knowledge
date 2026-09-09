@@ -165,7 +165,7 @@ function loadPhilosophy(entry, data, ctx) {
   // lane bands, then the sticky lane titles that ride the horizontal scroll
   const gutter = el("div", "lane-gutter");
   gutter.style.width = GUTTER + "px";
-  const gh = el("div", "gutter-head", "field of philosophy");
+  const gh = el("div", "gutter-head", data.meta.gutter || "field of philosophy");
   gh.style.height = PLANE_TOP + "px";
   gutter.appendChild(gh);
   gutter.style.height = (planeH + 20) + "px";

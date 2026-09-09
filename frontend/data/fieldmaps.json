@@ -7,5 +7,14 @@
     "kind": "timeline",
     "glyph": "✵",
     "blurb": "Five thousand years of books in order, with the lines of influence between them and the condition in the world that produced each one."
+  },
+  {
+    "id": "statecraft",
+    "label": "Statecraft",
+    "path": "/statecraft",
+    "file": "statecraft.json",
+    "kind": "timeline",
+    "glyph": "⛬",
+    "blurb": "How a people is made. The books on rule, ritual, schooling, money and secrecy that treat a population as something to be formed, and what each one was answering."
   }
 ]
